@@ -137,7 +137,7 @@ main{padding-block:18px 40px}
 <div class="menu hide" id="spdM"><b>Tốc độ</b></div>
 </div>
 </div>
-<div class="cal hide" id="cal">Căn đầu câu <span id="calN"></span>:
+<div class="cal hide" id="cal"><span id="aName" style="flex-basis:100%"></span>Căn đầu câu <span id="calN"></span>:
 <button id="nb">−0.3s</button><button id="na">+0.3s</button><button id="mk">Đặt tại vị trí đang nghe</button>
 </div>
 <div class="body" id="pD">
@@ -292,9 +292,9 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 let dbp=null;
 const idb=()=>dbp||(dbp=new Promise((res,rej)=>{try{const r=indexedDB.open('mstrang',1);r.onupgradeneeded=()=>r.result.createObjectStore('audio');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}));
-async function idbDo(mode,fn){try{const db=await idb();return await new Promise(res=>{const t=db.transaction('audio',mode);const r=fn(t.objectStore('audio'));t.oncomplete=()=>res(r&&r.result!==undefined?r.result:true);t.onerror=()=>res(null)})}catch(e){return null}}
-const putAudio=(id,b)=>idbDo('readwrite',s=>{s.put(b,id)});
-const getAudio=id=>idbDo('readonly',s=>s.get(id));
+async function idbDo(mode,fn){try{const db=await idb();return await new Promise(res=>{const t=db.transaction('audio',mode);const r=fn(t.objectStore('audio'));t.oncomplete=()=>res(r&&r.result!==undefined?r.result:true);t.onerror=t.onabort=()=>res(null);setTimeout(()=>res(null),15000)})}catch(e){return null}}
+async function putAudio(id,f){try{const buf=await f.arrayBuffer();return await idbDo('readwrite',s=>{s.put({buf,type:f.type||'audio/mpeg',name:f.name||''},id)})}catch(e){return null}}
+async function getAudio(id){const r=await idbDo('readonly',s=>s.get(id));if(r instanceof Blob)return r;if(r&&r.buf)return new Blob([r.buf],{type:r.type||'audio/mpeg'});return null}
 const delAudio=id=>idbDo('readwrite',s=>{s.delete(id)});
 const SAMPLE_D={id:'sample-s1',title:'Bài mẫu · Đặt chỗ lớp bơi | Section 1',src:'tts',level:50,voice:'',text:`WOMAN: Good afternoon, Greenfield Sports Centre. How can I help you?
 MAN: Hi, I'm calling about the swimming lessons for adults. Are there still places available?
@@ -372,12 +372,13 @@ if(keep&&voices.some(v=>v.name===keep))sel.value=keep;
 }
 try{loadVoices();speechSynthesis.onvoiceschanged=loadVoices}catch(e){}
 const pickVoice=n=>voices.find(v=>v.name===n)||voices[0]||null;
-function speak(text,vname,rate,onend,pitch,vobj){
+function setBar(f){$('#seek').value=Math.max(0,Math.min(1,f))*1000}
+function speak(text,vname,rate,onend,pitch,vobj,onb){
 try{
 speechSynthesis.cancel();
 const u=new SpeechSynthesisUtterance(text);
 const v=vobj||pickVoice(vname);if(v){u.voice=v;u.lang=v.lang}else u.lang='en-GB';
-u.rate=rate;u.pitch=pitch||1;u.volume=muted?0:1;u.onend=u.onerror=()=>onend&&onend();
+u.rate=rate;u.pitch=pitch||1;u.volume=muted?0:1;u.onend=u.onerror=()=>onend&&onend();if(onb)u.onboundary=onb;
 speechSynthesis.speak(u);return true;
 }catch(e){return false}
 }
@@ -387,7 +388,8 @@ let p=pitch*(0.96+r*0.08),rt=speed*1.12*(0.97+r*0.06);
 if(/\?["'”’]*$/.test(s))p+=0.07;
 if(/!["'”’]*$/.test(s))rt*=1.04;
 if(s.split(/\s+/).length<=4)rt*=0.95;
-return speak(s,'',Math.min(rt,2),onend,Math.min(p,2),v);
+const n=sents.length;setBar(i/n);$('#tm').textContent=`${i+1}/${n}`;
+return speak(s,'',Math.min(rt,2),()=>{setBar((i+1)/n);onend&&onend()},Math.min(p,2),v,e=>setBar((i+Math.min(1,(e.charIndex||0)/s.length))/n));
 }
 async function open(id){
 stop();
@@ -400,13 +402,13 @@ mode=cur.src;
 const lvO=store.get('mstrang.lv.'+cur.id,null);
 $('#lv').value=String(lvO||cur.level||50);
 $('#lt').textContent=cur.title;
-$('#cal').classList.toggle('hide',mode!=='file');
+$('#cal').classList.toggle('hide',mode!=='file');$('#aName').textContent=mode==='file'?'🎧 Đang dùng file: '+(cur.audioName||''):'';
 times=cur.times?cur.times.slice():[];
 aud.removeAttribute('src');
 if(mode==='file'){
 const b=await getAudio(cur.id);
-if(b instanceof Blob){aud.src=URL.createObjectURL(b);aud.load()}
-else if(window.__tmp&&window.__tmp.id===cur.id){aud.src=URL.createObjectURL(window.__tmp.b)}
+if(window.__tmp&&window.__tmp.id===cur.id){aud.src=URL.createObjectURL(window.__tmp.b);aud.load()}
+else if(b){aud.src=URL.createObjectURL(b);aud.load()}
 }
 render();
 if(mode==='file'&&!aud.src)msg('Không tìm thấy file âm thanh trên máy này. Mở "Thư viện" → Sửa để tải lại file.','bad');
@@ -433,6 +435,8 @@ return `<input class="${cls}" data-i="${i}" data-a="${esc(t)}" value="${esc(v)}"
 const sc=$('#sent');sc.innerHTML=html;sc.classList.toggle('one',!bl.size||s.length<40);
 $('#cnt').textContent=`Câu ${idx+1} / ${sents.length}`+(spk[idx]?` · ${spk[idx]}`:'');
 $('#calN').textContent=idx+1;
+if(mode==='tts'){setBar(idx/sents.length);$('#tm').textContent=`${idx+1}/${sents.length}`}
+else if(aud.duration&&times.length){setBar((times[idx]||0)/aud.duration);$('#tm').textContent=fmt(times[idx]||0)}
 $('#chkT').textContent=st?'Câu tiếp':'Kiểm tra';
 msg(st==='ok'?'Chính xác! Ấn Enter để sang câu tiếp theo.':st==='shown'?'Đã xem đáp án. Ấn Enter để sang câu tiếp theo.':'',st==='ok'?'ok':'');
 side();trList();
@@ -542,7 +546,12 @@ playing=true;icon(true);
 if(!sayIdx(idx,sentEnded))msg('Trình duyệt này không hỗ trợ giọng đọc máy.','bad');
 return;
 }
-if(!aud.src)return;
+if(!aud.src){msg('Bài này chưa có file âm thanh. Vào Thư viện → Sửa để chọn lại file.','bad');return}
+if(!isFinite(aud.duration)||!aud.duration){
+const want=idx;
+aud.addEventListener('loadedmetadata',()=>{estimate();endAt=times[want+1]??null;aud.currentTime=times[want]||0;aud.muted=muted},{once:true});
+endAt=null;playAud();aud.muted=true;return;
+}
 estimate();
 endAt=times[idx+1]??null;
 aud.currentTime=times[idx]||0;
@@ -674,7 +683,7 @@ const old=editId&&lessons.find(x=>x.id===editId);
 if(fSrc==='file'&&!fBlob&&!(old&&old.audioName)){err.textContent='Hãy chọn file âm thanh, hoặc chuyển sang "Giọng đọc máy".';return}
 const id=old?old.id:'l'+Date.now().toString(36);
 const l={id,title,text,src:fSrc,level:+$('#fLv').value,voice:$('#fVoice').value,audioName:old?old.audioName:''};
-if(fSrc==='file'&&fBlob){err.textContent='Đang lưu file âm thanh…';await putAudio(id,fBlob);l.audioName=fBlob.name;window.__tmp={id,b:fBlob}}
+if(fSrc==='file'&&fBlob){l.audioName=fBlob.name;window.__tmp={id,b:fBlob};putAudio(id,fBlob).then(ok=>{if(!ok&&cur&&cur.id===id)msg('Lưu ý: trình duyệt không lưu được file âm thanh, lần sau mở lại bài cần chọn lại file (Thư viện → Sửa).','bad')})}
 if(old&&old.text===text&&!fBlob&&old.times)l.times=old.times;
 if(old&&old.text!==text)store.del(progKey(id));
 store.del('mstrang.lv.'+id);
