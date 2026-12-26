@@ -71,6 +71,8 @@ main{padding-block:18px 40px}
 .lpw{display:flex;align-items:center;gap:10px;padding:0 20px 12px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute);font-weight:700}
 .lp{flex:1;height:5px;border-radius:9px;background:var(--line);overflow:hidden}
 .lp i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
+.att{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:8px 20px;background:var(--tint);font-size:14px;font-weight:700;border-bottom:1px solid var(--line)}
+.att button{min-height:38px;padding:0 16px;border-radius:999px;background:var(--acc);color:#fff;font-size:14px}
 .pl button{width:44px;padding:0;display:grid;place-items:center;color:var(--ink);flex:none;border-radius:50%}
 .pl button:hover{background:var(--soft)}
 .pl input{flex:1;accent-color:var(--acc)}
@@ -141,6 +143,7 @@ main{padding-block:18px 40px}
 </div>
 </div>
 <div class="lpw"><span>Tiến độ cả bài</span><div class="lp"><i id="lpI"></i></div><span id="lpT">0/0 câu</span></div>
+<div class="att hide" id="att"><span id="attT"></span><button id="attB">🎧 Gắn file nghe</button><input type="file" id="attF" accept="audio/*,video/mp4,video/webm" class="hide"></div>
 <div class="cal hide" id="cal"><span id="aName" style="flex-basis:100%"></span>Căn đầu câu <span id="calN"></span>:
 <button id="nb">−0.3s</button><button id="na">+0.3s</button><button id="mk">Đặt tại vị trí đang nghe</button>
 </div>
@@ -407,7 +410,10 @@ mode=cur.src;
 const lvO=store.get('mstrang.lv.'+cur.id,null);
 $('#lv').value=String(lvO||cur.level||50);
 $('#lt').textContent=cur.title;
-$('#cal').classList.toggle('hide',mode!=='file');$('#aName').textContent=mode==='file'?'🎧 Đang dùng file: '+(cur.audioName||''):'';
+$('#cal').classList.toggle('hide',mode!=='file');
+const own=!cur.id.startsWith('sample');$('#att').classList.toggle('hide',!own);
+$('#attT').textContent=mode==='file'?'🎧 Đang dùng file: '+(cur.audioName||''):'Bài này đang đọc bằng giọng máy.';
+$('#attB').textContent=mode==='file'?'Đổi file nghe':'🎧 Gắn file nghe của bạn';
 times=cur.times?cur.times.slice():[];
 aud.removeAttribute('src');
 if(mode==='file'){
@@ -632,6 +638,16 @@ times[idx]=aud.currentTime;
 for(let j=idx+1;j<times.length;j++)if(times[j]<=times[j-1]+0.3)times[j]=times[j-1]+0.3;
 saveTimes();msg(`Đã đặt đầu câu ${idx+1} tại ${fmt(times[idx])}.`,'ok');
 };
+$('#attB').onclick=()=>$('#attF').click();
+$('#attF').onchange=async e=>{
+const f=e.target.files[0];e.target.value='';if(!f)return;
+if(!/^(audio|video)\//.test(f.type)&&!/\.(mp3|wav|m4a|ogg|aac|flac|webm|mp4)$/i.test(f.name)){msg('File này không phải âm thanh.','bad');return}
+const l=lessons.find(x=>x.id===cur.id);if(!l)return;
+l.src='file';l.audioName=f.name;delete l.times;saveLessons();
+window.__tmp={id:l.id,b:f};
+putAudio(l.id,f).then(ok=>{if(!ok)msg('Lưu ý: trình duyệt không lưu được file, lần sau mở lại bài cần gắn lại file.','bad')});
+await open(l.id);msg('Đã gắn file '+f.name+'. Bấm Nghe lại để nghe từng câu.','ok');
+};
 let ctrlOnly=false;
 document.addEventListener('keydown',e=>{
 if($('#v-luyen-nghe').classList.contains('hide')||!$('#dwL').classList.contains('hide')||!$('#dwS').classList.contains('hide'))return;
@@ -699,8 +715,8 @@ if(!split(text).length){err.textContent='Bạn cần dán transcript trước.';
 const old=editId&&lessons.find(x=>x.id===editId);
 if(fSrc==='file'&&!fBlob&&!(old&&old.audioName)){err.textContent='Hãy chọn file âm thanh, hoặc chuyển sang "Giọng đọc máy".';return}
 const id=old?old.id:'l'+Date.now().toString(36);
-const l={id,title,text,src:fSrc,level:+$('#fLv').value,voice:$('#fVoice').value,audioName:old?old.audioName:''};
-if(fSrc==='file'&&fBlob){l.audioName=fBlob.name;window.__tmp={id,b:fBlob};putAudio(id,fBlob).then(ok=>{if(!ok&&cur&&cur.id===id)msg('Lưu ý: trình duyệt không lưu được file âm thanh, lần sau mở lại bài cần chọn lại file (Thư viện → Sửa).','bad')})}
+const l={id,title,text,src:fBlob?'file':fSrc,level:+$('#fLv').value,voice:$('#fVoice').value,audioName:old?old.audioName:''};
+if(fBlob){l.audioName=fBlob.name;window.__tmp={id,b:fBlob};putAudio(id,fBlob).then(ok=>{if(!ok&&cur&&cur.id===id)msg('Lưu ý: trình duyệt không lưu được file âm thanh, lần sau mở lại bài cần chọn lại file (Thư viện → Sửa).','bad')})}
 if(old&&old.text===text&&!fBlob&&old.times)l.times=old.times;
 if(old&&old.text!==text)store.del(progKey(id));
 store.del('mstrang.lv.'+id);
