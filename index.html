@@ -144,8 +144,8 @@ main{padding-block:18px 40px}
 </div>
 <div class="lpw"><span>Tiến độ cả bài</span><div class="lp"><i id="lpI"></i></div><span id="lpT">0/0 câu</span></div>
 <div class="att hide" id="att"><span id="attT"></span><button id="attB">🎧 Gắn file nghe</button><input type="file" id="attF" accept="audio/*,video/mp4,video/webm" class="hide"></div>
-<div class="cal hide" id="cal"><span id="aName" style="flex-basis:100%"></span>Căn đầu câu <span id="calN"></span>:
-<button id="nb">−0.3s</button><button id="na">+0.3s</button><button id="mk">Đặt tại vị trí đang nghe</button>
+<div class="cal hide" id="cal"><span id="aName" style="flex-basis:100%"></span>Căn câu:
+<button id="autoA">Tự căn lại</button><button id="manA">Căn bằng tay</button><span>· Câu <span id="calN"></span>:</span><button id="nb">−0.3s</button><button id="na">+0.3s</button><button id="mk">Đặt tại đây</button>
 </div>
 <div class="body" id="pD">
 <label class="mode">Chọn chế độ:
@@ -280,8 +280,12 @@ textarea{min-height:280px;resize:vertical;line-height:1.6}
 .st{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
 .st div{background:var(--soft);border-radius:14px;padding:10px 12px}
 .st b{display:block;font-family:Fredoka,sans-serif;font-size:26px;color:var(--acc);font-weight:600;line-height:1.1}
+.syn{position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--card);border-top:3px solid var(--acc);padding:16px 20px 22px;box-shadow:0 -6px 20px #0003;text-align:center}
+.syn #synS{font-size:20px;margin:6px auto 12px;max-width:760px;font-weight:700}
+.syn button{min-height:52px;margin:4px;font-size:17px}
 </style>
 <div class="done" id="doneBar"><button id="doneB">HOÀN THÀNH &amp; HỌC BÀI TIẾP THEO <svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div>
+<div class="syn hide" id="syn"><p class="small" id="synH" style="margin:0"></p><p id="synS"></p><button class="btn pri" id="synB">Câu này bắt đầu ▶</button><button class="btn" id="synX">Dừng</button></div>
 <div class="dw hide" id="dwL"><div class="pn">
 <h3>Bài học <button data-close aria-label="Đóng">×</button></h3>
 <div class="ll" id="llL"></div>
@@ -340,7 +344,7 @@ const pool=w.filter(i=>toks[i].length>2||/\d/.test(toks[i])).map(i=>[i,r()]).sor
 const rest=w.filter(i=>!pool.includes(i)).map(i=>[i,r()]).sort((a,b)=>a[1]-b[1]).map(a=>a[0]);
 return new Set([...pool,...rest].slice(0,Math.max(1,Math.round(w.length*level/100))));
 }
-let spk=[],speakers=[],cur=null,sents=[],idx=0,prog=null,times=[],mode='',playing=false,endAt=null,rafId=0,contMode=false,autoT=0,muted=false,tab='d';
+let curBlob=null,aligning=false,syncI=-1,oldTimes=null,spk=[],speakers=[],cur=null,sents=[],idx=0,prog=null,times=[],mode='',playing=false,endAt=null,rafId=0,contMode=false,autoT=0,muted=false,tab='d';
 const aud=$('#aud');
 const progKey=id=>'mstrang.prog.'+id;
 const SPEEDS=[0.5,0.75,0.9,1,1.25,1.5];
@@ -415,17 +419,18 @@ const own=!cur.id.startsWith('sample');$('#att').classList.toggle('hide',!own);
 $('#attT').textContent=mode==='file'?'🎧 Đang dùng file: '+(cur.audioName||''):'Bài này đang đọc bằng giọng máy.';
 $('#attB').textContent=mode==='file'?'Đổi file nghe':'🎧 Gắn file nghe của bạn';
 times=cur.times?cur.times.slice():[];
-aud.removeAttribute('src');
+aud.removeAttribute('src');curBlob=null;
 if(mode==='file'){
 const b=await getAudio(cur.id);
-if(window.__tmp&&window.__tmp.id===cur.id){aud.src=URL.createObjectURL(window.__tmp.b);aud.load()}
-else if(b){aud.src=URL.createObjectURL(b);aud.load()}
+curBlob=window.__tmp&&window.__tmp.id===cur.id?window.__tmp.b:b;
+if(curBlob){aud.src=URL.createObjectURL(curBlob);aud.load()}
 }
 render();
+if(curBlob&&times.length<sents.length){const id=cur.id;autoAlign().then(ok=>{if(ok&&cur.id===id)msg('Đã tự căn câu theo file nghe. Câu nào lệch, bấm "Căn bằng tay" hoặc ±0.3s.','ok')})}
 if(mode==='file'&&!aud.src)msg('Không tìm thấy file âm thanh trên máy này. Mở "Thư viện" → Sửa để tải lại file.','bad');
 }
 function estimate(){
-const d=aud.duration;if(!isFinite(d)||!d||times.length===sents.length)return;
+const d=aud.duration;if(!isFinite(d)||!d||times.length>=sents.length)return;
 const w=sents.map(s=>s.length+12),tot=w.reduce((a,b)=>a+b,0);
 let acc=0;times=w.map(x=>{const t=acc/tot*d;acc+=x;return Math.max(0,t-0.15)});
 }
@@ -638,6 +643,64 @@ times[idx]=aud.currentTime;
 for(let j=idx+1;j<times.length;j++)if(times[j]<=times[j-1]+0.3)times[j]=times[j-1]+0.3;
 saveTimes();msg(`Đã đặt đầu câu ${idx+1} tại ${fmt(times[idx])}.`,'ok');
 };
+async function autoAlign(){
+if(!curBlob||aligning)return false;
+aligning=true;const id=cur.id;msg('Đang tự căn câu theo khoảng lặng trong file nghe…');
+try{
+const buf=await curBlob.arrayBuffer();
+const OC=window.OfflineAudioContext||window.webkitOfflineAudioContext;
+const ctx=new OC(1,1,8000);
+const ab=await new Promise((res,rej)=>{const p=ctx.decodeAudioData(buf,res,rej);if(p&&p.then)p.then(res,rej)});
+const sr=ab.sampleRate,ch=[];for(let c=0;c<ab.numberOfChannels;c++)ch.push(ab.getChannelData(c));
+const fr=0.02,hop=Math.max(1,Math.round(sr*fr)),N=Math.floor(ab.length/hop),rms=new Float32Array(N);
+for(let f=0;f<N;f++){let q=0;for(const d of ch)for(let k=f*hop,e=k+hop;k<e;k++)q+=d[k]*d[k];rms[f]=Math.sqrt(q/(hop*ch.length))}
+const sm=new Float32Array(N);for(let f=0;f<N;f++)sm[f]=(rms[Math.max(0,f-1)]+rms[f]+rms[Math.min(N-1,f+1)])/3;
+const so=Array.from(sm).sort((a,b)=>a-b),lo=so[Math.floor(N*0.1)],hi=so[Math.floor(N*0.9)],thr=lo+(hi-lo)*0.12;
+const sil=f=>sm[f]<thr;
+let first=0;while(first<N&&sil(first))first++;let last=N-1;while(last>0&&sil(last))last--;
+const S0=Math.max(0,first*fr-0.15),E=Math.min(ab.duration,(last+1)*fr+0.2);
+const C=[S0];
+for(let f=first;f<=last;){if(sil(f)){let g=f;while(g<=last&&sil(g))g++;if((g-f)*fr>=0.15){const t=Math.max(f*fr,g*fr-0.15);if(t>S0+0.3&&t<E-0.3)C.push(t)}f=g}else f++}
+C.push(E);
+const n=sents.length,m=C.length,w=sents.map(x=>x.replace(/\s+/g,' ').length+4);
+if(m<2)throw new Error('short');
+let best=null;
+for(let r=0.04;r<=0.115;r+=0.0075){
+let prev=new Float64Array(m).fill(Infinity);const bp=[];
+for(let j=0;j<m-1;j++)prev[j]=(C[j]-S0)*0.01;
+for(let i=1;i<n;i++){
+const curr=new Float64Array(m).fill(Infinity),b=new Int32Array(m).fill(-1),d=w[i-1]*r;
+for(let j=1;j<m-1;j++)for(let k=0;k<j;k++){if(prev[k]===Infinity)continue;const L=C[j]-C[k];if(L>d*3+4)continue;const c=prev[k]+(L-d)*(L-d)/(d+0.5);if(c<curr[j]){curr[j]=c;b[j]=k}}
+bp.push(b);prev=curr;
+}
+const d=w[n-1]*r;let bc=Infinity,bj=-1,be=-1;
+for(let j=0;j<m-1;j++){if(prev[j]===Infinity)continue;for(let e=j+1;e<m;e++){const L=C[e]-C[j];const c=prev[j]+(L-d)*(L-d)/(d+0.5)+(E-C[e])*0.01;if(c<bc){bc=c;bj=j;be=e}}}
+if(bj<0)continue;
+if(!best||bc<best.c){const st=[bj];for(let i=n-1;i>=1;i--)st.unshift(bp[i-1][st[0]]);if(st.every(x=>x>=0))best={c:bc,t:[...st.map(j=>C[j]),C[be]]}}
+}
+if(!best||cur.id!==id)throw new Error('none');
+times=best.t;saveTimes();aligning=false;render();return true;
+}catch(e){aligning=false;if(cur&&cur.id===id)msg('Không tự căn được file này. Bạn dùng "Căn bằng tay" nhé.','bad');return false}
+}
+$('#autoA').onclick=()=>{times=[];autoAlign().then(ok=>ok&&msg('Đã căn lại xong.','ok'))};
+function syncShow(){$('#synH').textContent=`Câu ${syncI+1}/${sents.length} · Bấm nút (hoặc phím Space) đúng lúc câu này BẮT ĐẦU được đọc`;$('#synS').textContent=sents[syncI]}
+function syncEnd(save){
+const k=syncI;syncI=-1;stop();$('#syn').classList.add('hide');const done=k>=sents.length;
+if(save&&k>=2){
+const d=aud.duration||0,a=times[k-1],rest=sents.slice(k-1),W=rest.reduce((s,x)=>s+x.length+4,0);
+if(k<sents.length&&d>a){let acc=a;for(let j=k-1;j<sents.length-1;j++){acc+=(sents[j].length+4)/W*(d-a);times[j+1]=acc}}
+times=times.slice(0,sents.length);saveTimes();render();msg(done?'Đã căn xong tất cả các câu.':`Đã căn ${k} câu đầu, các câu sau được ước lượng.`,'ok');
+}else{times=oldTimes||[];render();if(save)msg('Cần bấm ít nhất 2 câu để lưu.','bad')}
+}
+function syncTap(){if(syncI<0)return;times[syncI]=Math.max(0,aud.currentTime-0.2);syncI++;if(syncI>=sents.length)return syncEnd(true);syncShow()}
+$('#manA').onclick=()=>{
+if(!aud.src)return;
+stop();oldTimes=times.slice();times=[];syncI=0;syncShow();$('#syn').classList.remove('hide');
+aud.currentTime=0;contMode=true;playAud();
+};
+$('#synB').onclick=syncTap;
+$('#synX').onclick=()=>syncEnd(true);
+aud.addEventListener('ended',()=>{if(syncI>=0)syncEnd(true)});
 $('#attB').onclick=()=>$('#attF').click();
 $('#attF').onchange=async e=>{
 const f=e.target.files[0];e.target.value='';if(!f)return;
@@ -650,6 +713,7 @@ await open(l.id);msg('Đã gắn file '+f.name+'. Bấm Nghe lại để nghe t�
 };
 let ctrlOnly=false;
 document.addEventListener('keydown',e=>{
+if(syncI>=0){if(e.key===' '||e.key==='Enter'){e.preventDefault();syncTap()}else if(e.key==='Escape')syncEnd(true);return}
 if($('#v-luyen-nghe').classList.contains('hide')||!$('#dwL').classList.contains('hide')||!$('#dwS').classList.contains('hide'))return;
 if(e.key==='Control'){ctrlOnly=!e.repeat;return}
 ctrlOnly=false;
