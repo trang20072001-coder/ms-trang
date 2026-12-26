@@ -67,7 +67,10 @@ main{padding-block:18px 40px}
 .tabs{display:flex;gap:8px;margin-top:14px;overflow-x:auto;scrollbar-width:none}
 .tabs button{flex:none;border-radius:14px;padding:0 18px;background:var(--soft);font-size:16px}
 .tabs button[aria-selected=true]{background:var(--tint);color:var(--acc)}
-.pl{display:flex;align-items:center;gap:12px;padding:12px 20px;border-block:1px solid var(--line)}
+.pl{display:flex;align-items:center;gap:12px;padding:12px 20px 6px;border-top:1px solid var(--line)}
+.lpw{display:flex;align-items:center;gap:10px;padding:0 20px 12px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute);font-weight:700}
+.lp{flex:1;height:5px;border-radius:9px;background:var(--line);overflow:hidden}
+.lp i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
 .pl button{width:44px;padding:0;display:grid;place-items:center;color:var(--ink);flex:none;border-radius:50%}
 .pl button:hover{background:var(--soft)}
 .pl input{flex:1;accent-color:var(--acc)}
@@ -137,6 +140,7 @@ main{padding-block:18px 40px}
 <div class="menu hide" id="spdM"><b>Tốc độ</b></div>
 </div>
 </div>
+<div class="lpw"><span>Tiến độ cả bài</span><div class="lp"><i id="lpI"></i></div><span id="lpT">0/0 câu</span></div>
 <div class="cal hide" id="cal"><span id="aName" style="flex-basis:100%"></span>Căn đầu câu <span id="calN"></span>:
 <button id="nb">−0.3s</button><button id="na">+0.3s</button><button id="mk">Đặt tại vị trí đang nghe</button>
 </div>
@@ -372,7 +376,8 @@ if(keep&&voices.some(v=>v.name===keep))sel.value=keep;
 }
 try{loadVoices();speechSynthesis.onvoiceschanged=loadVoices}catch(e){}
 const pickVoice=n=>voices.find(v=>v.name===n)||voices[0]||null;
-function setBar(f){$('#seek').value=Math.max(0,Math.min(1,f))*1000}
+function setBar(f){$('#seek').value=Math.max(0,Math.min(1,f||0))*1000}
+function bounds(i){const d=aud.duration||0;return [times[i]||0,times[i+1]??d]}
 function speak(text,vname,rate,onend,pitch,vobj,onb){
 try{
 speechSynthesis.cancel();
@@ -388,8 +393,8 @@ let p=pitch*(0.96+r*0.08),rt=speed*1.12*(0.97+r*0.06);
 if(/\?["'”’]*$/.test(s))p+=0.07;
 if(/!["'”’]*$/.test(s))rt*=1.04;
 if(s.split(/\s+/).length<=4)rt*=0.95;
-const n=sents.length;setBar(i/n);$('#tm').textContent=`${i+1}/${n}`;
-return speak(s,'',Math.min(rt,2),()=>{setBar((i+1)/n);onend&&onend()},Math.min(p,2),v,e=>setBar((i+Math.min(1,(e.charIndex||0)/s.length))/n));
+setBar(0);$('#tm').textContent=`Câu ${i+1}/${sents.length}`;
+return speak(s,'',Math.min(rt,2),()=>{setBar(1);onend&&onend()},Math.min(p,2),v,e=>setBar((e.charIndex||0)/s.length));
 }
 async function open(id){
 stop();
@@ -435,8 +440,9 @@ return `<input class="${cls}" data-i="${i}" data-a="${esc(t)}" value="${esc(v)}"
 const sc=$('#sent');sc.innerHTML=html;sc.classList.toggle('one',!bl.size||s.length<40);
 $('#cnt').textContent=`Câu ${idx+1} / ${sents.length}`+(spk[idx]?` · ${spk[idx]}`:'');
 $('#calN').textContent=idx+1;
-if(mode==='tts'){setBar(idx/sents.length);$('#tm').textContent=`${idx+1}/${sents.length}`}
-else if(aud.duration&&times.length){setBar((times[idx]||0)/aud.duration);$('#tm').textContent=fmt(times[idx]||0)}
+setBar(0);
+if(mode==='tts')$('#tm').textContent=`Câu ${idx+1}/${sents.length}`;
+else if(aud.duration&&times.length){const[a,b]=bounds(idx);$('#tm').textContent=`${fmt(0)} / ${fmt(b-a)}`}
 $('#chkT').textContent=st?'Câu tiếp':'Kiểm tra';
 msg(st==='ok'?'Chính xác! Ấn Enter để sang câu tiếp theo.':st==='shown'?'Đã xem đáp án. Ấn Enter để sang câu tiếp theo.':'',st==='ok'?'ok':'');
 side();trList();
@@ -446,6 +452,7 @@ if(f&&tab==='d'&&matchMedia('(hover:hover)').matches)f.focus({preventScroll:true
 function side(){
 $('#chips').innerHTML=sents.map((_,i)=>`<button data-j="${i}" class="${prog.st[i]||''} ${i===idx?'cur':''}" aria-label="Câu ${i+1}">${i+1}</button>`).join('');
 const st=Object.values(prog.st);
+$('#lpI').style.width=(sents.length?st.length/sents.length*100:0)+'%';$('#lpT').textContent=`${st.length}/${sents.length} câu`;
 $('#sDone').textContent=`${st.length}/${sents.length}`;
 $('#sAcc').textContent=st.length?Math.round(st.filter(x=>x==='ok').length/st.length*100)+'%':'–';
 }
@@ -578,11 +585,21 @@ const nx=()=>{if(!contMode||i>=sents.length){stop();return}const j=i++;trHi(j);s
 };
 function trHi(i){document.querySelectorAll('#trL li').forEach(li=>li.classList.toggle('cur',+li.dataset.j===i))}
 const fmt=t=>{t=Math.max(0,t||0);return String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0')};
-function updSeek(){const d=aud.duration||0;$('#seek').value=d?aud.currentTime/d*1000:0;$('#tm').textContent=fmt(aud.currentTime)}
+function updSeek(){
+const d=aud.duration||0,t=aud.currentTime;
+if(!d)return;
+if(!times.length){setBar(t/d);$('#tm').textContent=fmt(t);return}
+let j=idx;
+if(contMode){j=0;while(j+1<times.length&&times[j+1]<=t)j++}
+const[a,b]=bounds(j);setBar((t-a)/Math.max(0.1,b-a));$('#tm').textContent=`${fmt(t-a)} / ${fmt(b-a)}`;
+}
 $('#seek').oninput=e=>{
-if(mode==='tts'){const j=Math.min(sents.length-1,Math.floor(e.target.value/1000*sents.length));jump(j);return}
-const d=aud.duration;if(d){aud.currentTime=e.target.value/1000*d;updSeek()}
+if(mode==='tts')return;
+const d=aud.duration;if(!d)return;
+if(!times.length){aud.currentTime=e.target.value/1000*d;return}
+const[a,b]=bounds(idx);aud.currentTime=a+e.target.value/1000*(b-a);
 };
+$('#seek').onchange=()=>{if(mode==='tts')playSent()};
 $('#vol').onclick=()=>{muted=!muted;aud.muted=muted;$('#volW').style.display=muted?'none':'';$('#vol').setAttribute('aria-label',muted?'Bật tiếng':'Tắt tiếng')};
 function spdMenu(){
 let h='<b>Tốc độ</b><div class="sp">'+SPEEDS.map(s=>`<button role="menuitemradio" aria-checked="${s===speed}" data-s="${s}">${s===1?'Chuẩn':s+'×'}</button>`).join('')+'</div>';
