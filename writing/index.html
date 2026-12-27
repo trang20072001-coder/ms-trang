@@ -121,7 +121,7 @@ details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;f
 <p id="qvi"></p>
 <p class="note">Bấm vào cụm từ tô hồng để xem nghĩa.</p>
 <div id="see" role="group" aria-label="Cách xem"></div>
-<div id="trbox"><button class="btn" id="tr" type="button">Dịch lại</button> <span id="trs" role="status"></span><p class="note" id="trn"></p></div>
+<div id="trbox"><button class="btn" id="tr" type="button">Dịch lại</button> <span id="trs" role="status"></span><button class="btn" id="copy" type="button">Chép bài để dán sang web khác</button><p class="note" id="trn"></p></div>
 <div id="essay"></div>
 <div id="pop" role="status" hidden></div>
 <div class="acts" style="margin:8px 0 20px"><button class="btn main" id="go" type="button">Điền từ đoạn này</button></div>
@@ -793,6 +793,7 @@ const RE=()=>/\[([^\[\]|]+)(?:\|([^\[\]]*))?\]/g;
 const blanks=b=>[...b.matchAll(RE())].filter(m=>opts(m[1]).length);
 let mine=get('bai',[]),ans=get('traloi',{}),cur=get('dangmo',''),keys=[],now=0,showing=false,editing=null,undo=null;
 if(!Array.isArray(mine))mine=[];
+for(const l of mine)if(l.may&&!l.by&&!l.khung){delete l.vi;delete l.qvi;delete l.may}
 const all=()=>[...mine,...BUILTIN];
 const lesson=()=>all().find(x=>x.id===cur)||all()[0];
 const boxes=()=>[...$('text').querySelectorAll('input')];
@@ -910,8 +911,11 @@ async function browserMT(){
       // Quá lâu không phản hồi hoặc không tải thêm được thì chuyển sang cách dự phòng.
       let last=Date.now();
       const wait=(job,ms)=>new Promise((ok,no)=>{last=Date.now();const c=setInterval(()=>{if(Date.now()-last>ms){clearInterval(c);no(Error('slow'))}},300);job.then(v=>{clearInterval(c);ok(v)},e=>{clearInterval(c);no(e)})});
-      if(await wait(Translator.availability(o),3000)!=='unavailable'){
-        const t=await wait(Translator.create({...o,monitor(m){m.addEventListener('downloadprogress',e=>{last=Date.now();$('trs').textContent=`Đang tải bộ dịch của trình duyệt: ${Math.round(e.loaded*100)}%`})}}),20000);
+      const av=await wait(Translator.availability(o),3000);
+      if(av!=='unavailable'){
+        // Chrome chỉ cho tải bộ dịch sau khi người dùng bấm vào trang.
+        if(av!=='available'&&!navigator.userActivation?.isActive){$('trs').textContent='Bấm vào chỗ bất kỳ trên trang để web bắt đầu dịch.';await new Promise(k=>addEventListener('click',k,{once:true,capture:true}))}
+        const t=await wait(Translator.create({...o,monitor(m){m.addEventListener('downloadprogress',e=>{last=Date.now();$('trs').textContent=`Đang tải bộ dịch của trình duyệt: ${Math.round(e.loaded*100)}%`})}}),60000);
         await wait(t.translate('Hello.'),15000);return x=>t.translate(x);
       }
     }
@@ -924,18 +928,7 @@ async function memoryMT(x){
   const part=[];let c='';for(const w of x.split(' ')){if(new Blob([c+' '+w]).size>460){part.push(c);c=w}else c=c?c+' '+w:w}part.push(c);
   const o=[];for(const p of part)o.push(await one(p));return o.join(' ');
 }
-// Bộ dịch tải về chạy ngay trong trình duyệt (Helsinki-NLP opus-mt-en-vi), không giới hạn lượt.
-let localP=null;
-const localMT=()=>localP??=(async()=>{
-  const {pipeline}=await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1');
-  const got={};const p=await pipeline('translation','Xenova/opus-mt-en-vi',{dtype:'q8',device:'wasm',progress_callback:e=>{if(e.status==='progress'&&e.total){got[e.file]=[e.loaded,e.total];const v=Object.values(got),a=v.reduce((n,x)=>n+x[0],0),b=v.reduce((n,x)=>n+x[1],0);$('trs').textContent=`Đang tải bộ dịch, chỉ cần một lần: ${Math.round(a/1e6)}/${Math.round(b/1e6)} MB`}}});
-  return async x=>(await p(x,{max_new_tokens:256}))[0].translation_text;
-})().catch(e=>{localP=null;throw e});
-// Thử lần lượt: bộ dịch của trình duyệt, MyMemory, rồi bộ dịch tải về.
-async function translator(){
-  const own=await browserMT();if(own)return own;let mem=true;
-  return async x=>{if(mem)try{return await memoryMT(x)}catch{mem=false}return(await localMT())(x)};
-}
+const translator=async()=>await browserMT()||memoryMT;
 // Trong Claude, trang nhờ Claude dịch và phân tích cả đoạn.
 async function claudeAsk(){
   if(!self.claude?.use)return null;
@@ -971,7 +964,7 @@ async function dich(id){
         if(d.de&&!l.qvi)l.qvi=String(d.de);
         const bs=l.body.trim().split(/\n\s*\n/);
         if(Array.isArray(d.tu)&&d.tu.length===blanks(bs[a]).length){let n=0;bs[a]=bs[a].replace(RE(),(m,w)=>opts(w).length?`[${w}|${String(d.tu[n++]).replace(/[\[\]|]/g,'')}]`:m);l.body=bs.join('\n\n')}
-        l.may=true;put('bai',mine);if(cur===id&&$('form').hidden&&get('doc',true)){const y=scrollY;render();scrollTo(0,y)}
+        l.may=true;l.by=2;put('bai',mine);if(cur===id&&$('form').hidden&&get('doc',true)){const y=scrollY;render();scrollTo(0,y)}
       }
     }catch(e){if(e.message==='edited')throw e}
     left=todo.filter(a=>l.vi[a].some(t=>!t));
@@ -979,11 +972,11 @@ async function dich(id){
       const go=await translator(),all=left.reduce((n,a)=>n+ps[a].length,0);let n=0;
       for(const a of left)for(let i=0;i<ps[a].length;i++){
         n++;if(l.vi[a][i])continue;if(cur===id)$('trs').textContent=`Đang dịch câu ${n}/${all}…`;
-        const t=await go(plain(ps[a][i]));if(!same())throw Error('edited');l.vi[a][i]=t;l.may=true;fillTr(id,a,i,t);put('bai',mine);
+        const t=await go(plain(ps[a][i]));if(!same())throw Error('edited');l.vi[a][i]=t;l.may=true;l.by=2;fillTr(id,a,i,t);put('bai',mine);
       }
       if(l.q&&!l.qvi)l.qvi=await go(l.q.replace(/\n/g,' '));
     }
-  }catch(e){if(e.message!=='edited')msg='Chưa dịch được. Kiểm tra mạng rồi bấm Dịch lại.'}
+  }catch(e){if(e.message!=='edited')msg=self.claude?.use?'Chưa dịch được. Nếu trang hỏi quyền dùng Claude, hãy đồng ý rồi bấm Dịch lại.':e.message==='quota'?'Đã hết lượt dịch miễn phí hôm nay. Mở trang bằng Chrome hoặc Edge bản mới trên máy tính rồi bấm Dịch lại.':'Chưa dịch được. Kiểm tra mạng rồi bấm Dịch lại.'}
   busy='';put('bai',mine);if(lesson().id===id&&$('form').hidden){const y=scrollY;$('qvi').textContent=l.qvi||'';render();scrollTo(0,y)}$('trs').textContent=msg;
   if(cur!==id)autoDich();
 }
@@ -1016,7 +1009,7 @@ function render(){
         +(ro?`<h4>Vai trò trong bài</h4><p class="row">${esc(ro)}</p>`:'');
       return`<div class="sen"><p lang="en">${line(x)}</p>${tx?`<p class="tr" ${ds}>${esc(tx)}</p>`:''}${box?`<div class="an">${box}</div>`:''}</div>`}).join(' ')+'</section>'}).join('');
   const own=mine.includes(l),lack=own&&lacks(l);
-  $('trbox').hidden=!own;$('tr').hidden=!lack||!!busy;if(!busy)$('trs').textContent='';
+  $('trbox').hidden=!own;$('tr').hidden=!lack||!!busy;$('copy').hidden=lack||!!busy;if(!busy)$('trs').textContent='';
   $('trn').textContent=(lack?'Web tự dịch bài này. Câu trong bài có thể được gửi tới dịch vụ dịch MyMemory. ':'')+(l.may?'Bản dịch và cấu trúc câu của bài này do máy làm, nên xem lại trước khi dạy. Bấm Sửa để chỉnh bản dịch.':'');
   $('pop').hidden=true;
   $('words').innerHTML=seen.flatMap(p=>blanks(p.t)).map(m=>{const w=opts(m[1])[0],[en,ipa]=l.info?.[w.toLowerCase()]||[],h=(m[2]||'').trim();
@@ -1055,6 +1048,8 @@ const step=rd=>{put('doc',rd);tab()},up=()=>$('view').scrollIntoView({block:'sta
 $('tdo').onclick=()=>step(false);$('tread').onclick=()=>step(true);
 $('go').onclick=()=>{step(false);up()};
 $('see').onclick=e=>{const b=e.target.closest('button');if(b){put('xem',+b.dataset.k);tab()}};
+$('copy').onclick=async()=>{const {title,q,body,info,tips,vi,qvi,khung,note,may}=lesson();
+  try{await navigator.clipboard.writeText(JSON.stringify({chepbai:1,title,q,body,info,tips,vi,qvi,khung,note,may,by:2}));$('trs').textContent='Đã chép. Mở web kia, bấm Thêm bài rồi dán. '}catch{$('trs').textContent='Trình duyệt không cho chép. '}};
 $('tr').onclick=()=>dich(lesson().id);
 $('parts').onclick=e=>{const b=e.target.closest('button');if(b){part=+b.dataset.k;render()}};
 $('level').onclick=e=>{const b=e.target.closest('button');if(b){lv=+b.dataset.k;put('muc',lv);render()}};
@@ -1100,7 +1095,15 @@ $('add').onclick=()=>{if($('form').hidden||editing){form(null);$('raw').focus()}
 $('edit').onclick=()=>{const l=lesson();form(l.id,{t:l.title,q:l.q,b:l.body,v:(l.vi||[]).map(p=>p.join('\n')).join('\n\n'),x:{info:l.info,tips:l.tips}})};
 $('form').oninput=()=>{count();draft()};
 const auto=()=>{
-  const d=parse($('raw').value),g=$('got');g.hidden=false;$('err').textContent='';
+  const g=$('got');g.hidden=false;$('err').textContent='';
+  let full=null;try{full=JSON.parse($('raw').value)}catch{}
+  if(full?.chepbai&&typeof full.body==='string'){
+    const {title,q,body,vi,info,tips,qvi,khung,note,may}=full,arr=x=>Array.isArray(x)?x:undefined;
+    $('ft').value=String(title||'');$('fq').value=String(q||'');$('fb').value=body;$('fv').value=(arr(vi)||[]).map(p=>[].concat(p).join('\n')).join('\n\n');
+    extra={info:info&&typeof info==='object'?info:{},tips:arr(tips),khung:arr(khung),note:arr(note),qvi:qvi?String(qvi):undefined,may:!!may,by:2};count();draft();
+    g.innerHTML=`<b>${esc(title||'')}</b><p>Bài đã có sẵn bản dịch và phân tích. Bấm Lưu bài.</p>`;return;
+  }
+  const d=parse($('raw').value);
   if(!d){g.textContent='Chưa tách được. Bài dán cần có phần bài mẫu và mục Answers liệt kê từ vựng.';return}
   $('ft').value=d.title;$('fq').value=d.q;$('fb').value=d.body;$('fv').value='';extra={info:d.info,tips:d.tips};count();draft();
   const n=blanks(d.body).length;
@@ -1119,7 +1122,7 @@ $('form').onsubmit=e=>{
   if(!blanks(body).length){$('more').open=true;$('err').textContent='Bài cần ít nhất một từ trong ngoặc vuông, ví dụ [protection|sự bảo vệ].';$('fb').focus();return}
   const tv=$('fv').value.trim();extra.vi=tv?tv.split(/\n\s*\n/).map(p=>p.split('\n').map(x=>x.trim()).filter(Boolean)):[];
   const old=mine.find(x=>x.id===editing);
-  if(old){tried.delete(old.id);if(old.body!==body){delete ans[old.id];delete old.khung;delete old.note}Object.assign(old,{title,q,body,...extra});cur=old.id}
+  if(old){tried.delete(old.id);old.by=2;if(old.body!==body){delete ans[old.id];delete old.khung;delete old.note}Object.assign(old,{title,q,body,...extra});cur=old.id}
   else{cur='b'+Date.now();mine.unshift({id:cur,title,q,body,...extra})}
   put('traloi',ans);const kept=put('bai',mine);close();
   if(!kept)say('Trình duyệt không cho lưu, bài sẽ mất khi đóng trang.');
