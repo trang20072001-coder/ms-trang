@@ -649,7 +649,7 @@ $('#sDone').textContent=`${st.length}/${sents.length}`;
 $('#sAcc').textContent=st.length?Math.round(st.filter(x=>x==='ok').length/st.length*100)+'%':'–';
 }
 function trList(){
-$('#trL').innerHTML=sents.map((s,i)=>`<li data-j="${i}" class="${i===idx?'cur':''}"><span class="n">${i+1}</span><span>${spk[i]?`<b>${esc(spk[i])}:</b> `:''}${esc(s)}</span></li>`).join('');
+hiJ=-1;$('#trL').innerHTML=sents.map((s,i)=>`<li data-j="${i}" class="${i===idx?'cur':''}"><span class="n">${i+1}</span><span>${spk[i]?`<b>${esc(spk[i])}:</b> `:''}${esc(s)}</span></li>`).join('');
 }
 function msg(t,c){const m=$('#msg');m.textContent=t;m.className='msg '+(c||'')}
 const gaps=()=>[...document.querySelectorAll('#sent .gap')];
@@ -681,9 +681,9 @@ function go(d){
 const n=idx+d;
 if(n<0)return;
 if(n>=sents.length){msg('🎉 Bạn đã hoàn thành cả bài! Bấm "Hoàn thành & học bài tiếp theo", hoặc "Làm lại bài" để luyện lại từ đầu.','ok');return}
-stop();idx=n;prog.idx=idx;store.set(progKey(cur.id),prog);render();playSent();
+stop();contJ=-1;idx=n;prog.idx=idx;store.set(progKey(cur.id),prog);render();playSent();
 }
-function jump(j){stop();idx=j;prog.idx=idx;store.set(progKey(cur.id),prog);render();playSent()}
+function jump(j){stop();contJ=-1;idx=j;prog.idx=idx;store.set(progKey(cur.id),prog);render();playSent()}
 $('#sent').addEventListener('input',e=>{
 const g=e.target;if(!g.classList.contains('gap'))return;
 g.classList.remove('bad');
@@ -730,7 +730,7 @@ $('#next').onclick=()=>go(1);
 $('#rep').onclick=()=>playSent();
 $('#lv').onchange=()=>{store.set('mstrang.lv.'+cur.id,level());render()};
 $('#chips').onclick=e=>{const b=e.target.closest('button');if(b){closeDw();jump(+b.dataset.j)}};
-$('#trL').onclick=e=>{const li=e.target.closest('li');if(li)jump(+li.dataset.j)};
+$('#trL').onclick=e=>{const li=e.target.closest('li');if(li)playFrom(+li.dataset.j)};
 function setTab(t){tab=t;$('#tabD').setAttribute('aria-selected',t==='d');$('#tabT').setAttribute('aria-selected',t==='t');$('#pD').classList.toggle('hide',t!=='d');$('#pT').classList.toggle('hide',t!=='t')}
 $('#tabD').onclick=()=>setTab('d');$('#tabT').onclick=()=>setTab('t');
 const icon=p=>$('#pIc').innerHTML=p?'<rect x="6" y="4" width="4" height="16" rx="1" fill="currentColor"/><rect x="14" y="4" width="4" height="16" rx="1" fill="currentColor"/>':'<path d="M7 4v16l13-8z" fill="currentColor"/>';
@@ -775,20 +775,30 @@ if(!aud.paused)rafId=requestAnimationFrame(tick);
 aud.addEventListener('ended',()=>{playing=false;icon(false);if(!contMode)sentEnded()});
 $('#play').onclick=()=>{
 if(playing){stop();return}
+if(mode!=='tts'&&aud.src&&times.length){const[a,b]=bounds(idx);const t=aud.currentTime,inCur=t>=a-0.5&&t<b-0.05,paused=contJ>=0&&t>=(times[contJ]||0)-0.5&&t<bounds(contJ)[1]-0.05;if(!inCur&&!paused)aud.currentTime=a}
+playCont(idx);
+};
+let hiJ=-1,contJ=-1;
+function trHi(i){if(i===hiJ)return;hiJ=i;document.querySelectorAll('#trL li').forEach(li=>li.classList.toggle('cur',+li.dataset.j===i));if(tab==='t'){const li=document.querySelector('#trL li[data-j="'+i+'"]');if(li)li.scrollIntoView({block:'center',behavior:'smooth'})}}
+function playCont(start){
 contMode=true;
 if(mode==='tts'){
-let i=idx;playing=true;icon(true);
+let i=start;playing=true;icon(true);
 const nx=()=>{if(!contMode||i>=sents.length){stop();return}const j=i++;trHi(j);sayIdx(j,()=>{if(!contMode)return;setTimeout(nx,spk[j+1]!==undefined&&spk[j+1]!==spk[j]?650:300)})};nx();
 }else if(aud.src)playAud();
-};
-function trHi(i){document.querySelectorAll('#trL li').forEach(li=>li.classList.toggle('cur',+li.dataset.j===i))}
+}
+function playFrom(j){
+stop();idx=j;prog.idx=j;store.set(progKey(cur.id),prog);render();hiJ=-1;trHi(j);
+if(mode!=='tts'){if(!aud.src)return msg('Bài này chưa có file âm thanh.','bad');estimate();aud.currentTime=times[j]||0}
+playCont(j);
+}
 const fmt=t=>{t=Math.max(0,t||0);return String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0')};
 function updSeek(){
 const d=aud.duration||0,t=aud.currentTime;
 if(!d)return;
 if(!times.length){setBar(t/d);$('#tm').textContent=fmt(t);return}
 let j=idx;
-if(contMode){j=0;while(j+1<times.length&&times[j+1]<=t)j++}
+if(contMode){j=0;while(j+1<times.length&&times[j+1]<=t)j++;if(syncI<0){trHi(j);contJ=j}}
 const[a,b]=bounds(j);setBar((t-a)/Math.max(0.1,b-a));$('#tm').textContent=`${fmt(t-a)} / ${fmt(b-a)}`;
 }
 $('#seek').oninput=e=>{e.target.style.setProperty('--p',e.target.value/10+'%');
