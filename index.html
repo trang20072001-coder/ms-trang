@@ -323,6 +323,7 @@ main,header,.sub{position:relative;z-index:1}
 <button id="clr"><svg width="18" height="18" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 9l6 6M15 9l-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Xoá hết</button>
 <button id="hint"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9V16h7v-2.1A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Gợi ý</button>
 <button id="show"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M5 21V4l13 5-13 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Đáp án</button>
+<button id="rst"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="rstT">Làm lại bài</span></button>
 </div>
 <div><label class="tg"><input type="checkbox" id="auto"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 10V9a3 3 0 0 1 3-3h13l-3-3M20 14v1a3 3 0 0 1-3 3H4l3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Tự động phát lại câu</label></div>
 <div class="keys">
@@ -474,6 +475,7 @@ textarea{min-height:280px;resize:vertical;line-height:1.6}
 <h3>Danh sách câu <button data-close aria-label="Đóng">×</button></h3>
 <div class="st"><div><b id="sDone">0</b><span class="small">câu đã xong</span></div><div><b id="sAcc">–</b><span class="small">tự điền đúng</span></div></div>
 <div class="chips" id="chips"></div>
+<button class="btn go" id="rst2">↺ Làm lại bài từ đầu</button>
 </div></div>
 <script>
 {
@@ -678,7 +680,7 @@ const f=gaps().find(g=>!g.readOnly);if(f)f.focus();
 function go(d){
 const n=idx+d;
 if(n<0)return;
-if(n>=sents.length){msg('🎉 Bạn đã hoàn thành cả bài! Bấm "Hoàn thành & học bài tiếp theo" bên dưới.','ok');return}
+if(n>=sents.length){msg('🎉 Bạn đã hoàn thành cả bài! Bấm "Hoàn thành & học bài tiếp theo", hoặc "Làm lại bài" để luyện lại từ đầu.','ok');return}
 stop();idx=n;prog.idx=idx;store.set(progKey(cur.id),prog);render();playSent();
 }
 function jump(j){stop();idx=j;prog.idx=idx;store.set(progKey(cur.id),prog);render();playSent()}
@@ -717,6 +719,12 @@ g.dispatchEvent(new Event('input',{bubbles:true}));
 $('#show').onclick=()=>{gaps().forEach(g=>{if(!g.readOnly){g.value=g.dataset.a;markHint(g.dataset.i)}});finish()};
 $('#clr').onclick=()=>{delete prog.st[idx];prog.ans[idx]={};if(prog.hint)delete prog.hint[idx];store.set(progKey(cur.id),prog);render();const f=gaps()[0];if(f)f.focus()};
 $('#chk').onclick=check;
+let rstT=0;
+function resetLesson(){stop();store.del(progKey(cur.id));prog={idx:0,st:{},ans:{}};idx=0;render();msg('Đã xoá tiến độ, bắt đầu luyện lại từ câu 1 nhé!','ok');document.querySelector('.scw').scrollIntoView({block:'center',behavior:'smooth'})}
+function askReset(b,lab){if(b.dataset.sure){clearTimeout(rstT);delete b.dataset.sure;lab.textContent=lab.dataset.t;b.style.background='';closeDw();resetLesson();return}
+b.dataset.sure=1;lab.dataset.t=lab.textContent;lab.textContent='Bấm lần nữa để xoá';b.style.background='var(--badbg)';clearTimeout(rstT);rstT=setTimeout(()=>{delete b.dataset.sure;lab.textContent=lab.dataset.t;b.style.background=''},3500)}
+$('#rst').onclick=()=>askReset($('#rst'),$('#rstT'));
+$('#rst2').onclick=()=>askReset($('#rst2'),$('#rst2'));
 $('#prev').onclick=()=>go(-1);
 $('#next').onclick=()=>go(1);
 $('#rep').onclick=()=>playSent();
