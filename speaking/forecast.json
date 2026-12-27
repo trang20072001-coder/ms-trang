@@ -117,7 +117,11 @@
    "src": [
     "ielts9",
     "score",
-    "study4"
+    "study4",
+    "onthi",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "When do you normally put on headphones?",
@@ -155,7 +159,10 @@
    "src": [
     "score",
     "onthi",
-    "study4"
+    "study4",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Are there many old buildings near your home?",
@@ -197,7 +204,10 @@
    "src": [
     "score",
     "onthi",
-    "study4"
+    "study4",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Are you interested in space?",
@@ -240,7 +250,11 @@
    "src": [
     "ielts9",
     "onthi",
-    "study4"
+    "study4",
+    "score",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Would you say you are a polite person?",
@@ -278,7 +292,12 @@
    "src": [
     "ielts9",
     "score",
-    "study4"
+    "study4",
+    "onthi",
+    "ladder",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Where do you see the most adverts?",
@@ -316,7 +335,10 @@
    "src": [
     "ielts9",
     "score",
-    "study4"
+    "study4",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Are you good at remembering people's names?",
@@ -354,7 +376,8 @@
    "last": "2026-12-27",
    "src": [
     "ielts9",
-    "onthi"
+    "onthi",
+    "score"
    ],
    "q": [
     "Do you often lose things?",
@@ -392,7 +415,9 @@
    "last": "2026-12-27",
    "src": [
     "onthi",
-    "clc"
+    "clc",
+    "ece",
+    "trang"
    ],
    "q": [
     "Do you keep your room tidy?",
@@ -435,7 +460,12 @@
     "actual",
     "bro",
     "catho",
-    "study4"
+    "study4",
+    "onthi",
+    "ladder",
+    "ece",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe a crowded place that you once visited.\nYou should say:\n– where it was\n– when you were there\n– who went with you\nand explain how you felt about being there."
@@ -480,7 +510,12 @@
     "actual",
     "bro",
     "catho",
-    "study4"
+    "study4",
+    "onthi",
+    "ladder",
+    "ece",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Why are some places always packed at weekends?",
@@ -504,7 +539,13 @@
    "src": [
     "bro",
     "catho",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "actual",
+    "real",
+    "trang"
    ],
    "q": [
     "Describe a hard choice you made that turned out well.\nYou should say:\n– what you had to decide\n– why it was not easy\n– how you made up your mind\nand explain why you are pleased with the result."
@@ -549,7 +590,13 @@
    "src": [
     "bro",
     "catho",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "actual",
+    "real",
+    "trang"
    ],
    "q": [
     "Should teenagers make big decisions on their own?",
@@ -574,7 +621,10 @@
    "src": [
     "ielts9",
     "vietop",
-    "study4"
+    "study4",
+    "score",
+    "actual",
+    "trang"
    ],
    "q": [
     "Describe an occasion when your plans had to change.\nYou should say:\n– what you had planned\n– what went wrong\n– what you did instead\nand explain how you felt in the end."
@@ -596,7 +646,10 @@
    "src": [
     "ielts9",
     "vietop",
-    "study4"
+    "study4",
+    "score",
+    "actual",
+    "trang"
    ],
    "q": [
     "Why do some people dislike sudden changes?",
@@ -620,7 +673,11 @@
    "src": [
     "vietop",
     "ladder",
-    "study4"
+    "study4",
+    "ielts9",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe a river or lake that is important in your country.\nYou should say:\n– where it is\n– what it looks like\n– how people use it\nand explain why it matters to people there."
@@ -642,7 +699,11 @@
    "src": [
     "vietop",
     "ladder",
-    "study4"
+    "study4",
+    "ielts9",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "How do rivers help local economies?",
@@ -665,7 +726,11 @@
    "last": "2026-12-27",
    "src": [
     "vietop",
-    "ladder"
+    "ladder",
+    "score",
+    "onthi",
+    "actual",
+    "trang"
    ],
    "q": [
     "Describe a dish your family has on special days.\nYou should say:\n– what the dish is\n– how it is made\n– when you have it\nand explain why it is special to you."
@@ -708,7 +773,11 @@
    "last": "2026-12-27",
    "src": [
     "vietop",
-    "ladder"
+    "ladder",
+    "score",
+    "onthi",
+    "actual",
+    "trang"
    ],
    "q": [
     "Why is food such a big part of celebrations?",
@@ -732,7 +801,13 @@
    "src": [
     "actual",
     "vega",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "catho",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe someone you know who always seems happy.\nYou should say:\n– who this person is\n– how you met\n– what makes them cheerful\nand explain how they affect the people around them."
@@ -776,7 +851,13 @@
    "src": [
     "actual",
     "vega",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "catho",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Does money make people happier?",
@@ -800,7 +881,13 @@
    "src": [
     "ielts9",
     "vega",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "actual",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe a person older than you that you respect.\nYou should say:\n– who this person is\n– how you know them\n– what they have done\nand explain why you look up to them."
@@ -822,7 +909,13 @@
    "src": [
     "ielts9",
     "vega",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "actual",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "What can young people learn from the older generation?",
@@ -845,7 +938,10 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "real"
+    "real",
+    "score",
+    "onthi",
+    "catho"
    ],
    "q": [
     "Describe a film that you did not enjoy.\nYou should say:\n– what the film was about\n– where you saw it\n– what you had expected\nand explain why it let you down."
@@ -867,7 +963,10 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "real"
+    "real",
+    "score",
+    "onthi",
+    "catho"
    ],
    "q": [
     "Why do some expensive films fail?",
@@ -892,7 +991,14 @@
    "src": [
     "actual",
     "ece",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ladder",
+    "catho",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe somewhere very noisy that you have been to.\nYou should say:\n– where it was\n– why you were there\n– where the noise came from\nand explain how the noise affected you."
@@ -914,7 +1020,14 @@
    "src": [
     "actual",
     "ece",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ladder",
+    "catho",
+    "trang",
+    "vega27"
    ],
    "q": [
     "How does noise affect people’s health?",
@@ -937,7 +1050,15 @@
    "last": "2026-12-27",
    "src": [
     "catho",
-    "real"
+    "real",
+    "ielts9",
+    "onthi",
+    "actual",
+    "ladder",
+    "ece",
+    "clc",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe a person who helped you learn something useful.\nYou should say:\n– who this person is\n– what they taught you\n– how they taught it\nand explain how it has helped you since."
@@ -958,7 +1079,15 @@
    "last": "2026-12-27",
    "src": [
     "catho",
-    "real"
+    "real",
+    "ielts9",
+    "onthi",
+    "actual",
+    "ladder",
+    "ece",
+    "clc",
+    "trang",
+    "vega27"
    ],
    "q": [
     "What makes a good teacher?",
@@ -981,7 +1110,17 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ladder",
+    "vega",
+    "catho",
+    "ece",
+    "clc",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Do you enjoy travelling by car?",
@@ -1017,7 +1156,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "How often do you eat fruit and vegetables?",
@@ -1054,7 +1196,9 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Do you like watching comedy?",
@@ -1092,7 +1236,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Is it easy for you to get up early?",
@@ -1129,7 +1278,13 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ladder",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Did you listen to music much as a child?",
@@ -1206,7 +1361,13 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "catho",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Do you ever write letters by hand?",
@@ -1244,7 +1405,14 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "vega",
+    "ece",
+    "clc",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Do you often go to parks?",
@@ -1282,7 +1450,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Do you recycle at home?",
@@ -1320,7 +1493,10 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Did you enjoy science at school?",
@@ -1357,7 +1533,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "onthi",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "What do you remember most about secondary school?",
@@ -1394,7 +1574,13 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "real",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "How often do you buy shoes?",
@@ -1431,7 +1617,10 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "onthi",
+    "catho",
+    "trang"
    ],
    "q": [
     "Do you enjoy shopping?",
@@ -1468,7 +1657,13 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Do you like singing?",
@@ -1506,7 +1701,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "Which social media apps do you use?",
@@ -1543,7 +1742,17 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ladder",
+    "vega",
+    "vietop",
+    "ece",
+    "clc",
+    "trang",
+    "vega27"
    ],
    "q": [
     "What are you studying at the moment?",
@@ -1580,7 +1789,14 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ladder",
+    "vega",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Did you have a favourite teacher?",
@@ -1617,7 +1833,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ladder",
+    "vega",
+    "trang"
    ],
    "q": [
     "What kind of clothes do you usually wear?",
@@ -1658,7 +1879,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "What usually makes you tired?",
@@ -1695,7 +1921,15 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "real",
+    "catho",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Do you wear a watch?",
@@ -1732,7 +1966,13 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ladder",
+    "vega",
+    "real",
+    "trang"
    ],
    "q": [
     "Which websites do you visit most often?",
@@ -1769,7 +2009,13 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ladder",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Do you live in a house or a flat?",
@@ -1809,7 +2055,17 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ladder",
+    "vega",
+    "catho",
+    "ece",
+    "clc",
+    "trang",
+    "vega27"
    ],
    "q": [
     "What do you do for a living?",
@@ -1846,7 +2102,13 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "onthi",
+    "ladder",
+    "vega",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe a friend from your childhood you still remember.\nYou should say:\n– who this friend was\n– how you met\n– what you did together\nand explain why you remember them."
@@ -1868,7 +2130,13 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "onthi",
+    "ladder",
+    "vega",
+    "ece",
+    "trang"
    ],
    "q": [
     "Why do people lose touch with old friends?",
@@ -1894,7 +2162,8 @@
     "actual",
     "vietop",
     "real",
-    "study4"
+    "study4",
+    "trang"
    ],
    "q": [
     "Describe a law you would like your country to pass to protect nature.\nYou should say:\n– what the law would say\n– who it would affect\n– how it would work\nand explain why it is needed."
@@ -1917,7 +2186,8 @@
     "actual",
     "vietop",
     "real",
-    "study4"
+    "study4",
+    "trang"
    ],
    "q": [
     "Why do some people break environmental rules?",
@@ -1940,7 +2210,14 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "onthi",
+    "ladder",
+    "real",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe a party that followed an important occasion.\nYou should say:\n– what the occasion was\n– who was invited\n– what people did\nand explain how you felt about it."
@@ -1961,7 +2238,14 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "onthi",
+    "ladder",
+    "real",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "Why do people celebrate achievements?",
@@ -1983,7 +2267,9 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "ladder",
+    "real"
    ],
    "q": [
     "Describe a person who became much fitter.\nYou should say:\n– who the person is\n– what they did\n– how long it took\nand explain what you learned from them."
@@ -2003,7 +2289,9 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "ladder",
+    "real"
    ],
    "q": [
     "Why do many people give up exercising?",
@@ -2026,7 +2314,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "catho",
+    "trang"
    ],
    "q": [
     "Describe someone you know who managed to do something very hard.\nYou should say:\n– who the person is\n– what they wanted to do\n– what made it hard\nand explain how you felt about their success."
@@ -2047,7 +2339,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "catho",
+    "trang"
    ],
    "q": [
     "Is talent more important than effort?",
@@ -2070,7 +2366,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe a person you know who runs a business that does well.\nYou should say:\n– who the person is\n– what the business does\n– how it started\nand explain why you think it does well."
@@ -2091,7 +2392,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "What skills does a business owner need?",
@@ -2114,7 +2420,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe a person you know who learns languages easily.\nYou should say:\n– who the person is\n– which languages they speak\n– how they learn\nand explain why they are so good at it."
@@ -2135,7 +2445,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "At what age should children start a foreign language?",
@@ -2159,7 +2473,11 @@
    "src": [
     "actual",
     "ielts9",
-    "study4"
+    "study4",
+    "onthi",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe a person who is skilled at making things.\nYou should say:\n– who the person is\n– what they make\n– how they learned\nand explain what you think of their work."
@@ -2181,7 +2499,11 @@
    "src": [
     "actual",
     "ielts9",
-    "study4"
+    "study4",
+    "onthi",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "Are handmade things better than factory products?",
@@ -2204,7 +2526,13 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "catho"
+    "catho",
+    "score",
+    "onthi",
+    "ladder",
+    "real",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe someone you know who is liked by many people.\nYou should say:\n– who the person is\n– how you know them\n– what they are like\nand explain why people enjoy their company."
@@ -2225,7 +2553,13 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "catho"
+    "catho",
+    "score",
+    "onthi",
+    "ladder",
+    "real",
+    "ece",
+    "trang"
    ],
    "q": [
     "Is being popular important for teenagers?",
@@ -2248,7 +2582,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe someone you know who enjoys growing things.\nYou should say:\n– who the person is\n– what they grow\n– where they grow it\nand explain why they enjoy it."
@@ -2270,7 +2608,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "Why do city people like having plants at home?",
@@ -2294,7 +2636,14 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ladder",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe a person you know who loves learning about the past.\nYou should say:\n– who the person is\n– what period they like\n– how they learn about it\nand explain why it interests them."
@@ -2315,7 +2664,14 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ladder",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "Is history an important school subject?",
@@ -2338,7 +2694,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "catho",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe a person you know who takes a lot of photos.\nYou should say:\n– who the person is\n– what they photograph\n– what they do with the pictures\nand explain how you feel about their hobby."
@@ -2360,7 +2721,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "catho",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Why do people take so many photos today?",
@@ -2383,7 +2749,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe a home you visited and liked, but would not choose to live in.\nYou should say:\n– whose home it was\n– where it was\n– what it was like\nand explain why you would not live there."
@@ -2404,7 +2773,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "What do young people look for in a home?",
@@ -2428,7 +2800,14 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ladder",
+    "ece",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe a place where you once felt very bored.\nYou should say:\n– where it was\n– why you were there\n– what you did there\nand explain why it was so boring."
@@ -2450,7 +2829,14 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ladder",
+    "ece",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Do people get bored more easily now?",
@@ -2474,7 +2860,8 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9"
    ],
    "q": [
     "Describe a holiday destination you would recommend.\nYou should say:\n– where it is\n– when you went\n– what you did there\nand explain why others should go."
@@ -2495,7 +2882,8 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9"
    ],
    "q": [
     "How does tourism affect local people?",
@@ -2561,7 +2949,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "ielts9",
+    "ladder",
+    "catho"
    ],
    "q": [
     "Describe a public building where you enjoy spending time.\nYou should say:\n– where it is\n– what it is used for\n– what it looks like\nand explain why you like being there."
@@ -2581,7 +2972,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "ielts9",
+    "ladder",
+    "catho"
    ],
    "q": [
     "Why are public buildings important to a city?",
@@ -2603,7 +2997,9 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "real",
+    "catho"
    ],
    "q": [
     "Describe a short journey you often make but do not enjoy.\nYou should say:\n– where you go\n– how you travel\n– how often you make the trip\nand explain why you dislike it."
@@ -2623,7 +3019,9 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "real",
+    "catho"
    ],
    "q": [
     "How could traffic in big cities be reduced?",
@@ -2645,7 +3043,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "score",
+    "catho",
+    "vega27"
    ],
    "q": [
     "Describe a sportsperson you know who performed well in a competition.\nYou should say:\n– who the person is\n– which event it was\n– how they did\nand explain how you felt about it."
@@ -2665,7 +3066,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "score",
+    "catho",
+    "vega27"
    ],
    "q": [
     "Is winning the most important thing in sport?",
@@ -2688,7 +3092,10 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Describe a story you like in which animals play a part.\nYou should say:\n– what the story is about\n– where you first heard it\n– which animals are in it\nand explain why you like it."
@@ -2709,7 +3116,10 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Why do children love animal stories?",
@@ -2732,7 +3142,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Describe a tall building that you either like or dislike.\nYou should say:\n– where it is\n– what it looks like\n– what it is used for\nand explain why you feel that way about it."
@@ -2753,7 +3167,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Why do cities build upwards?",
@@ -2777,7 +3195,10 @@
    "src": [
     "actual",
     "vega",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Describe a time when you changed your mind about something that mattered.\nYou should say:\n– what you used to think\n– what made you change\n– what you think now\nand explain how you feel about the change."
@@ -2800,7 +3221,10 @@
    "src": [
     "actual",
     "vega",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Why is it hard to admit being wrong?",
@@ -2824,7 +3248,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "onthi",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Describe a time when you had to be up very early.\nYou should say:\n– when it was\n– why you had to get up\n– what you did that day\nand explain how you felt."
@@ -2846,7 +3275,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "onthi",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Are people who get up early more successful?",
@@ -2869,7 +3303,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "score",
+    "onthi",
+    "catho",
+    "trang"
    ],
    "q": [
     "Describe a time when you had to listen to someone talk about something that bored you.\nYou should say:\n– who was talking\n– what it was about\n– where you were\nand explain how you reacted."
@@ -2889,7 +3327,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "score",
+    "onthi",
+    "catho",
+    "trang"
    ],
    "q": [
     "How can speakers keep people interested?",
@@ -2963,7 +3405,10 @@
    "src": [
     "actual",
     "catho",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Describe a time when staff in a shop or restaurant treated you well.\nYou should say:\n– where you were\n– who helped you\n– what they did\nand explain why it impressed you."
@@ -2985,7 +3430,10 @@
    "src": [
     "actual",
     "catho",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Why is good customer service important?",
@@ -3008,7 +3456,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "catho",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe something you saved up to buy.\nYou should say:\n– what you wanted\n– how you saved the money\n– how long it took\nand explain how you felt when you got it."
@@ -3029,7 +3482,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "catho",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Why do some people find it hard to save?",
@@ -3052,7 +3510,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Describe a sports event that you watched live.\nYou should say:\n– what the event was\n– where you watched it\n– who was with you\nand explain how you felt while watching."
@@ -3073,7 +3535,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Why do people enjoy watching sport together?",
@@ -3097,7 +3563,12 @@
    "src": [
     "actual",
     "ielts9",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe a time when you worked with other people on something.\nYou should say:\n– who was in the group\n– what you had to do\n– what your part was\nand explain how well it went."
@@ -3120,7 +3591,12 @@
    "src": [
     "actual",
     "ielts9",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "What makes a team work well?",
@@ -3235,7 +3711,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "onthi",
+    "catho",
+    "trang"
    ],
    "q": [
     "Describe something you do regularly that feels like a waste of time.\nYou should say:\n– what it is\n– when you do it\n– how long it takes\nand explain why you think it wastes your time."
@@ -3255,7 +3734,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "onthi",
+    "catho",
+    "trang"
    ],
    "q": [
     "Why do people waste time at work?",
@@ -3278,7 +3760,9 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Describe an advert that features a famous person.\nYou should say:\n– who is in it\n– what it is selling\n– where you saw it\nand explain what you think of it."
@@ -3299,7 +3783,9 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Why do companies use famous people in adverts?",
@@ -3321,7 +3807,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "onthi",
+    "real",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe something you have wanted to achieve for years.\nYou should say:\n– what the ambition is\n– when you first had it\n– what you have done about it\nand explain why it matters to you."
@@ -3341,7 +3831,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "actual"
+    "actual",
+    "onthi",
+    "real",
+    "ece",
+    "trang"
    ],
    "q": [
     "Do children and adults have different ambitions?",
@@ -3364,7 +3858,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "onthi",
+    "catho",
+    "trang"
    ],
    "q": [
     "Describe an evening with friends that you really enjoyed.\nYou should say:\n– when it was\n– where you went\n– what you did\nand explain why you enjoyed it so much."
@@ -3385,7 +3883,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "onthi",
+    "catho",
+    "trang"
    ],
    "q": [
     "Do people spend less time with friends as they get older?",
@@ -3450,7 +3952,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe a video you watched online and found interesting.\nYou should say:\n– what it was about\n– where you found it\n– how long it was\nand explain why it interested you."
@@ -3472,7 +3978,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "Can people learn well from online videos?",
@@ -3496,7 +4006,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "catho",
+    "trang"
    ],
    "q": [
     "Describe an interview with a well-known person that you saw.\nYou should say:\n– who was interviewed\n– where you saw it\n– what they talked about\nand explain what you thought of it."
@@ -3517,7 +4031,11 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "catho",
+    "trang"
    ],
    "q": [
     "Why are people interested in the lives of famous people?",
@@ -3585,7 +4103,11 @@
    "src": [
     "actual",
     "ielts9",
-    "study4"
+    "study4",
+    "score",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe a news story that got people in your area talking.\nYou should say:\n– what the news was\n– how you heard about it\n– how people reacted\nand explain why people were so interested."
@@ -3607,7 +4129,11 @@
    "src": [
     "actual",
     "ielts9",
-    "study4"
+    "study4",
+    "score",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "How do people get their news today?",
@@ -3630,7 +4156,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe someone you know who has long wanted a medical career.\nYou should say:\n– who the person is\n– which job they want\n– what they are doing to get there\nand explain why they chose this path."
@@ -3652,7 +4183,12 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "Why is medicine a respected career?",
@@ -3675,7 +4211,12 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Are street markets common where you live?",
@@ -3711,7 +4252,12 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Do you collect anything?",
@@ -3747,7 +4293,12 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "Do you enjoy long journeys?",
@@ -3783,7 +4334,12 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "vega",
+    "ece",
+    "trang"
    ],
    "q": [
     "What is your favourite food?",
@@ -3819,7 +4375,12 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "What do you mainly use a computer for?",
@@ -3855,7 +4416,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "onthi",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Do you carry many keys?",
@@ -3891,7 +4456,13 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ladder",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Do you often remember your dreams?",
@@ -3927,7 +4498,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "onthi",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "How often do you look in the mirror?",
@@ -3963,7 +4538,13 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "onthi",
+    "vega",
+    "ece",
+    "clc",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Do you like art?",
@@ -3999,7 +4580,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Do you wear sunglasses?",
@@ -4035,7 +4619,14 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "catho",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "What do you usually do in the evening?",
@@ -4071,7 +4662,13 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ladder",
+    "catho",
+    "ece",
+    "trang"
    ],
    "q": [
     "Did you like history at school?",
@@ -4107,7 +4704,12 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ladder",
+    "catho",
+    "trang"
    ],
    "q": [
     "What kind of films do you like?",
@@ -4144,7 +4746,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "clc"
    ],
    "q": [
     "Where is your hometown?",
@@ -4180,7 +4786,14 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ladder",
+    "catho",
+    "trang",
+    "vega27"
    ],
    "q": [
     "What sports do you like?",
@@ -4216,7 +4829,9 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Describe a place where the music is not to your taste.\nYou should say:\n– where it is\n– what kind of music they play\n– why you still go there\nand explain how the music makes you feel."
@@ -4236,7 +4851,9 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Should shops and cafés play music at all?",
@@ -4258,7 +4875,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Describe a place you would like to go to when you have free time.\nYou should say:\n– where it is\n– how you heard about it\n– what you would do there\nand explain why you want to go."
@@ -4278,7 +4898,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Why do some people prefer travelling close to home?",
@@ -4300,7 +4923,13 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ece",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe a person who is well known in your area.\nYou should say:\n– who the person is\n– what they do\n– how people know them\nand explain what you think of them."
@@ -4320,7 +4949,13 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "ece",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Why do some people want to be famous?",
@@ -4384,7 +5019,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Describe a city you have been to and hope to see again.\nYou should say:\n– where it is\n– when you went\n– what you did there\nand explain why you want to go back."
@@ -4404,7 +5043,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Why do people move to big cities?",
@@ -4426,7 +5069,14 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ladder",
+    "vega",
+    "ece",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe a quiet place where you would love to spend time.\nYou should say:\n– where it is\n– what it is like\n– what you would do there\nand explain why it appeals to you."
@@ -4446,7 +5096,14 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ladder",
+    "vega",
+    "ece",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Why is it hard to find peace in cities?",
@@ -4468,7 +5125,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe a gift you would like to buy for a friend.\nYou should say:\n– who the friend is\n– what you would buy\n– where you would get it\nand explain why you would choose it."
@@ -4488,7 +5149,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Is it difficult to choose a good gift?",
@@ -4552,7 +5217,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ladder",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe an experience that made you proud.\nYou should say:\n– what it was\n– when it happened\n– who shared it with you\nand explain why you felt proud."
@@ -4572,7 +5240,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ladder",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Should parents praise children often?",
@@ -4594,7 +5265,14 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "vega",
+    "ece",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe a person you met just once and would like to know better.\nYou should say:\n– who the person was\n– where you met\n– what you talked about\nand explain why you want to know more about them."
@@ -4615,7 +5293,14 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "onthi",
+    "vega",
+    "ece",
+    "trang",
+    "vega27"
    ],
    "q": [
     "How important are first impressions?",
@@ -4638,7 +5323,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe a course that left a strong impression on you.\nYou should say:\n– what the course was\n– where you took it\n– what you learned\nand explain why it impressed you."
@@ -4658,7 +5347,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "score",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Why do some people remember things better than others?",
@@ -4680,7 +5373,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe a special cake that someone gave you.\nYou should say:\n– who gave it to you\n– when you got it\n– what it was like\nand explain why it was special."
@@ -4700,7 +5396,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "ece",
+    "trang"
    ],
    "q": [
     "Why do people spend so much on food for special days?",
@@ -4722,7 +5421,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Describe a change you have made recently.\nYou should say:\n– what you changed\n– when you made the change\n– how hard it was\nand explain how it has affected you."
@@ -4742,7 +5445,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "trang",
+    "vega27"
    ],
    "q": [
     "Do young people adapt to change more easily?",
@@ -4764,7 +5471,9 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe something you did to help you learn another language.\nYou should say:\n– what you did\n– when you did it\n– how it worked\nand explain whether you would recommend it."
@@ -4784,7 +5493,9 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ece",
+    "trang"
    ],
    "q": [
     "What is the hardest part of learning a language?",
@@ -4806,7 +5517,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "Describe an enjoyable day out that cost very little.\nYou should say:\n– where you went\n– who was with you\n– what you did\nand explain why it was special."
@@ -4826,7 +5541,11 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "score",
+    "onthi",
+    "ece",
+    "trang"
    ],
    "q": [
     "Do people need money to have fun?",
@@ -4848,7 +5567,9 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Describe a happy event that you organised.\nYou should say:\n– what the event was\n– who came\n– how you prepared for it\nand explain how you felt when it was over."
@@ -4869,7 +5590,9 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "onthi",
+    "trang"
    ],
    "q": [
     "What makes someone good at organising events?",
@@ -4892,7 +5615,8 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ladder"
    ],
    "q": [
     "Describe an unusual meal you once had.\nYou should say:\n– what you ate\n– where you were\n– who you were with\nand explain why it was unusual."
@@ -4912,7 +5636,8 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ladder"
    ],
    "q": [
     "Why do people enjoy eating out?",
@@ -4934,7 +5659,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "onthi",
+    "trang"
    ],
    "q": [
     "Describe a time when you were stuck in traffic for a long time.\nYou should say:\n– where you were going\n– how long you waited\n– what you did\nand explain how you felt about it."
@@ -4954,7 +5682,10 @@
    "first": "2026-12-27",
    "last": "2026-12-27",
    "src": [
-    "study4"
+    "study4",
+    "ielts9",
+    "onthi",
+    "trang"
    ],
    "q": [
     "What is the best way to reduce traffic jams?",
@@ -4964,6 +5695,246 @@
    "samples": {},
    "k": [
     "traffic jam"
+   ]
+  },
+  {
+   "topic": "A skill you learned as a child",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "score",
+    "onthi",
+    "trang",
+    "vega27"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "learn child skill"
+   ],
+   "id": "aaskillyoulearnedasachild",
+   "part": 2,
+   "q": [
+    "Describe a skill you learned as a child.\nYou should say:\n– what it is\n– how you first came across it\n– how it is part of your life\nand explain why it matters to you."
+   ]
+  },
+  {
+   "topic": "A skill you learned as a child",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "score",
+    "onthi",
+    "trang",
+    "vega27"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "learn child skill"
+   ],
+   "id": "aaskillyoulearnedasachildp3",
+   "part": 3,
+   "q": [
+    "Why do people have different opinions about things like this?",
+    "How has technology affected this?",
+    "Will this be more or less important in the future?"
+   ]
+  },
+  {
+   "topic": "A natural place in your city that you enjoy visiting",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "score",
+    "onthi",
+    "trang"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "enjoy visit natural"
+   ],
+   "id": "aanaturalplaceinyourcitythatyouenjoyv",
+   "part": 2,
+   "q": [
+    "Describe a natural place in your city that you enjoy visiting.\nYou should say:\n– where it is\n– what it is like there\n– what people do there\nand explain how you feel about it."
+   ]
+  },
+  {
+   "topic": "A natural place in your city that you enjoy visiting",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "score",
+    "onthi",
+    "trang"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "enjoy visit natural"
+   ],
+   "id": "aanaturalplaceinyourcitythatyouenjoyvp3",
+   "part": 3,
+   "q": [
+    "Why do some places attract more visitors than others?",
+    "How have places like this changed over the years?",
+    "Who should look after places like this?"
+   ]
+  },
+  {
+   "topic": "A time you lost something in a public place",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "score"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "lost public"
+   ],
+   "id": "aatimeyoulostsomethinginapublicplace",
+   "part": 2,
+   "q": [
+    "Describe a time you lost something in a public place.\nYou should say:\n– when it happened\n– who was with you\n– what happened\nand explain how you felt about it."
+   ]
+  },
+  {
+   "topic": "A time you lost something in a public place",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "score"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "lost public"
+   ],
+   "id": "aatimeyoulostsomethinginapublicplacep3",
+   "part": 3,
+   "q": [
+    "Why do people remember some events better than others?",
+    "Do young and older people react differently to things like this?",
+    "How might this kind of experience change in the future?"
+   ]
+  },
+  {
+   "topic": "A person who you think wears unusual clothes",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "score",
+    "onthi"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "think cloth unusual"
+   ],
+   "id": "aapersonwhoyouthinkwearsunusualclothe",
+   "part": 2,
+   "q": [
+    "Describe a person who you think wears unusual clothes.\nYou should say:\n– who this person is\n– how you know about them\n– what they are like\nand explain how you feel about them."
+   ]
+  },
+  {
+   "topic": "A person who you think wears unusual clothes",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "score",
+    "onthi"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "think cloth unusual"
+   ],
+   "id": "aapersonwhoyouthinkwearsunusualclothep3",
+   "part": 3,
+   "q": [
+    "What do people usually admire in others?",
+    "How do the people around us influence us?",
+    "Do you think people are different from the past?"
+   ]
+  },
+  {
+   "topic": "A person you know who is very organized",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "score",
+    "trang"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "know organiz"
+   ],
+   "id": "aapersonyouknowwhoisveryorganized",
+   "part": 2,
+   "q": [
+    "Describe a person you know who is very organized.\nYou should say:\n– who this person is\n– how you know about them\n– what they are like\nand explain how you feel about them."
+   ]
+  },
+  {
+   "topic": "A person you know who is very organized",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "score",
+    "trang"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "know organiz"
+   ],
+   "id": "aapersonyouknowwhoisveryorganizedp3",
+   "part": 3,
+   "q": [
+    "What do people usually admire in others?",
+    "How do the people around us influence us?",
+    "Do you think people are different from the past?"
    ]
   }
  ]
