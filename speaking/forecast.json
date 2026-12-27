@@ -1065,7 +1065,8 @@
    ],
    "samples": {},
    "k": [
-    "taught you"
+    "taught you",
+    "skill child"
    ]
   },
   {
@@ -1096,7 +1097,8 @@
    ],
    "samples": {},
    "k": [
-    "taught you"
+    "taught you",
+    "skill child"
    ]
   },
   {
@@ -2325,7 +2327,8 @@
    ],
    "samples": {},
    "k": [
-    "difficult successful"
+    "difficult successful",
+    "something difficult"
    ]
   },
   {
@@ -2352,7 +2355,8 @@
    ],
    "samples": {},
    "k": [
-    "difficult successful"
+    "difficult successful",
+    "something difficult"
    ]
   },
   {
@@ -3674,7 +3678,9 @@
    "samples": {},
    "k": [
     "well-organi",
-    "well organi"
+    "well organi",
+    "very organized",
+    "organized person"
    ]
   },
   {
@@ -3698,7 +3704,9 @@
    "samples": {},
    "k": [
     "well-organi",
-    "well organi"
+    "well organi",
+    "very organized",
+    "organized person"
    ]
   },
   {
@@ -5698,58 +5706,6 @@
    ]
   },
   {
-   "topic": "A skill you learned as a child",
-   "vi": "Đề mới được thêm tự động",
-   "status": "reported",
-   "season": "",
-   "first": "2026-12-27",
-   "last": "2026-12-27",
-   "src": [
-    "ielts9",
-    "score",
-    "onthi",
-    "trang",
-    "vega27"
-   ],
-   "samples": {},
-   "auto": true,
-   "k": [
-    "learn child skill"
-   ],
-   "id": "aaskillyoulearnedasachild",
-   "part": 2,
-   "q": [
-    "Describe a skill you learned as a child.\nYou should say:\n– what it is\n– how you first came across it\n– how it is part of your life\nand explain why it matters to you."
-   ]
-  },
-  {
-   "topic": "A skill you learned as a child",
-   "vi": "Đề mới được thêm tự động",
-   "status": "reported",
-   "season": "",
-   "first": "2026-12-27",
-   "last": "2026-12-27",
-   "src": [
-    "ielts9",
-    "score",
-    "onthi",
-    "trang",
-    "vega27"
-   ],
-   "samples": {},
-   "auto": true,
-   "k": [
-    "learn child skill"
-   ],
-   "id": "aaskillyoulearnedasachildp3",
-   "part": 3,
-   "q": [
-    "Why do people have different opinions about things like this?",
-    "How has technology affected this?",
-    "Will this be more or less important in the future?"
-   ]
-  },
-  {
    "topic": "A natural place in your city that you enjoy visiting",
    "vi": "Đề mới được thêm tự động",
    "status": "reported",
@@ -5884,52 +5840,6 @@
     "think cloth unusual"
    ],
    "id": "aapersonwhoyouthinkwearsunusualclothep3",
-   "part": 3,
-   "q": [
-    "What do people usually admire in others?",
-    "How do the people around us influence us?",
-    "Do you think people are different from the past?"
-   ]
-  },
-  {
-   "topic": "A person you know who is very organized",
-   "vi": "Đề mới được thêm tự động",
-   "status": "reported",
-   "season": "",
-   "first": "2026-12-27",
-   "last": "2026-12-27",
-   "src": [
-    "score",
-    "trang"
-   ],
-   "samples": {},
-   "auto": true,
-   "k": [
-    "know organiz"
-   ],
-   "id": "aapersonyouknowwhoisveryorganized",
-   "part": 2,
-   "q": [
-    "Describe a person you know who is very organized.\nYou should say:\n– who this person is\n– how you know about them\n– what they are like\nand explain how you feel about them."
-   ]
-  },
-  {
-   "topic": "A person you know who is very organized",
-   "vi": "Đề mới được thêm tự động",
-   "status": "reported",
-   "season": "",
-   "first": "2026-12-27",
-   "last": "2026-12-27",
-   "src": [
-    "score",
-    "trang"
-   ],
-   "samples": {},
-   "auto": true,
-   "k": [
-    "know organiz"
-   ],
-   "id": "aapersonyouknowwhoisveryorganizedp3",
    "part": 3,
    "q": [
     "What do people usually admire in others?",
