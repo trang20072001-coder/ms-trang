@@ -19,7 +19,8 @@
    "id": "onthi",
    "name": "Ôn thi IELTS",
    "url": "https://onthiielts.com.vn/bo-de-du-doan-ielts-speaking-forecast-2027/",
-   "checked": "2026-12-27"
+   "checked": "2026-12-27",
+   "next": true
   },
   {
    "id": "actual",
@@ -55,7 +56,8 @@
    "id": "real",
    "name": "The Real IELTS",
    "url": "https://therealielts.vn/luyen-thi/speaking/forecast-quy-1-2027/",
-   "checked": "2026-12-27"
+   "checked": "2026-12-27",
+   "next": true
   },
   {
    "id": "catho",
@@ -74,6 +76,32 @@
    "name": "CLC Corp",
    "url": "https://anhnguclc.vn/bo-de-forecast-ielts-speaking-q4-2026/",
    "checked": "2026-12-27"
+  },
+  {
+   "id": "trang",
+   "name": "Tram Nguyen IELTS",
+   "url": "https://www.tramnguyenielts.com/post/ielts-speaking-forecast-quy1-2025",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "vega27",
+   "name": "IELTS Vega 1/2027",
+   "url": "https://www.ieltsvega.com/blog/recent-ielts-speaking-questions-january-2027",
+   "checked": "2026-12-27",
+   "next": true
+  },
+  {
+   "id": "lingua",
+   "name": "LinguaPractice",
+   "url": "https://linguapractice.com/ielts/speaking/recent-questions/2026-september-december",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "study4",
+   "name": "Study4",
+   "url": "https://study4.com/topics/ielts-speaking/",
+   "checked": "2026-12-27",
+   "fetch": false
   }
  ],
  "topics": [
@@ -88,7 +116,8 @@
    "last": "2026-12-27",
    "src": [
     "ielts9",
-    "score"
+    "score",
+    "study4"
    ],
    "q": [
     "When do you normally put on headphones?",
@@ -109,7 +138,10 @@
       }
      ]
     }
-   }
+   },
+   "k": [
+    "headphone"
+   ]
   },
   {
    "id": "oldbuildings",
@@ -122,7 +154,8 @@
    "last": "2026-12-27",
    "src": [
     "score",
-    "onthi"
+    "onthi",
+    "study4"
    ],
    "q": [
     "Are there many old buildings near your home?",
@@ -147,7 +180,10 @@
       }
      ]
     }
-   }
+   },
+   "k": [
+    "old building"
+   ]
   },
   {
    "id": "space",
@@ -160,7 +196,8 @@
    "last": "2026-12-27",
    "src": [
     "score",
-    "onthi"
+    "onthi",
+    "study4"
    ],
    "q": [
     "Are you interested in space?",
@@ -185,7 +222,11 @@
       }
      ]
     }
-   }
+   },
+   "k": [
+    "outer space",
+    "space travel"
+   ]
   },
   {
    "id": "politeness",
@@ -198,7 +239,8 @@
    "last": "2026-12-27",
    "src": [
     "ielts9",
-    "onthi"
+    "onthi",
+    "study4"
    ],
    "q": [
     "Would you say you are a polite person?",
@@ -219,7 +261,10 @@
       }
      ]
     }
-   }
+   },
+   "k": [
+    "polite"
+   ]
   },
   {
    "id": "adverts",
@@ -232,7 +277,8 @@
    "last": "2026-12-27",
    "src": [
     "ielts9",
-    "score"
+    "score",
+    "study4"
    ],
    "q": [
     "Where do you see the most adverts?",
@@ -253,7 +299,10 @@
       }
      ]
     }
-   }
+   },
+   "k": [
+    "advertisement"
+   ]
   },
   {
    "id": "names",
@@ -266,7 +315,8 @@
    "last": "2026-12-27",
    "src": [
     "ielts9",
-    "score"
+    "score",
+    "study4"
    ],
    "q": [
     "Are you good at remembering people's names?",
@@ -287,7 +337,11 @@
       }
      ]
     }
-   }
+   },
+   "k": [
+    "remembering name",
+    "name"
+   ]
   },
   {
    "id": "losing",
@@ -321,7 +375,11 @@
       }
      ]
     }
-   }
+   },
+   "k": [
+    "losing thing",
+    "lost and found"
+   ]
   },
   {
    "id": "tidy",
@@ -359,7 +417,10 @@
       }
      ]
     }
-   }
+   },
+   "k": [
+    "tidy"
+   ]
   },
   {
    "id": "crowded",
@@ -373,7 +434,8 @@
    "src": [
     "actual",
     "bro",
-    "catho"
+    "catho",
+    "study4"
    ],
    "q": [
     "Describe a crowded place that you once visited.\nYou should say:\n– where it was\n– when you were there\n– who went with you\nand explain how you felt about being there."
@@ -400,7 +462,10 @@
       }
      ]
     }
-   }
+   },
+   "k": [
+    "crowded place"
+   ]
   },
   {
    "id": "crowdedp3",
@@ -414,14 +479,18 @@
    "src": [
     "actual",
     "bro",
-    "catho"
+    "catho",
+    "study4"
    ],
    "q": [
     "Why are some places always packed at weekends?",
     "How can cities manage large crowds better?",
     "Do you think online services will make public places less crowded?"
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "crowded place"
+   ]
   },
   {
    "id": "decision",
@@ -434,7 +503,8 @@
    "last": "2026-12-27",
    "src": [
     "bro",
-    "catho"
+    "catho",
+    "study4"
    ],
    "q": [
     "Describe a hard choice you made that turned out well.\nYou should say:\n– what you had to decide\n– why it was not easy\n– how you made up your mind\nand explain why you are pleased with the result."
@@ -461,7 +531,11 @@
       }
      ]
     }
-   }
+   },
+   "k": [
+    "important decision",
+    "difficult decision"
+   ]
   },
   {
    "id": "decisionp3",
@@ -474,14 +548,19 @@
    "last": "2026-12-27",
    "src": [
     "bro",
-    "catho"
+    "catho",
+    "study4"
    ],
    "q": [
     "Should teenagers make big decisions on their own?",
     "Why do some people ask others before deciding?",
     "Is it better to decide quickly or slowly?"
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "important decision",
+    "difficult decision"
+   ]
   },
   {
    "id": "planchange",
@@ -494,12 +573,16 @@
    "last": "2026-12-27",
    "src": [
     "ielts9",
-    "vietop"
+    "vietop",
+    "study4"
    ],
    "q": [
     "Describe an occasion when your plans had to change.\nYou should say:\n– what you had planned\n– what went wrong\n– what you did instead\nand explain how you felt in the end."
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "change plan"
+   ]
   },
   {
    "id": "planchangep3",
@@ -512,14 +595,18 @@
    "last": "2026-12-27",
    "src": [
     "ielts9",
-    "vietop"
+    "vietop",
+    "study4"
    ],
    "q": [
     "Why do some people dislike sudden changes?",
     "Is careful planning always a good thing?",
     "What kinds of jobs require people to be flexible?"
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "change plan"
+   ]
   },
   {
    "id": "riverlake",
@@ -532,12 +619,16 @@
    "last": "2026-12-27",
    "src": [
     "vietop",
-    "ladder"
+    "ladder",
+    "study4"
    ],
    "q": [
     "Describe a river or lake that is important in your country.\nYou should say:\n– where it is\n– what it looks like\n– how people use it\nand explain why it matters to people there."
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "river lake"
+   ]
   },
   {
    "id": "riverlakep3",
@@ -550,14 +641,18 @@
    "last": "2026-12-27",
    "src": [
     "vietop",
-    "ladder"
+    "ladder",
+    "study4"
    ],
    "q": [
     "How do rivers help local economies?",
     "Why are many rivers becoming polluted?",
     "Who should be responsible for keeping lakes clean?"
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "river lake"
+   ]
   },
   {
    "id": "specialfood",
@@ -597,7 +692,10 @@
       }
      ]
     }
-   }
+   },
+   "k": [
+    "food special occasion"
+   ]
   },
   {
    "id": "specialfoodp3",
@@ -617,7 +715,10 @@
     "Are traditional recipes being forgotten?",
     "Should children learn to cook at school?"
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "food special occasion"
+   ]
   },
   {
    "id": "happyperson",
@@ -630,7 +731,8 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "vega"
+    "vega",
+    "study4"
    ],
    "q": [
     "Describe someone you know who always seems happy.\nYou should say:\n– who this person is\n– how you met\n– what makes them cheerful\nand explain how they affect the people around them."
@@ -657,7 +759,10 @@
       }
      ]
     }
-   }
+   },
+   "k": [
+    "happy person"
+   ]
   },
   {
    "id": "happypersonp3",
@@ -670,14 +775,18 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "vega"
+    "vega",
+    "study4"
    ],
    "q": [
     "Does money make people happier?",
     "Are children happier than adults?",
     "What can employers do to keep staff happy?"
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "happy person"
+   ]
   },
   {
    "id": "admireolder",
@@ -690,12 +799,16 @@
    "last": "2026-12-27",
    "src": [
     "ielts9",
-    "vega"
+    "vega",
+    "study4"
    ],
    "q": [
     "Describe a person older than you that you respect.\nYou should say:\n– who this person is\n– how you know them\n– what they have done\nand explain why you look up to them."
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "older admire"
+   ]
   },
   {
    "id": "admireolderp3",
@@ -708,14 +821,18 @@
    "last": "2026-12-27",
    "src": [
     "ielts9",
-    "vega"
+    "vega",
+    "study4"
    ],
    "q": [
     "What can young people learn from the older generation?",
     "Do older people get enough respect today?",
     "Should older people keep working if they want to?"
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "older admire"
+   ]
   },
   {
    "id": "badfilm",
@@ -733,7 +850,11 @@
    "q": [
     "Describe a film that you did not enjoy.\nYou should say:\n– what the film was about\n– where you saw it\n– what you had expected\nand explain why it let you down."
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "film like",
+    "movie disappointed"
+   ]
   },
   {
    "id": "badfilmp3",
@@ -753,7 +874,11 @@
     "Do you trust film reviews?",
     "Will cinemas survive in the age of streaming?"
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "film like",
+    "movie disappointed"
+   ]
   },
   {
    "id": "noisyplace",
@@ -766,12 +891,16 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "ece"
+    "ece",
+    "study4"
    ],
    "q": [
     "Describe somewhere very noisy that you have been to.\nYou should say:\n– where it was\n– why you were there\n– where the noise came from\nand explain how the noise affected you."
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "noisy place"
+   ]
   },
   {
    "id": "noisyplacep3",
@@ -784,14 +913,18 @@
    "last": "2026-12-27",
    "src": [
     "actual",
-    "ece"
+    "ece",
+    "study4"
    ],
    "q": [
     "How does noise affect people’s health?",
     "Why are cities getting louder?",
     "Should there be stricter rules about noise?"
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "noisy place"
+   ]
   },
   {
    "id": "taughtyou",
@@ -809,7 +942,10 @@
    "q": [
     "Describe a person who helped you learn something useful.\nYou should say:\n– who this person is\n– what they taught you\n– how they taught it\nand explain how it has helped you since."
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "taught you"
+   ]
   },
   {
    "id": "taughtyoup3",
@@ -829,7 +965,4006 @@
     "Can parents be better teachers than schools?",
     "Are practical skills more valuable than academic ones?"
    ],
-   "samples": {}
+   "samples": {},
+   "k": [
+    "taught you"
+   ]
+  },
+  {
+   "id": "cars",
+   "part": 1,
+   "topic": "Cars",
+   "vi": "Ô tô",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Do you enjoy travelling by car?",
+    "Did you like car trips as a child?",
+    "Would you like to own a car one day?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I do, as long as I'm not the one driving. I love watching the scenery go by with some music on. Long trips can be a bit tiring, though. I tend to nod off after an hour or so.",
+     "tu": [
+      {
+       "en": "nod off",
+       "vi": "ngủ gật"
+      },
+      {
+       "en": "as long as",
+       "vi": "miễn là"
+      }
+     ]
+    }
+   },
+   "k": [
+    "car"
+   ]
+  },
+  {
+   "id": "fruitveg",
+   "part": 1,
+   "topic": "Fruit and vegetables",
+   "vi": "Trái cây và rau củ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "How often do you eat fruit and vegetables?",
+    "Were there any you hated as a child?",
+    "Is fresh produce easy to buy where you live?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Pretty much every day, thanks to my mum. She won't let anyone leave the table without some greens. I'm especially fond of mangoes, which are in season right now. I could easily live on them.",
+     "tu": [
+      {
+       "en": "be fond of",
+       "vi": "thích"
+      },
+      {
+       "en": "in season",
+       "vi": "đang vào mùa"
+      }
+     ]
+    }
+   },
+   "k": [
+    "fruit vegetable"
+   ]
+  },
+  {
+   "id": "jokes",
+   "part": 1,
+   "topic": "Jokes and comedy",
+   "vi": "Chuyện cười và hài kịch",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Do you like watching comedy?",
+    "Are you good at telling jokes?",
+    "Who is the funniest person you know?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Absolutely, it's my favourite way to switch off. I usually go for short sketches rather than full films. Dry humour gets me every time. My sister doesn't find it funny at all, which makes me laugh even more.",
+     "tu": [
+      {
+       "en": "dry humour",
+       "vi": "hài hước tỉnh bơ"
+      },
+      {
+       "en": "get me every time",
+       "vi": "lần nào cũng làm tôi cười"
+      }
+     ]
+    }
+   },
+   "k": [
+    "joke",
+    "comedy"
+   ]
+  },
+  {
+   "id": "morningroutine",
+   "part": 1,
+   "topic": "Morning routine",
+   "vi": "Thói quen buổi sáng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Is it easy for you to get up early?",
+    "What is the first thing you do after waking up?",
+    "Has your morning routine changed over the years?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Not at all, I'm afraid. I need at least two alarms, and I still struggle. If I've got an early class, I put my phone across the room. That forces me to get out of bed and turn it off.",
+     "tu": [
+      {
+       "en": "struggle",
+       "vi": "chật vật"
+      },
+      {
+       "en": "force me to",
+       "vi": "buộc tôi phải"
+      }
+     ]
+    }
+   },
+   "k": [
+    "morning routine"
+   ]
+  },
+  {
+   "id": "musicnow",
+   "part": 1,
+   "topic": "Music",
+   "vi": "Âm nhạc",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Did you listen to music much as a child?",
+    "Do you listen to music while studying?",
+    "Is there a kind of music you can't stand?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "All the time, actually. My dad had an old radio that was never switched off. I knew the words to songs that were older than me. Even now, those tunes take me straight back to our kitchen.",
+     "tu": [
+      {
+       "en": "take me straight back to",
+       "vi": "đưa tôi quay về ngay"
+      },
+      {
+       "en": "never switched off",
+       "vi": "không bao giờ tắt"
+      }
+     ]
+    }
+   },
+   "k": [
+    "music"
+   ]
+  },
+  {
+   "id": "newthings",
+   "part": 1,
+   "topic": "Trying new things",
+   "vi": "Thử điều mới",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Do you like trying new things?",
+    "What new activity have you tried recently?",
+    "Is there something new you would be afraid to try?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I do, although I need a little push. Left to myself, I'd stick to what I know. Last month a friend dragged me along to a pottery class. I was hopeless at it, but I had a great time.",
+     "tu": [
+      {
+       "en": "need a little push",
+       "vi": "cần được thúc đẩy"
+      },
+      {
+       "en": "stick to",
+       "vi": "bám lấy"
+      },
+      {
+       "en": "be hopeless at",
+       "vi": "rất kém về"
+      }
+     ]
+    }
+   },
+   "k": [
+    "new things"
+   ]
+  },
+  {
+   "id": "letters",
+   "part": 1,
+   "topic": "Paper and handwritten letters",
+   "vi": "Giấy và thư viết tay",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Do you ever write letters by hand?",
+    "Do you prefer paper or a screen for taking notes?",
+    "Would you like to receive more handwritten letters?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Hardly ever these days. I might write a birthday card, but that's about it. The last proper letter I wrote was to a teacher who was retiring. It took me an hour, and my hand was killing me.",
+     "tu": [
+      {
+       "en": "hardly ever",
+       "vi": "hầu như không bao giờ"
+      },
+      {
+       "en": "that's about it",
+       "vi": "chỉ có vậy thôi"
+      }
+     ]
+    }
+   },
+   "k": [
+    "letter",
+    "handwrit"
+   ]
+  },
+  {
+   "id": "parks",
+   "part": 1,
+   "topic": "Parks and gardens",
+   "vi": "Công viên và vườn",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Do you often go to parks?",
+    "Is there a park near your home?",
+    "Did you play in parks as a child?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I try to go two or three times a week. There's a small one round the corner with a decent running path. I like it best just after sunrise. By eight o'clock, it's full of people dancing and playing badminton.",
+     "tu": [
+      {
+       "en": "round the corner",
+       "vi": "ngay gần nhà"
+      },
+      {
+       "en": "decent",
+       "vi": "khá ổn"
+      }
+     ]
+    }
+   },
+   "k": [
+    "park",
+    "garden"
+   ]
+  },
+  {
+   "id": "recycling",
+   "part": 1,
+   "topic": "Rubbish and recycling",
+   "vi": "Rác và tái chế",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Do you recycle at home?",
+    "Is there much litter in your area?",
+    "Did you learn about recycling at school?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "We do our best. We keep bottles and cardboard separate, and a lady collects them on Fridays. Food waste goes to my grandmother's garden. I'll admit we still use far too many plastic bags.",
+     "tu": [
+      {
+       "en": "do our best",
+       "vi": "cố hết sức"
+      },
+      {
+       "en": "keep separate",
+       "vi": "để riêng"
+      }
+     ]
+    }
+   },
+   "k": [
+    "recycl",
+    "rubbish"
+   ]
+  },
+  {
+   "id": "sciencep",
+   "part": 1,
+   "topic": "Science",
+   "vi": "Khoa học",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Did you enjoy science at school?",
+    "Which area of science interests you most?",
+    "Do you read about science these days?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Some of it, yes. Biology made perfect sense to me, but physics went right over my head. I loved the experiments more than the textbooks. We once set off the fire alarm, which made us famous for a week.",
+     "tu": [
+      {
+       "en": "go over my head",
+       "vi": "quá khó hiểu với tôi"
+      },
+      {
+       "en": "make sense",
+       "vi": "dễ hiểu, hợp lý"
+      }
+     ]
+    }
+   },
+   "k": [
+    "science"
+   ]
+  },
+  {
+   "id": "secondary",
+   "part": 1,
+   "topic": "Secondary school",
+   "vi": "Trường trung học",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "What do you remember most about secondary school?",
+    "Are you still in touch with your classmates?",
+    "Was your secondary school far from home?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "The breaks, to be honest. We'd rush to the canteen and fight over the last few sandwiches. I also remember a history teacher who told brilliant stories. He's the reason I still enjoy documentaries.",
+     "tu": [
+      {
+       "en": "rush to",
+       "vi": "chạy ùa tới"
+      },
+      {
+       "en": "fight over",
+       "vi": "tranh nhau"
+      }
+     ]
+    }
+   },
+   "k": [
+    "secondary school"
+   ]
+  },
+  {
+   "id": "shoes",
+   "part": 1,
+   "topic": "Shoes",
+   "vi": "Giày dép",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "How often do you buy shoes?",
+    "Do you choose shoes for comfort or for style?",
+    "Have you ever bought shoes online?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Once a year, if that. I wear them until they fall apart. When I do buy a pair, I'm willing to spend a bit more on quality. Cheap ones always end up hurting my feet.",
+     "tu": [
+      {
+       "en": "fall apart",
+       "vi": "hỏng, rời ra"
+      },
+      {
+       "en": "be willing to",
+       "vi": "sẵn lòng"
+      }
+     ]
+    }
+   },
+   "k": [
+    "shoes"
+   ]
+  },
+  {
+   "id": "shoppingp",
+   "part": 1,
+   "topic": "Shopping",
+   "vi": "Mua sắm",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Do you enjoy shopping?",
+    "Do you prefer small shops or big shopping centres?",
+    "What did you last spend money on?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "It depends what I'm shopping for. I can spend hours in a bookshop without getting bored. Clothes shopping, on the other hand, wears me out. I'd rather order online and hope for the best.",
+     "tu": [
+      {
+       "en": "wear me out",
+       "vi": "làm tôi mệt lử"
+      },
+      {
+       "en": "hope for the best",
+       "vi": "hy vọng mọi việc ổn"
+      }
+     ]
+    }
+   },
+   "k": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "singing",
+   "part": 1,
+   "topic": "Singing",
+   "vi": "Ca hát",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Do you like singing?",
+    "Did you learn to sing at school?",
+    "Do people in your country often sing together?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I love it, but only when nobody's listening. I've got a voice that empties rooms. My friends still drag me to karaoke now and then. After a couple of songs, I stop caring and just enjoy myself.",
+     "tu": [
+      {
+       "en": "now and then",
+       "vi": "thỉnh thoảng"
+      },
+      {
+       "en": "stop caring",
+       "vi": "thôi để ý"
+      }
+     ]
+    }
+   },
+   "k": [
+    "singing",
+    "sing"
+   ]
+  },
+  {
+   "id": "socialmedia",
+   "part": 1,
+   "topic": "Social media",
+   "vi": "Mạng xã hội",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Which social media apps do you use?",
+    "How much time do you spend on social media?",
+    "Do you often post things yourself?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Just a couple, mainly for keeping up with friends. I deleted one last year because it was eating up my evenings. I hardly post anything myself. I'm more of a silent reader.",
+     "tu": [
+      {
+       "en": "eat up",
+       "vi": "ngốn hết"
+      },
+      {
+       "en": "keep up with",
+       "vi": "theo dõi tin tức của"
+      }
+     ]
+    }
+   },
+   "k": [
+    "social media"
+   ]
+  },
+  {
+   "id": "studyp",
+   "part": 1,
+   "topic": "Study",
+   "vi": "Việc học",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "What are you studying at the moment?",
+    "Do you prefer studying alone or with others?",
+    "What would you like to study in the future?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I'm preparing for an English exam, so that takes up most of my time. It's intense, but I can feel myself improving. The speaking part is the most fun. Writing, I'm afraid, is still a work in progress.",
+     "tu": [
+      {
+       "en": "take up",
+       "vi": "chiếm"
+      },
+      {
+       "en": "a work in progress",
+       "vi": "việc còn đang hoàn thiện"
+      }
+     ]
+    }
+   },
+   "k": [
+    "study"
+   ]
+  },
+  {
+   "id": "teachers",
+   "part": 1,
+   "topic": "Teachers",
+   "vi": "Giáo viên",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Did you have a favourite teacher?",
+    "Would you like to be a teacher?",
+    "What kind of teachers do you learn best from?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I did, my literature teacher in year ten. She was strict, but she really believed in us. She'd write long comments on every essay. I've kept some of them to this day.",
+     "tu": [
+      {
+       "en": "believe in",
+       "vi": "tin tưởng"
+      },
+      {
+       "en": "to this day",
+       "vi": "cho đến tận bây giờ"
+      }
+     ]
+    }
+   },
+   "k": [
+    "teacher"
+   ]
+  },
+  {
+   "id": "clothes",
+   "part": 1,
+   "topic": "Clothes",
+   "vi": "Quần áo",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "What kind of clothes do you usually wear?",
+    "Do you dress differently at weekends?",
+    "Do you care about fashion?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Something comfortable, nine times out of ten. Jeans and a plain T-shirt are my uniform. I do make an effort for weddings and interviews. Otherwise, I can't be bothered with fashion.",
+     "tu": [
+      {
+       "en": "nine times out of ten",
+       "vi": "hầu hết các lần"
+      },
+      {
+       "en": "make an effort",
+       "vi": "cố gắng, đầu tư"
+      },
+      {
+       "en": "can't be bothered",
+       "vi": "chẳng buồn"
+      }
+     ]
+    }
+   },
+   "k": [
+    "clothes"
+   ]
+  },
+  {
+   "id": "tiredness",
+   "part": 1,
+   "topic": "Tiredness",
+   "vi": "Sự mệt mỏi",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "What usually makes you tired?",
+    "What do you do when you feel tired?",
+    "Do you feel more tired in the morning or the evening?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Staring at a screen all day, more than anything. By five o'clock, my eyes are sore and my brain has switched off. Oddly enough, exercise helps. A short run wakes me up better than coffee does.",
+     "tu": [
+      {
+       "en": "oddly enough",
+       "vi": "lạ thay"
+      },
+      {
+       "en": "more than anything",
+       "vi": "hơn hết thảy"
+      }
+     ]
+    }
+   },
+   "k": [
+    "tired"
+   ]
+  },
+  {
+   "id": "watches",
+   "part": 1,
+   "topic": "Wearing a watch",
+   "vi": "Đeo đồng hồ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Do you wear a watch?",
+    "Have you ever been given a watch?",
+    "Do you think watches are still useful?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Not every day, because my phone tells me the time. I do have one for exams, since phones aren't allowed. It's a simple thing with a black strap. I feel oddly grown-up whenever I put it on.",
+     "tu": [
+      {
+       "en": "not every day",
+       "vi": "không phải ngày nào cũng"
+      },
+      {
+       "en": "grown-up",
+       "vi": "ra dáng người lớn"
+      }
+     ]
+    }
+   },
+   "k": [
+    "watch"
+   ]
+  },
+  {
+   "id": "websites",
+   "part": 1,
+   "topic": "Websites",
+   "vi": "Trang web",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Which websites do you visit most often?",
+    "What makes a website easy to use?",
+    "Have you ever thought of making your own website?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "News sites first thing in the morning, then learning sites later on. I also check a weather page almost religiously. If a site is full of pop-ups, I close it straight away. Life's too short for that.",
+     "tu": [
+      {
+       "en": "almost religiously",
+       "vi": "đều như vắt chanh"
+      },
+      {
+       "en": "straight away",
+       "vi": "ngay lập tức"
+      }
+     ]
+    }
+   },
+   "k": [
+    "website"
+   ]
+  },
+  {
+   "id": "homenow",
+   "part": 1,
+   "topic": "Where you live now",
+   "vi": "Nơi bạn đang sống",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Do you live in a house or a flat?",
+    "Which room do you spend the most time in?",
+    "What would you change about your home?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I'm in a small flat with two friends. It's nothing fancy, but it gets plenty of light. The kitchen is where everything happens. We usually end up chatting there until far too late.",
+     "tu": [
+      {
+       "en": "nothing fancy",
+       "vi": "không có gì sang trọng"
+      },
+      {
+       "en": "plenty of",
+       "vi": "nhiều"
+      }
+     ]
+    }
+   },
+   "k": [
+    "living now",
+    "live now",
+    "your home",
+    "accommodation"
+   ]
+  },
+  {
+   "id": "workp",
+   "part": 1,
+   "topic": "Work",
+   "vi": "Công việc",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "What do you do for a living?",
+    "What do you like about your job?",
+    "Would you like to change jobs in the future?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I work part time at a language centre. I mostly answer calls and help new students settle in. It's not my dream job, but the people are lovely. It has also done wonders for my confidence.",
+     "tu": [
+      {
+       "en": "settle in",
+       "vi": "ổn định, làm quen"
+      },
+      {
+       "en": "do wonders for",
+       "vi": "có tác dụng lớn với"
+      }
+     ]
+    }
+   },
+   "k": [
+    "work"
+   ]
+  },
+  {
+   "id": "childfriend",
+   "part": 2,
+   "topic": "A childhood friend",
+   "vi": "Một người bạn thời thơ ấu",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a friend from your childhood you still remember.\nYou should say:\n– who this friend was\n– how you met\n– what you did together\nand explain why you remember them."
+   ],
+   "samples": {},
+   "k": [
+    "friend child",
+    "childhood friend"
+   ]
+  },
+  {
+   "id": "childfriendp3",
+   "part": 3,
+   "topic": "A childhood friend",
+   "vi": "Một người bạn thời thơ ấu",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Why do people lose touch with old friends?",
+    "Is it harder to make friends as an adult?",
+    "Can online friends be real friends?"
+   ],
+   "samples": {},
+   "k": [
+    "friend child",
+    "childhood friend"
+   ]
+  },
+  {
+   "id": "envlaw",
+   "part": 2,
+   "topic": "A new environmental law",
+   "vi": "Một đạo luật mới về môi trường",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "vietop",
+    "real",
+    "study4"
+   ],
+   "q": [
+    "Describe a law you would like your country to pass to protect nature.\nYou should say:\n– what the law would say\n– who it would affect\n– how it would work\nand explain why it is needed."
+   ],
+   "samples": {},
+   "k": [
+    "law environment"
+   ]
+  },
+  {
+   "id": "envlawp3",
+   "part": 3,
+   "topic": "A new environmental law",
+   "vi": "Một đạo luật mới về môi trường",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "vietop",
+    "real",
+    "study4"
+   ],
+   "q": [
+    "Why do some people break environmental rules?",
+    "Should companies pay for the pollution they cause?",
+    "Is teaching children better than punishing adults?"
+   ],
+   "samples": {},
+   "k": [
+    "law environment"
+   ]
+  },
+  {
+   "id": "partyevent",
+   "part": 2,
+   "topic": "A party after a special event",
+   "vi": "Một bữa tiệc sau sự kiện đặc biệt",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a party that followed an important occasion.\nYou should say:\n– what the occasion was\n– who was invited\n– what people did\nand explain how you felt about it."
+   ],
+   "samples": {},
+   "k": [
+    "party"
+   ]
+  },
+  {
+   "id": "partyeventp3",
+   "part": 3,
+   "topic": "A party after a special event",
+   "vi": "Một bữa tiệc sau sự kiện đặc biệt",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Why do people celebrate achievements?",
+    "Are parties more expensive than they used to be?",
+    "Do young and old people enjoy parties in the same way?"
+   ],
+   "samples": {},
+   "k": [
+    "party"
+   ]
+  },
+  {
+   "id": "fitness",
+   "part": 2,
+   "topic": "Someone who got fitter",
+   "vi": "Một người đã cải thiện thể lực",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Describe a person who became much fitter.\nYou should say:\n– who the person is\n– what they did\n– how long it took\nand explain what you learned from them."
+   ],
+   "samples": {},
+   "k": [
+    "fitness"
+   ]
+  },
+  {
+   "id": "fitnessp3",
+   "part": 3,
+   "topic": "Someone who got fitter",
+   "vi": "Một người đã cải thiện thể lực",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Why do many people give up exercising?",
+    "Should employers encourage staff to stay active?",
+    "Are gyms the best way to get fit?"
+   ],
+   "samples": {},
+   "k": [
+    "fitness"
+   ]
+  },
+  {
+   "id": "hardsuccess",
+   "part": 2,
+   "topic": "Someone who achieved something hard",
+   "vi": "Một người làm được việc khó",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe someone you know who managed to do something very hard.\nYou should say:\n– who the person is\n– what they wanted to do\n– what made it hard\nand explain how you felt about their success."
+   ],
+   "samples": {},
+   "k": [
+    "difficult successful"
+   ]
+  },
+  {
+   "id": "hardsuccessp3",
+   "part": 3,
+   "topic": "Someone who achieved something hard",
+   "vi": "Một người làm được việc khó",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Is talent more important than effort?",
+    "Why are some people afraid of failure?",
+    "How can schools help children deal with difficulties?"
+   ],
+   "samples": {},
+   "k": [
+    "difficult successful"
+   ]
+  },
+  {
+   "id": "business",
+   "part": 2,
+   "topic": "Someone with a successful business",
+   "vi": "Một người kinh doanh thành công",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a person you know who runs a business that does well.\nYou should say:\n– who the person is\n– what the business does\n– how it started\nand explain why you think it does well."
+   ],
+   "samples": {},
+   "k": [
+    "successful business"
+   ]
+  },
+  {
+   "id": "businessp3",
+   "part": 3,
+   "topic": "Someone with a successful business",
+   "vi": "Một người kinh doanh thành công",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "What skills does a business owner need?",
+    "Is it risky to start a business when you are young?",
+    "Will small shops survive against big companies?"
+   ],
+   "samples": {},
+   "k": [
+    "successful business"
+   ]
+  },
+  {
+   "id": "languages",
+   "part": 2,
+   "topic": "Someone good at languages",
+   "vi": "Một người giỏi ngoại ngữ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a person you know who learns languages easily.\nYou should say:\n– who the person is\n– which languages they speak\n– how they learn\nand explain why they are so good at it."
+   ],
+   "samples": {},
+   "k": [
+    "learning languages"
+   ]
+  },
+  {
+   "id": "languagesp3",
+   "part": 3,
+   "topic": "Someone good at languages",
+   "vi": "Một người giỏi ngoại ngữ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "At what age should children start a foreign language?",
+    "Will translation apps replace language learning?",
+    "What do people gain from knowing two languages?"
+   ],
+   "samples": {},
+   "k": [
+    "learning languages"
+   ]
+  },
+  {
+   "id": "makingthings",
+   "part": 2,
+   "topic": "Someone good at making things",
+   "vi": "Một người khéo tay",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "ielts9",
+    "study4"
+   ],
+   "q": [
+    "Describe a person who is skilled at making things.\nYou should say:\n– who the person is\n– what they make\n– how they learned\nand explain what you think of their work."
+   ],
+   "samples": {},
+   "k": [
+    "making things"
+   ]
+  },
+  {
+   "id": "makingthingsp3",
+   "part": 3,
+   "topic": "Someone good at making things",
+   "vi": "Một người khéo tay",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "ielts9",
+    "study4"
+   ],
+   "q": [
+    "Are handmade things better than factory products?",
+    "Should schools teach practical skills?",
+    "Why are traditional crafts disappearing?"
+   ],
+   "samples": {},
+   "k": [
+    "making things"
+   ]
+  },
+  {
+   "id": "popular",
+   "part": 2,
+   "topic": "A popular person",
+   "vi": "Một người được nhiều người mến",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "catho"
+   ],
+   "q": [
+    "Describe someone you know who is liked by many people.\nYou should say:\n– who the person is\n– how you know them\n– what they are like\nand explain why people enjoy their company."
+   ],
+   "samples": {},
+   "k": [
+    "popular"
+   ]
+  },
+  {
+   "id": "popularp3",
+   "part": 3,
+   "topic": "A popular person",
+   "vi": "Một người được nhiều người mến",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "catho"
+   ],
+   "q": [
+    "Is being popular important for teenagers?",
+    "Do popular people make good leaders?",
+    "Does social media change what popularity means?"
+   ],
+   "samples": {},
+   "k": [
+    "popular"
+   ]
+  },
+  {
+   "id": "plants",
+   "part": 2,
+   "topic": "Someone who loves growing plants",
+   "vi": "Một người thích trồng cây",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe someone you know who enjoys growing things.\nYou should say:\n– who the person is\n– what they grow\n– where they grow it\nand explain why they enjoy it."
+   ],
+   "samples": {},
+   "k": [
+    "growing plants",
+    "grow plants"
+   ]
+  },
+  {
+   "id": "plantsp3",
+   "part": 3,
+   "topic": "Someone who loves growing plants",
+   "vi": "Một người thích trồng cây",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Why do city people like having plants at home?",
+    "Should every school have a garden?",
+    "Is farming an attractive job for young people?"
+   ],
+   "samples": {},
+   "k": [
+    "growing plants",
+    "grow plants"
+   ]
+  },
+  {
+   "id": "history",
+   "part": 2,
+   "topic": "Someone interested in history",
+   "vi": "Một người yêu thích lịch sử",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a person you know who loves learning about the past.\nYou should say:\n– who the person is\n– what period they like\n– how they learn about it\nand explain why it interests them."
+   ],
+   "samples": {},
+   "k": [
+    "history"
+   ]
+  },
+  {
+   "id": "historyp3",
+   "part": 3,
+   "topic": "Someone interested in history",
+   "vi": "Một người yêu thích lịch sử",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Is history an important school subject?",
+    "Are museums still worth visiting?",
+    "Can films teach us history accurately?"
+   ],
+   "samples": {},
+   "k": [
+    "history"
+   ]
+  },
+  {
+   "id": "photos",
+   "part": 2,
+   "topic": "Someone who loves taking photos",
+   "vi": "Một người mê chụp ảnh",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a person you know who takes a lot of photos.\nYou should say:\n– who the person is\n– what they photograph\n– what they do with the pictures\nand explain how you feel about their hobby."
+   ],
+   "samples": {},
+   "k": [
+    "taking photo",
+    "take photo"
+   ]
+  },
+  {
+   "id": "photosp3",
+   "part": 3,
+   "topic": "Someone who loves taking photos",
+   "vi": "Một người mê chụp ảnh",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Why do people take so many photos today?",
+    "Does taking photos spoil the moment?",
+    "Is photography a form of art?"
+   ],
+   "samples": {},
+   "k": [
+    "taking photo",
+    "take photo"
+   ]
+  },
+  {
+   "id": "homevisited",
+   "part": 2,
+   "topic": "A home you liked but wouldn't live in",
+   "vi": "Ngôi nhà bạn thích nhưng không muốn ở",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Describe a home you visited and liked, but would not choose to live in.\nYou should say:\n– whose home it was\n– where it was\n– what it was like\nand explain why you would not live there."
+   ],
+   "samples": {},
+   "k": [
+    "home visited",
+    "would not want to live"
+   ]
+  },
+  {
+   "id": "homevisitedp3",
+   "part": 3,
+   "topic": "A home you liked but wouldn't live in",
+   "vi": "Ngôi nhà bạn thích nhưng không muốn ở",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "What do young people look for in a home?",
+    "Is it better to rent or buy a home?",
+    "How will homes change in the future?"
+   ],
+   "samples": {},
+   "k": [
+    "home visited",
+    "would not want to live"
+   ]
+  },
+  {
+   "id": "boring",
+   "part": 2,
+   "topic": "A place where you felt bored",
+   "vi": "Một nơi khiến bạn chán",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a place where you once felt very bored.\nYou should say:\n– where it was\n– why you were there\n– what you did there\nand explain why it was so boring."
+   ],
+   "samples": {},
+   "k": [
+    "bored",
+    "boring"
+   ]
+  },
+  {
+   "id": "boringp3",
+   "part": 3,
+   "topic": "A place where you felt bored",
+   "vi": "Một nơi khiến bạn chán",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Do people get bored more easily now?",
+    "Can boredom ever be useful?",
+    "Why do some students find school boring?"
+   ],
+   "samples": {},
+   "k": [
+    "bored",
+    "boring"
+   ]
+  },
+  {
+   "id": "holidayplace",
+   "part": 2,
+   "topic": "A holiday place worth recommending",
+   "vi": "Một điểm du lịch đáng giới thiệu",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a holiday destination you would recommend.\nYou should say:\n– where it is\n– when you went\n– what you did there\nand explain why others should go."
+   ],
+   "samples": {},
+   "k": [
+    "holiday recommend"
+   ]
+  },
+  {
+   "id": "holidayplacep3",
+   "part": 3,
+   "topic": "A holiday place worth recommending",
+   "vi": "Một điểm du lịch đáng giới thiệu",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "How does tourism affect local people?",
+    "Do people travel for different reasons at different ages?",
+    "Is it better to travel alone or in a group?"
+   ],
+   "samples": {},
+   "k": [
+    "holiday recommend"
+   ]
+  },
+  {
+   "id": "techproblem",
+   "part": 2,
+   "topic": "A technology problem",
+   "vi": "Một sự cố công nghệ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a time when a device or program let you down.\nYou should say:\n– what the device or program was\n– what happened\n– how you dealt with it\nand explain how you felt about it."
+   ],
+   "samples": {},
+   "k": [
+    "problem technology"
+   ]
+  },
+  {
+   "id": "techproblemp3",
+   "part": 3,
+   "topic": "A technology problem",
+   "vi": "Một sự cố công nghệ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Do we depend too much on technology?",
+    "Why do older people sometimes find technology hard?",
+    "Should children learn to fix things themselves?"
+   ],
+   "samples": {},
+   "k": [
+    "problem technology"
+   ]
+  },
+  {
+   "id": "publicbuilding",
+   "part": 2,
+   "topic": "A public building you like",
+   "vi": "Một công trình công cộng bạn thích",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Describe a public building where you enjoy spending time.\nYou should say:\n– where it is\n– what it is used for\n– what it looks like\nand explain why you like being there."
+   ],
+   "samples": {},
+   "k": [
+    "public building"
+   ]
+  },
+  {
+   "id": "publicbuildingp3",
+   "part": 3,
+   "topic": "A public building you like",
+   "vi": "Một công trình công cộng bạn thích",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Why are public buildings important to a city?",
+    "Should libraries be free for everyone?",
+    "Is it worth spending money on beautiful buildings?"
+   ],
+   "samples": {},
+   "k": [
+    "public building"
+   ]
+  },
+  {
+   "id": "shorttrip",
+   "part": 2,
+   "topic": "A short trip you dislike",
+   "vi": "Một chuyến đi ngắn bạn không thích",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Describe a short journey you often make but do not enjoy.\nYou should say:\n– where you go\n– how you travel\n– how often you make the trip\nand explain why you dislike it."
+   ],
+   "samples": {},
+   "k": [
+    "short trip"
+   ]
+  },
+  {
+   "id": "shorttripp3",
+   "part": 3,
+   "topic": "A short trip you dislike",
+   "vi": "Một chuyến đi ngắn bạn không thích",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "How could traffic in big cities be reduced?",
+    "Should public transport be free?",
+    "Would you rather live near work or in a nicer area?"
+   ],
+   "samples": {},
+   "k": [
+    "short trip"
+   ]
+  },
+  {
+   "id": "sportsperson",
+   "part": 2,
+   "topic": "A sportsperson who did well",
+   "vi": "Một người chơi thể thao thi đấu tốt",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Describe a sportsperson you know who performed well in a competition.\nYou should say:\n– who the person is\n– which event it was\n– how they did\nand explain how you felt about it."
+   ],
+   "samples": {},
+   "k": [
+    "sportsperson"
+   ]
+  },
+  {
+   "id": "sportspersonp3",
+   "part": 3,
+   "topic": "A sportsperson who did well",
+   "vi": "Một người chơi thể thao thi đấu tốt",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Is winning the most important thing in sport?",
+    "Are top athletes paid too much?",
+    "Should all children play a team sport?"
+   ],
+   "samples": {},
+   "k": [
+    "sportsperson"
+   ]
+  },
+  {
+   "id": "animalstory",
+   "part": 2,
+   "topic": "A story with animals",
+   "vi": "Một câu chuyện có động vật",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a story you like in which animals play a part.\nYou should say:\n– what the story is about\n– where you first heard it\n– which animals are in it\nand explain why you like it."
+   ],
+   "samples": {},
+   "k": [
+    "story animal"
+   ]
+  },
+  {
+   "id": "animalstoryp3",
+   "part": 3,
+   "topic": "A story with animals",
+   "vi": "Một câu chuyện có động vật",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Why do children love animal stories?",
+    "Is it right to keep animals in zoos?",
+    "What can people learn from animals?"
+   ],
+   "samples": {},
+   "k": [
+    "story animal"
+   ]
+  },
+  {
+   "id": "tallbuilding",
+   "part": 2,
+   "topic": "A tall building",
+   "vi": "Một tòa nhà cao",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a tall building that you either like or dislike.\nYou should say:\n– where it is\n– what it looks like\n– what it is used for\nand explain why you feel that way about it."
+   ],
+   "samples": {},
+   "k": [
+    "tall building"
+   ]
+  },
+  {
+   "id": "tallbuildingp3",
+   "part": 3,
+   "topic": "A tall building",
+   "vi": "Một tòa nhà cao",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Why do cities build upwards?",
+    "Would you like to live on a very high floor?",
+    "Do tall buildings damage the character of a city?"
+   ],
+   "samples": {},
+   "k": [
+    "tall building"
+   ]
+  },
+  {
+   "id": "opinionchange",
+   "part": 2,
+   "topic": "Changing your opinion",
+   "vi": "Một lần đổi quan điểm",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "vega",
+    "study4"
+   ],
+   "q": [
+    "Describe a time when you changed your mind about something that mattered.\nYou should say:\n– what you used to think\n– what made you change\n– what you think now\nand explain how you feel about the change."
+   ],
+   "samples": {},
+   "k": [
+    "changed opinion",
+    "changed your mind"
+   ]
+  },
+  {
+   "id": "opinionchangep3",
+   "part": 3,
+   "topic": "Changing your opinion",
+   "vi": "Một lần đổi quan điểm",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "vega",
+    "study4"
+   ],
+   "q": [
+    "Why is it hard to admit being wrong?",
+    "Who influences young people's opinions the most?",
+    "Should leaders be allowed to change their minds?"
+   ],
+   "samples": {},
+   "k": [
+    "changed opinion",
+    "changed your mind"
+   ]
+  },
+  {
+   "id": "earlystart",
+   "part": 2,
+   "topic": "Getting up very early",
+   "vi": "Một lần phải dậy rất sớm",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a time when you had to be up very early.\nYou should say:\n– when it was\n– why you had to get up\n– what you did that day\nand explain how you felt."
+   ],
+   "samples": {},
+   "k": [
+    "up early",
+    "up very early"
+   ]
+  },
+  {
+   "id": "earlystartp3",
+   "part": 3,
+   "topic": "Getting up very early",
+   "vi": "Một lần phải dậy rất sớm",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Are people who get up early more successful?",
+    "Which jobs require people to start early?",
+    "Do teenagers need more sleep than adults?"
+   ],
+   "samples": {},
+   "k": [
+    "up early",
+    "up very early"
+   ]
+  },
+  {
+   "id": "dulltalk",
+   "part": 2,
+   "topic": "Listening to a dull topic",
+   "vi": "Phải nghe một chủ đề nhàm chán",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Describe a time when you had to listen to someone talk about something that bored you.\nYou should say:\n– who was talking\n– what it was about\n– where you were\nand explain how you reacted."
+   ],
+   "samples": {},
+   "k": [
+    "not interested in"
+   ]
+  },
+  {
+   "id": "dulltalkp3",
+   "part": 3,
+   "topic": "Listening to a dull topic",
+   "vi": "Phải nghe một chủ đề nhàm chán",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "How can speakers keep people interested?",
+    "Is it rude to show that you are bored?",
+    "Are people worse listeners than they used to be?"
+   ],
+   "samples": {},
+   "k": [
+    "not interested in"
+   ]
+  },
+  {
+   "id": "helpedsomeone",
+   "part": 2,
+   "topic": "Helping someone with a problem",
+   "vi": "Giúp ai đó giải quyết vấn đề",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "ladder",
+    "study4"
+   ],
+   "q": [
+    "Describe a time when you helped a person solve a problem.\nYou should say:\n– who you helped\n– what the problem was\n– what you did\nand explain how you felt afterwards."
+   ],
+   "samples": {},
+   "k": [
+    "helped problem",
+    "solved problem",
+    "clever problem"
+   ]
+  },
+  {
+   "id": "helpedsomeonep3",
+   "part": 3,
+   "topic": "Helping someone with a problem",
+   "vi": "Giúp ai đó giải quyết vấn đề",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "ladder",
+    "study4"
+   ],
+   "q": [
+    "Are people less willing to help strangers now?",
+    "Should children be taught to help others?",
+    "Why do some people refuse help?"
+   ],
+   "samples": {},
+   "k": [
+    "helped problem",
+    "solved problem",
+    "clever problem"
+   ]
+  },
+  {
+   "id": "goodservice",
+   "part": 2,
+   "topic": "Good service",
+   "vi": "Một lần được phục vụ tốt",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "catho",
+    "study4"
+   ],
+   "q": [
+    "Describe a time when staff in a shop or restaurant treated you well.\nYou should say:\n– where you were\n– who helped you\n– what they did\nand explain why it impressed you."
+   ],
+   "samples": {},
+   "k": [
+    "good service"
+   ]
+  },
+  {
+   "id": "goodservicep3",
+   "part": 3,
+   "topic": "Good service",
+   "vi": "Một lần được phục vụ tốt",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "catho",
+    "study4"
+   ],
+   "q": [
+    "Why is good customer service important?",
+    "Will machines replace shop staff?",
+    "Should customers always be right?"
+   ],
+   "samples": {},
+   "k": [
+    "good service"
+   ]
+  },
+  {
+   "id": "savedmoney",
+   "part": 2,
+   "topic": "Saving up for something",
+   "vi": "Để dành tiền mua một món",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe something you saved up to buy.\nYou should say:\n– what you wanted\n– how you saved the money\n– how long it took\nand explain how you felt when you got it."
+   ],
+   "samples": {},
+   "k": [
+    "saved money"
+   ]
+  },
+  {
+   "id": "savedmoneyp3",
+   "part": 3,
+   "topic": "Saving up for something",
+   "vi": "Để dành tiền mua một món",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Why do some people find it hard to save?",
+    "Should parents give children pocket money?",
+    "Is it wise to buy things on credit?"
+   ],
+   "samples": {},
+   "k": [
+    "saved money"
+   ]
+  },
+  {
+   "id": "livesport",
+   "part": 2,
+   "topic": "A live sports event",
+   "vi": "Một sự kiện thể thao trực tiếp",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a sports event that you watched live.\nYou should say:\n– what the event was\n– where you watched it\n– who was with you\nand explain how you felt while watching."
+   ],
+   "samples": {},
+   "k": [
+    "live sport"
+   ]
+  },
+  {
+   "id": "livesportp3",
+   "part": 3,
+   "topic": "A live sports event",
+   "vi": "Một sự kiện thể thao trực tiếp",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Why do people enjoy watching sport together?",
+    "Is it better to watch at home or at the stadium?",
+    "Do big sports events benefit the host city?"
+   ],
+   "samples": {},
+   "k": [
+    "live sport"
+   ]
+  },
+  {
+   "id": "groupwork",
+   "part": 2,
+   "topic": "Working in a group",
+   "vi": "Một lần làm việc nhóm",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "ielts9",
+    "study4"
+   ],
+   "q": [
+    "Describe a time when you worked with other people on something.\nYou should say:\n– who was in the group\n– what you had to do\n– what your part was\nand explain how well it went."
+   ],
+   "samples": {},
+   "k": [
+    "in a group",
+    "part of a team"
+   ]
+  },
+  {
+   "id": "groupworkp3",
+   "part": 3,
+   "topic": "Working in a group",
+   "vi": "Một lần làm việc nhóm",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "ielts9",
+    "study4"
+   ],
+   "q": [
+    "What makes a team work well?",
+    "Do some people work better alone?",
+    "Should schools use more group projects?"
+   ],
+   "samples": {},
+   "k": [
+    "in a group",
+    "part of a team"
+   ]
+  },
+  {
+   "id": "slowreply",
+   "part": 2,
+   "topic": "Waiting for a reply",
+   "vi": "Chờ một tin nhắn trả lời",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "real"
+   ],
+   "q": [
+    "Describe a message you sent that took a long time to be answered.\nYou should say:\n– who you wrote to\n– what you wrote about\n– how long you waited\nand explain how you felt while waiting."
+   ],
+   "samples": {},
+   "k": [
+    "wait reply",
+    "replied message"
+   ]
+  },
+  {
+   "id": "slowreplyp3",
+   "part": 3,
+   "topic": "Waiting for a reply",
+   "vi": "Chờ một tin nhắn trả lời",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "real"
+   ],
+   "q": [
+    "Do people expect replies too quickly now?",
+    "Is it better to call or to send a message?",
+    "How has messaging changed friendships?"
+   ],
+   "samples": {},
+   "k": [
+    "wait reply",
+    "replied message"
+   ]
+  },
+  {
+   "id": "organised",
+   "part": 2,
+   "topic": "A well-organised person",
+   "vi": "Một người ngăn nắp, có tổ chức",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "vega"
+   ],
+   "q": [
+    "Describe someone you know who is very well organised.\nYou should say:\n– who the person is\n– how you know them\n– how they organise their life\nand explain how their habits affect others."
+   ],
+   "samples": {},
+   "k": [
+    "well-organi",
+    "well organi"
+   ]
+  },
+  {
+   "id": "organisedp3",
+   "part": 3,
+   "topic": "A well-organised person",
+   "vi": "Một người ngăn nắp, có tổ chức",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "vega"
+   ],
+   "q": [
+    "Can people learn to be organised?",
+    "Which jobs need good organisation?",
+    "Do phones help us manage time or waste it?"
+   ],
+   "samples": {},
+   "k": [
+    "well-organi",
+    "well organi"
+   ]
+  },
+  {
+   "id": "wastetime",
+   "part": 2,
+   "topic": "A routine that wastes time",
+   "vi": "Một việc hằng ngày tốn thời gian",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Describe something you do regularly that feels like a waste of time.\nYou should say:\n– what it is\n– when you do it\n– how long it takes\nand explain why you think it wastes your time."
+   ],
+   "samples": {},
+   "k": [
+    "waste of time"
+   ]
+  },
+  {
+   "id": "wastetimep3",
+   "part": 3,
+   "topic": "A routine that wastes time",
+   "vi": "Một việc hằng ngày tốn thời gian",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Why do people waste time at work?",
+    "Is doing nothing sometimes a good thing?",
+    "How can technology save us time?"
+   ],
+   "samples": {},
+   "k": [
+    "waste of time"
+   ]
+  },
+  {
+   "id": "celebrityad",
+   "part": 2,
+   "topic": "An advert with a famous person",
+   "vi": "Quảng cáo có người nổi tiếng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe an advert that features a famous person.\nYou should say:\n– who is in it\n– what it is selling\n– where you saw it\nand explain what you think of it."
+   ],
+   "samples": {},
+   "k": [
+    "advertisement famous"
+   ]
+  },
+  {
+   "id": "celebrityadp3",
+   "part": 3,
+   "topic": "An advert with a famous person",
+   "vi": "Quảng cáo có người nổi tiếng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Why do companies use famous people in adverts?",
+    "Should adverts aimed at children be banned?",
+    "Do adverts make us buy things we don't need?"
+   ],
+   "samples": {},
+   "k": [
+    "advertisement famous"
+   ]
+  },
+  {
+   "id": "ambition",
+   "part": 2,
+   "topic": "A long-held ambition",
+   "vi": "Một hoài bão từ lâu",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Describe something you have wanted to achieve for years.\nYou should say:\n– what the ambition is\n– when you first had it\n– what you have done about it\nand explain why it matters to you."
+   ],
+   "samples": {},
+   "k": [
+    "ambition"
+   ]
+  },
+  {
+   "id": "ambitionp3",
+   "part": 3,
+   "topic": "A long-held ambition",
+   "vi": "Một hoài bão từ lâu",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Do children and adults have different ambitions?",
+    "Can too much ambition be harmful?",
+    "Should parents influence their children's goals?"
+   ],
+   "samples": {},
+   "k": [
+    "ambition"
+   ]
+  },
+  {
+   "id": "eveningfriends",
+   "part": 2,
+   "topic": "An evening with friends",
+   "vi": "Một buổi tối vui với bạn bè",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe an evening with friends that you really enjoyed.\nYou should say:\n– when it was\n– where you went\n– what you did\nand explain why you enjoyed it so much."
+   ],
+   "samples": {},
+   "k": [
+    "evening friends"
+   ]
+  },
+  {
+   "id": "eveningfriendsp3",
+   "part": 3,
+   "topic": "An evening with friends",
+   "vi": "Một buổi tối vui với bạn bè",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Do people spend less time with friends as they get older?",
+    "What do young people do in the evening in your country?",
+    "Is it important to have friends of different ages?"
+   ],
+   "samples": {},
+   "k": [
+    "evening friends"
+   ]
+  },
+  {
+   "id": "excitingbook",
+   "part": 2,
+   "topic": "An exciting book",
+   "vi": "Một cuốn sách lôi cuốn",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Describe a book that you found exciting.\nYou should say:\n– what the book is about\n– when you read it\n– how you found it\nand explain why it was exciting."
+   ],
+   "samples": {},
+   "k": [
+    "exciting book"
+   ]
+  },
+  {
+   "id": "excitingbookp3",
+   "part": 3,
+   "topic": "An exciting book",
+   "vi": "Một cuốn sách lôi cuốn",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual"
+   ],
+   "q": [
+    "Are people reading less than before?",
+    "Are paper books better than e-books?",
+    "How can parents get children to read?"
+   ],
+   "samples": {},
+   "k": [
+    "exciting book"
+   ]
+  },
+  {
+   "id": "onlinevideo",
+   "part": 2,
+   "topic": "An interesting online video",
+   "vi": "Một video thú vị trên mạng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe a video you watched online and found interesting.\nYou should say:\n– what it was about\n– where you found it\n– how long it was\nand explain why it interested you."
+   ],
+   "samples": {},
+   "k": [
+    "interesting video",
+    "video internet"
+   ]
+  },
+  {
+   "id": "onlinevideop3",
+   "part": 3,
+   "topic": "An interesting online video",
+   "vi": "Một video thú vị trên mạng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Can people learn well from online videos?",
+    "Should children's screen time be limited?",
+    "Why do some videos become so popular?"
+   ],
+   "samples": {},
+   "k": [
+    "interesting video",
+    "video internet"
+   ]
+  },
+  {
+   "id": "interviewfamous",
+   "part": 2,
+   "topic": "An interview with a famous person",
+   "vi": "Cuộc phỏng vấn người nổi tiếng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe an interview with a well-known person that you saw.\nYou should say:\n– who was interviewed\n– where you saw it\n– what they talked about\nand explain what you thought of it."
+   ],
+   "samples": {},
+   "k": [
+    "interview famous"
+   ]
+  },
+  {
+   "id": "interviewfamousp3",
+   "part": 3,
+   "topic": "An interview with a famous person",
+   "vi": "Cuộc phỏng vấn người nổi tiếng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Why are people interested in the lives of famous people?",
+    "Do famous people deserve more privacy?",
+    "What makes a good interviewer?"
+   ],
+   "samples": {},
+   "k": [
+    "interview famous"
+   ]
+  },
+  {
+   "id": "nature",
+   "part": 2,
+   "topic": "An outdoor place to enjoy nature",
+   "vi": "Nơi ngoài trời để tận hưởng thiên nhiên",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe an outdoor place where you like to be close to nature.\nYou should say:\n– where it is\n– how often you go\n– what you do there\nand explain why you enjoy it."
+   ],
+   "samples": {},
+   "k": [
+    "outdoor nature"
+   ]
+  },
+  {
+   "id": "naturep3",
+   "part": 3,
+   "topic": "An outdoor place to enjoy nature",
+   "vi": "Nơi ngoài trời để tận hưởng thiên nhiên",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Why is nature good for people?",
+    "Do city children spend enough time outdoors?",
+    "Should entry to national parks be free?"
+   ],
+   "samples": {},
+   "k": [
+    "outdoor nature"
+   ]
+  },
+  {
+   "id": "localnews",
+   "part": 2,
+   "topic": "A piece of local news",
+   "vi": "Một tin tức ở địa phương",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "ielts9",
+    "study4"
+   ],
+   "q": [
+    "Describe a news story that got people in your area talking.\nYou should say:\n– what the news was\n– how you heard about it\n– how people reacted\nand explain why people were so interested."
+   ],
+   "samples": {},
+   "k": [
+    "local news"
+   ]
+  },
+  {
+   "id": "localnewsp3",
+   "part": 3,
+   "topic": "A piece of local news",
+   "vi": "Một tin tức ở địa phương",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "ielts9",
+    "study4"
+   ],
+   "q": [
+    "How do people get their news today?",
+    "Is local news more useful than world news?",
+    "How can we tell if a story is true?"
+   ],
+   "samples": {},
+   "k": [
+    "local news"
+   ]
+  },
+  {
+   "id": "medicine",
+   "part": 2,
+   "topic": "Someone who wants to work in medicine",
+   "vi": "Một người muốn làm ngành y",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Describe someone you know who has long wanted a medical career.\nYou should say:\n– who the person is\n– which job they want\n– what they are doing to get there\nand explain why they chose this path."
+   ],
+   "samples": {},
+   "k": [
+    "medicine",
+    "medical"
+   ]
+  },
+  {
+   "id": "medicinep3",
+   "part": 3,
+   "topic": "Someone who wants to work in medicine",
+   "vi": "Một người muốn làm ngành y",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "study4"
+   ],
+   "q": [
+    "Why is medicine a respected career?",
+    "Should medical training be free?",
+    "Will technology change the work of doctors?"
+   ],
+   "samples": {},
+   "k": [
+    "medicine",
+    "medical"
+   ]
+  },
+  {
+   "id": "streetmarket",
+   "part": 1,
+   "topic": "Street markets",
+   "vi": "Chợ đường phố",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Are street markets common where you live?",
+    "What do you usually buy at a market?",
+    "Do you prefer markets or supermarkets?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Very common, there's one on almost every corner. They open at dawn and get going really quickly. I love the noise and the smell of fresh herbs. You can haggle too, though I'm hopeless at it.",
+     "tu": [
+      {
+       "en": "haggle",
+       "vi": "trả giá"
+      },
+      {
+       "en": "get going",
+       "vi": "bắt đầu sôi động"
+      }
+     ]
+    }
+   },
+   "k": [
+    "street market"
+   ]
+  },
+  {
+   "id": "collecting",
+   "part": 1,
+   "topic": "Collecting things",
+   "vi": "Sưu tầm đồ vật",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Do you collect anything?",
+    "Did you keep any toys from your childhood?",
+    "Why do you think people enjoy collecting?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Not seriously, but I do hang on to train tickets. I've got a shoebox full of them going back years. They aren't worth anything to anyone else. For me, each one brings back a particular day.",
+     "tu": [
+      {
+       "en": "hang on to",
+       "vi": "giữ lại"
+      },
+      {
+       "en": "bring back",
+       "vi": "gợi lại"
+      }
+     ]
+    }
+   },
+   "k": [
+    "collect"
+   ]
+  },
+  {
+   "id": "travellingp",
+   "part": 1,
+   "topic": "Travelling",
+   "vi": "Đi du lịch",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Do you enjoy long journeys?",
+    "Do you like sitting by the window?",
+    "Which country would you like to visit next?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I do, provided I've got a window seat. I can stare at rice fields for hours without getting bored. What I can't stand is waiting around at stations. Still, it's a small price to pay.",
+     "tu": [
+      {
+       "en": "provided",
+       "vi": "miễn là"
+      },
+      {
+       "en": "a small price to pay",
+       "vi": "cái giá nhỏ"
+      }
+     ]
+    }
+   },
+   "k": [
+    "travel"
+   ]
+  },
+  {
+   "id": "foodp",
+   "part": 1,
+   "topic": "Food",
+   "vi": "Đồ ăn",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "What is your favourite food?",
+    "Is there anything you refuse to eat?",
+    "Who do you usually eat dinner with?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "It has to be noodle soup, any time of day. My aunt makes a version that nobody can beat. The secret is letting the broth simmer overnight. I could happily eat it three times a week.",
+     "tu": [
+      {
+       "en": "nobody can beat",
+       "vi": "không ai sánh bằng"
+      },
+      {
+       "en": "simmer",
+       "vi": "ninh nhỏ lửa"
+      }
+     ]
+    }
+   },
+   "k": [
+    "food"
+   ]
+  },
+  {
+   "id": "computers",
+   "part": 1,
+   "topic": "Computers and tablets",
+   "vi": "Máy tính và máy tính bảng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "What do you mainly use a computer for?",
+    "Who taught you to use one?",
+    "Could you manage a week without a computer?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Mostly for writing essays and watching lectures. I had a tablet, but it ended up gathering dust. A proper keyboard makes a world of difference to me. Typing on glass drives me mad.",
+     "tu": [
+      {
+       "en": "gather dust",
+       "vi": "nằm phủ bụi"
+      },
+      {
+       "en": "make a world of difference",
+       "vi": "tạo khác biệt lớn"
+      }
+     ]
+    }
+   },
+   "k": [
+    "computer"
+   ]
+  },
+  {
+   "id": "keysp",
+   "part": 1,
+   "topic": "Keys",
+   "vi": "Chìa khóa",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Do you carry many keys?",
+    "Have you ever locked yourself out?",
+    "Would you leave a spare key with a neighbour?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Just three, on a ring with a tiny torch. I used to carry a huge bunch, but half of them opened nothing. I finally sorted them out last year. My pockets have been much lighter since.",
+     "tu": [
+      {
+       "en": "a bunch of",
+       "vi": "một chùm"
+      },
+      {
+       "en": "sort out",
+       "vi": "dọn, sắp xếp lại"
+      }
+     ]
+    }
+   },
+   "k": [
+    "keys"
+   ]
+  },
+  {
+   "id": "dreams",
+   "part": 1,
+   "topic": "Dreams",
+   "vi": "Giấc mơ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Do you often remember your dreams?",
+    "Do you tell other people about them?",
+    "Do you believe dreams mean something?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Only bits and pieces, and they fade within minutes. The vivid ones usually come when I'm stressed. I once dreamt I'd missed an exam, and I woke up in a sweat. I was so relieved it wasn't real.",
+     "tu": [
+      {
+       "en": "bits and pieces",
+       "vi": "từng mảnh nhỏ"
+      },
+      {
+       "en": "vivid",
+       "vi": "sống động"
+      }
+     ]
+    }
+   },
+   "k": [
+    "dream"
+   ]
+  },
+  {
+   "id": "mirrors",
+   "part": 1,
+   "topic": "Mirrors",
+   "vi": "Gương",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "How often do you look in the mirror?",
+    "Do you carry a mirror with you?",
+    "Do you think mirrors make a room look better?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "A couple of times before I leave home, I suppose. I just check there's nothing in my teeth. I wouldn't call myself vain. My sister, however, can't walk past one without stopping.",
+     "tu": [
+      {
+       "en": "vain",
+       "vi": "hay điệu"
+      },
+      {
+       "en": "I suppose",
+       "vi": "chắc là"
+      }
+     ]
+    }
+   },
+   "k": [
+    "mirror"
+   ]
+  },
+  {
+   "id": "artp",
+   "part": 1,
+   "topic": "Art",
+   "vi": "Nghệ thuật",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Do you like art?",
+    "Have you been to an art gallery lately?",
+    "Were you good at drawing as a child?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I enjoy looking at it, but I can't draw to save my life. I prefer paintings that show ordinary people. Modern art sometimes leaves me scratching my head. Even so, I like hearing the story behind it.",
+     "tu": [
+      {
+       "en": "can't do something to save my life",
+       "vi": "hoàn toàn không biết làm"
+      },
+      {
+       "en": "scratch my head",
+       "vi": "khó hiểu"
+      }
+     ]
+    }
+   },
+   "k": [
+    "art"
+   ]
+  },
+  {
+   "id": "sunglasses",
+   "part": 1,
+   "topic": "Sunglasses",
+   "vi": "Kính râm",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Do you wear sunglasses?",
+    "Would you spend a lot on a pair?",
+    "Have you ever lost your sunglasses?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "In summer, yes, because the glare is brutal here. I buy cheap ones, since I'm bound to sit on them. My last pair didn't even survive a week. I should probably invest in a decent case.",
+     "tu": [
+      {
+       "en": "glare",
+       "vi": "ánh nắng chói"
+      },
+      {
+       "en": "be bound to",
+       "vi": "chắc chắn sẽ"
+      }
+     ]
+    }
+   },
+   "k": [
+    "sunglasses"
+   ]
+  },
+  {
+   "id": "evenings",
+   "part": 1,
+   "topic": "Evening time",
+   "vi": "Buổi tối",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "What do you usually do in the evening?",
+    "Are your weekend evenings different?",
+    "Do you prefer mornings or evenings?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I tend to take it easy after dinner. I'll help with the dishes, then read or chat with my family. If I've got a deadline, I'm glued to my laptop instead. Either way, I try to be in bed by eleven.",
+     "tu": [
+      {
+       "en": "take it easy",
+       "vi": "thư giãn"
+      },
+      {
+       "en": "either way",
+       "vi": "dù thế nào"
+      }
+     ]
+    }
+   },
+   "k": [
+    "evening"
+   ]
+  },
+  {
+   "id": "historyp",
+   "part": 1,
+   "topic": "History",
+   "vi": "Lịch sử",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Did you like history at school?",
+    "Have you visited a history museum?",
+    "Where do you learn about history now?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I liked the stories but dreaded the dates. Memorising years never came naturally to me. Once I left school, I began to enjoy it properly. Podcasts have made it feel alive again.",
+     "tu": [
+      {
+       "en": "dread",
+       "vi": "rất sợ"
+      },
+      {
+       "en": "come naturally",
+       "vi": "tự nhiên mà giỏi"
+      }
+     ]
+    }
+   },
+   "k": [
+    "history"
+   ]
+  },
+  {
+   "id": "films",
+   "part": 1,
+   "topic": "Films",
+   "vi": "Phim ảnh",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "What kind of films do you like?",
+    "Do you prefer the cinema or watching at home?",
+    "Did you watch many films as a child?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I'm a sucker for a good mystery. I like trying to work out the ending, and I'm nearly always wrong. Horror films, on the other hand, are out of the question. I'd have to sleep with the lights on.",
+     "tu": [
+      {
+       "en": "be a sucker for",
+       "vi": "mê mẩn"
+      },
+      {
+       "en": "out of the question",
+       "vi": "không đời nào"
+      }
+     ]
+    }
+   },
+   "k": [
+    "film",
+    "movie"
+   ]
+  },
+  {
+   "id": "hometownp",
+   "part": 1,
+   "topic": "Hometown",
+   "vi": "Quê hương",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Where is your hometown?",
+    "What is your hometown known for?",
+    "Has it changed much in recent years?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "It's a small place on the coast, about two hours from here. Most families there have some link to fishing. It comes alive in summer and goes quiet the rest of the year. I still think of it as home.",
+     "tu": [
+      {
+       "en": "come alive",
+       "vi": "trở nên sôi động"
+      },
+      {
+       "en": "have a link to",
+       "vi": "có liên hệ với"
+      }
+     ]
+    }
+   },
+   "k": [
+    "hometown"
+   ]
+  },
+  {
+   "id": "sportsp",
+   "part": 1,
+   "topic": "Sports",
+   "vi": "Thể thao",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "What sports do you like?",
+    "Did you play any sports as a child?",
+    "Do you prefer playing sport or watching it?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Badminton, mainly because all you need is a racket and a friend. I'm not competitive at all. We spend half the time laughing at missed shots. It's still a brilliant way to let off steam.",
+     "tu": [
+      {
+       "en": "competitive",
+       "vi": "hiếu thắng"
+      },
+      {
+       "en": "let off steam",
+       "vi": "xả stress"
+      }
+     ]
+    }
+   },
+   "k": [
+    "sports"
+   ]
+  },
+  {
+   "id": "badmusic",
+   "part": 2,
+   "topic": "A place with music you dislike",
+   "vi": "Một nơi mở nhạc bạn không thích",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a place where the music is not to your taste.\nYou should say:\n– where it is\n– what kind of music they play\n– why you still go there\nand explain how the music makes you feel."
+   ],
+   "samples": {},
+   "k": [
+    "don't like the music"
+   ]
+  },
+  {
+   "id": "badmusicp3",
+   "part": 3,
+   "topic": "A place with music you dislike",
+   "vi": "Một nơi mở nhạc bạn không thích",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Should shops and cafés play music at all?",
+    "How can music change people's mood?",
+    "Why do music tastes differ between generations?"
+   ],
+   "samples": {},
+   "k": [
+    "don't like the music"
+   ]
+  },
+  {
+   "id": "freetimeplace",
+   "part": 2,
+   "topic": "Somewhere to go in your free time",
+   "vi": "Nơi muốn đến khi rảnh",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a place you would like to go to when you have free time.\nYou should say:\n– where it is\n– how you heard about it\n– what you would do there\nand explain why you want to go."
+   ],
+   "samples": {},
+   "k": [
+    "visit in your free time"
+   ]
+  },
+  {
+   "id": "freetimeplacep3",
+   "part": 3,
+   "topic": "Somewhere to go in your free time",
+   "vi": "Nơi muốn đến khi rảnh",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Why do some people prefer travelling close to home?",
+    "Is it better to plan a trip carefully?",
+    "What makes tourists behave badly?"
+   ],
+   "samples": {},
+   "k": [
+    "visit in your free time"
+   ]
+  },
+  {
+   "id": "localfamous",
+   "part": 2,
+   "topic": "A well-known local person",
+   "vi": "Một người nổi tiếng ở địa phương",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a person who is well known in your area.\nYou should say:\n– who the person is\n– what they do\n– how people know them\nand explain what you think of them."
+   ],
+   "samples": {},
+   "k": [
+    "famous person in your local"
+   ]
+  },
+  {
+   "id": "localfamousp3",
+   "part": 3,
+   "topic": "A well-known local person",
+   "vi": "Một người nổi tiếng ở địa phương",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Why do some people want to be famous?",
+    "Can fame change a person?",
+    "Do local heroes matter more than celebrities?"
+   ],
+   "samples": {},
+   "k": [
+    "famous person in your local"
+   ]
+  },
+  {
+   "id": "powercut",
+   "part": 2,
+   "topic": "A power cut",
+   "vi": "Một lần mất điện",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a time when the electricity went out.\nYou should say:\n– when it happened\n– where you were\n– what you did\nand explain how you felt about it."
+   ],
+   "samples": {},
+   "k": [
+    "electricity"
+   ]
+  },
+  {
+   "id": "powercutp3",
+   "part": 3,
+   "topic": "A power cut",
+   "vi": "Một lần mất điện",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Do we rely too much on electricity?",
+    "Will electric vehicles replace petrol ones?",
+    "How can families save energy?"
+   ],
+   "samples": {},
+   "k": [
+    "electricity"
+   ]
+  },
+  {
+   "id": "revisitcity",
+   "part": 2,
+   "topic": "A city you want to return to",
+   "vi": "Thành phố muốn quay lại",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a city you have been to and hope to see again.\nYou should say:\n– where it is\n– when you went\n– what you did there\nand explain why you want to go back."
+   ],
+   "samples": {},
+   "k": [
+    "city visit again"
+   ]
+  },
+  {
+   "id": "revisitcityp3",
+   "part": 3,
+   "topic": "A city you want to return to",
+   "vi": "Thành phố muốn quay lại",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Why do people move to big cities?",
+    "Is city life good for older people?",
+    "Do cities look more and more alike?"
+   ],
+   "samples": {},
+   "k": [
+    "city visit again"
+   ]
+  },
+  {
+   "id": "quietplace",
+   "part": 2,
+   "topic": "A quiet place",
+   "vi": "Một nơi yên tĩnh",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a quiet place where you would love to spend time.\nYou should say:\n– where it is\n– what it is like\n– what you would do there\nand explain why it appeals to you."
+   ],
+   "samples": {},
+   "k": [
+    "quiet place"
+   ]
+  },
+  {
+   "id": "quietplacep3",
+   "part": 3,
+   "topic": "A quiet place",
+   "vi": "Một nơi yên tĩnh",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Why is it hard to find peace in cities?",
+    "Do young people need quiet time?",
+    "Are people today uncomfortable with silence?"
+   ],
+   "samples": {},
+   "k": [
+    "quiet place"
+   ]
+  },
+  {
+   "id": "giftbuy",
+   "part": 2,
+   "topic": "A gift for a friend",
+   "vi": "Món quà muốn mua cho bạn",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a gift you would like to buy for a friend.\nYou should say:\n– who the friend is\n– what you would buy\n– where you would get it\nand explain why you would choose it."
+   ],
+   "samples": {},
+   "k": [
+    "gift buy"
+   ]
+  },
+  {
+   "id": "giftbuyp3",
+   "part": 3,
+   "topic": "A gift for a friend",
+   "vi": "Món quà muốn mua cho bạn",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Is it difficult to choose a good gift?",
+    "Do expensive gifts mean more?",
+    "When do people in your country give gifts?"
+   ],
+   "samples": {},
+   "k": [
+    "gift buy"
+   ]
+  },
+  {
+   "id": "giftgave",
+   "part": 2,
+   "topic": "A gift you gave",
+   "vi": "Món quà bạn đã tặng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a gift you once gave to someone.\nYou should say:\n– who you gave it to\n– what it was\n– how you chose it\nand explain how they reacted."
+   ],
+   "samples": {},
+   "k": [
+    "gift gave"
+   ]
+  },
+  {
+   "id": "giftgavep3",
+   "part": 3,
+   "topic": "A gift you gave",
+   "vi": "Món quà bạn đã tặng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Is it better to give something useful or something personal?",
+    "Do children receive too many gifts?",
+    "Is giving more enjoyable than receiving?"
+   ],
+   "samples": {},
+   "k": [
+    "gift gave"
+   ]
+  },
+  {
+   "id": "proudmoment",
+   "part": 2,
+   "topic": "Something you were proud of",
+   "vi": "Một điều khiến bạn tự hào",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe an experience that made you proud.\nYou should say:\n– what it was\n– when it happened\n– who shared it with you\nand explain why you felt proud."
+   ],
+   "samples": {},
+   "k": [
+    "proud"
+   ]
+  },
+  {
+   "id": "proudmomentp3",
+   "part": 3,
+   "topic": "Something you were proud of",
+   "vi": "Một điều khiến bạn tự hào",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Should parents praise children often?",
+    "Can too much pride be a problem?",
+    "Do young and old people take pride in different things?"
+   ],
+   "samples": {},
+   "k": [
+    "proud"
+   ]
+  },
+  {
+   "id": "metonce",
+   "part": 2,
+   "topic": "Someone you met only once",
+   "vi": "Người bạn mới gặp một lần",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a person you met just once and would like to know better.\nYou should say:\n– who the person was\n– where you met\n– what you talked about\nand explain why you want to know more about them."
+   ],
+   "samples": {},
+   "k": [
+    "met only once",
+    "only met once"
+   ]
+  },
+  {
+   "id": "metoncep3",
+   "part": 3,
+   "topic": "Someone you met only once",
+   "vi": "Người bạn mới gặp một lần",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "How important are first impressions?",
+    "Is it easy to make real friends online?",
+    "Should friends have similar interests?"
+   ],
+   "samples": {},
+   "k": [
+    "met only once",
+    "only met once"
+   ]
+  },
+  {
+   "id": "impressivecourse",
+   "part": 2,
+   "topic": "A course that impressed you",
+   "vi": "Một khóa học ấn tượng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a course that left a strong impression on you.\nYou should say:\n– what the course was\n– where you took it\n– what you learned\nand explain why it impressed you."
+   ],
+   "samples": {},
+   "k": [
+    "course impressed"
+   ]
+  },
+  {
+   "id": "impressivecoursep3",
+   "part": 3,
+   "topic": "A course that impressed you",
+   "vi": "Một khóa học ấn tượng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Why do some people remember things better than others?",
+    "Do pictures help us learn better than words?",
+    "Are online courses as good as classroom ones?"
+   ],
+   "samples": {},
+   "k": [
+    "course impressed"
+   ]
+  },
+  {
+   "id": "specialcake",
+   "part": 2,
+   "topic": "A special cake",
+   "vi": "Một chiếc bánh đặc biệt",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a special cake that someone gave you.\nYou should say:\n– who gave it to you\n– when you got it\n– what it was like\nand explain why it was special."
+   ],
+   "samples": {},
+   "k": [
+    "cake"
+   ]
+  },
+  {
+   "id": "specialcakep3",
+   "part": 3,
+   "topic": "A special cake",
+   "vi": "Một chiếc bánh đặc biệt",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Why do people spend so much on food for special days?",
+    "Are families cooking less than before?",
+    "Should phones be allowed at the dinner table?"
+   ],
+   "samples": {},
+   "k": [
+    "cake"
+   ]
+  },
+  {
+   "id": "recentchange",
+   "part": 2,
+   "topic": "A recent change you made",
+   "vi": "Một thay đổi gần đây",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a change you have made recently.\nYou should say:\n– what you changed\n– when you made the change\n– how hard it was\nand explain how it has affected you."
+   ],
+   "samples": {},
+   "k": [
+    "change recently"
+   ]
+  },
+  {
+   "id": "recentchangep3",
+   "part": 3,
+   "topic": "A recent change you made",
+   "vi": "Một thay đổi gần đây",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Do young people adapt to change more easily?",
+    "How can people build better habits?",
+    "Can too much change be harmful?"
+   ],
+   "samples": {},
+   "k": [
+    "change recently"
+   ]
+  },
+  {
+   "id": "languageactivity",
+   "part": 2,
+   "topic": "Something you did to learn a language",
+   "vi": "Một việc bạn làm để học ngoại ngữ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe something you did to help you learn another language.\nYou should say:\n– what you did\n– when you did it\n– how it worked\nand explain whether you would recommend it."
+   ],
+   "samples": {},
+   "k": [
+    "learn another language"
+   ]
+  },
+  {
+   "id": "languageactivityp3",
+   "part": 3,
+   "topic": "Something you did to learn a language",
+   "vi": "Một việc bạn làm để học ngoại ngữ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "What is the hardest part of learning a language?",
+    "Is it better to study alone or in a group?",
+    "Will translation technology make language learning unnecessary?"
+   ],
+   "samples": {},
+   "k": [
+    "learn another language"
+   ]
+  },
+  {
+   "id": "cheapday",
+   "part": 2,
+   "topic": "A cheap but special day out",
+   "vi": "Một ngày đi chơi ít tốn kém",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe an enjoyable day out that cost very little.\nYou should say:\n– where you went\n– who was with you\n– what you did\nand explain why it was special."
+   ],
+   "samples": {},
+   "k": [
+    "day out"
+   ]
+  },
+  {
+   "id": "cheapdayp3",
+   "part": 3,
+   "topic": "A cheap but special day out",
+   "vi": "Một ngày đi chơi ít tốn kém",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Do people need money to have fun?",
+    "How do people spend their free time in your country?",
+    "Has technology changed the way we relax?"
+   ],
+   "samples": {},
+   "k": [
+    "day out"
+   ]
+  },
+  {
+   "id": "happyevent",
+   "part": 2,
+   "topic": "A happy event you organised",
+   "vi": "Một sự kiện vui bạn tổ chức",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a happy event that you organised.\nYou should say:\n– what the event was\n– who came\n– how you prepared for it\nand explain how you felt when it was over."
+   ],
+   "samples": {},
+   "k": [
+    "organized happy event",
+    "organised happy event"
+   ]
+  },
+  {
+   "id": "happyeventp3",
+   "part": 3,
+   "topic": "A happy event you organised",
+   "vi": "Một sự kiện vui bạn tổ chức",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "What makes someone good at organising events?",
+    "Does everything need to be planned in advance?",
+    "How can children learn to be organised?"
+   ],
+   "samples": {},
+   "k": [
+    "organized happy event",
+    "organised happy event"
+   ]
+  },
+  {
+   "id": "unusualmeal",
+   "part": 2,
+   "topic": "An unusual meal",
+   "vi": "Một bữa ăn lạ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe an unusual meal you once had.\nYou should say:\n– what you ate\n– where you were\n– who you were with\nand explain why it was unusual."
+   ],
+   "samples": {},
+   "k": [
+    "unusual meal"
+   ]
+  },
+  {
+   "id": "unusualmealp3",
+   "part": 3,
+   "topic": "An unusual meal",
+   "vi": "Một bữa ăn lạ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Why do people enjoy eating out?",
+    "Is fast food a problem in your country?",
+    "How important is it for families to eat together?"
+   ],
+   "samples": {},
+   "k": [
+    "unusual meal"
+   ]
+  },
+  {
+   "id": "trafficjam",
+   "part": 2,
+   "topic": "A long traffic jam",
+   "vi": "Một lần kẹt xe rất lâu",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "Describe a time when you were stuck in traffic for a long time.\nYou should say:\n– where you were going\n– how long you waited\n– what you did\nand explain how you felt about it."
+   ],
+   "samples": {},
+   "k": [
+    "traffic jam"
+   ]
+  },
+  {
+   "id": "trafficjamp3",
+   "part": 3,
+   "topic": "A long traffic jam",
+   "vi": "Một lần kẹt xe rất lâu",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "study4"
+   ],
+   "q": [
+    "What is the best way to reduce traffic jams?",
+    "Should people be charged for driving in city centres?",
+    "Would free buses persuade people to leave their cars at home?"
+   ],
+   "samples": {},
+   "k": [
+    "traffic jam"
+   ]
   }
  ]
 }

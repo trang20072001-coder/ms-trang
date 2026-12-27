@@ -1,0 +1,28 @@
+name: Cập nhật đề forecast
+on:
+  schedule:
+    - cron: "17 21 * * *" # 4:17 sáng giờ Việt Nam
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [speaking/update_forecast.py, .github/workflows/forecast.yml]
+permissions:
+  contents: write
+concurrency: forecast
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 speaking/update_forecast.py
+      - run: python3 speaking/check_forecast.py
+      - name: Lưu nếu có thay đổi
+        run: |
+          git diff --quiet -- speaking/forecast.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add speaking/forecast.json
+          git commit -m "Cập nhật đề forecast $(TZ=Asia/Ho_Chi_Minh date +%F)"
+          git pull --rebase origin main
+          git push
