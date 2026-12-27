@@ -1,0 +1,23 @@
+# Nhại: luyện nói IELTS bằng shadowing
+
+Web tĩnh luyện IELTS Speaking, mục tiêu 7.5: shadowing 5 bước, 28 bài mẫu, từ vựng theo chủ đề, luyện đề forecast, thi thử và ôn từ ngắt quãng.
+
+## Dùng
+
+Mở trang bằng Chrome hoặc Edge trên máy tính để nhận giọng nói. Tiến độ lưu trong trình duyệt, sao lưu ở trang **Cài đặt**.
+
+Chấm bài, viết bài mẫu và tạo từ vựng mới cần khóa Claude API của riêng bạn, nhập ở **Cài đặt**. Khóa nằm trong trình duyệt của bạn, không nằm trong mã nguồn. **Không commit khóa vào repo này.**
+
+## Chạy trên máy
+
+```
+python3 -m http.server 8000
+```
+
+Mở `http://localhost:8000`.
+
+## Tệp
+
+- `index.html`: toàn bộ giao diện và nội dung
+- `site.js`: kết nối Claude API
+- `vendor/`: PDF.js (Apache 2.0) và Mammoth (BSD 2-Clause), dùng để đọc đề PDF và Word
