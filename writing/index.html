@@ -121,7 +121,7 @@ details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;f
 <p id="qvi"></p>
 <p class="note">Bấm vào cụm từ tô hồng để xem nghĩa.</p>
 <div id="see" role="group" aria-label="Cách xem"></div>
-<div id="trbox"><button class="btn" id="tr" type="button">Dịch cả bài sang tiếng Việt</button> <span id="trs" role="status"></span><p class="note" id="trn"></p></div>
+<div id="trbox"><button class="btn" id="tr" type="button">Dịch lại</button> <span id="trs" role="status"></span><p class="note" id="trn"></p></div>
 <div id="essay"></div>
 <div id="pop" role="status" hidden></div>
 <div class="acts" style="margin:8px 0 20px"><button class="btn main" id="go" type="button">Điền từ đoạn này</button></div>
@@ -860,7 +860,7 @@ function open(id,keep){
   cur=id;put('dangmo',id);const l=lesson();
   $('form').hidden=true;$('view').hidden=false;$('sample').hidden=!l.sample;$('edit').hidden=!mine.includes(l);
   $('q').textContent=l.q||l.title;$('qvi').textContent=l.qvi||'';keys=blanks(l.body).map(m=>m[1]);
-  if(!keep)part=0;$('wbox').open=false;render();tab();
+  if(!keep)part=0;$('wbox').open=false;render();tab();autoDich();
 }
 // Phân tích tự động cho bài tự dán: tách mệnh đề theo từ nối và nhận ra mẫu câu hay gặp.
 const LINK=[[/^(in my opinion|in my view|personally|from my perspective)$/i,'Nêu quan điểm'],[/^(in conclusion|to conclude|to sum up|in summary|overall)$/i,'Từ nối kết bài'],[/^(for example|for instance)$/i,'Từ nối đưa ví dụ'],[/^(however|nonetheless|nevertheless|on the other hand|in contrast|conversely|that being said)$/i,'Từ nối đối lập'],[/^(moreover|furthermore|in addition|additionally|besides|also)$/i,'Từ nối thêm ý'],[/^(therefore|thus|consequently|as a result|hence)$/i,'Từ nối kết quả'],[/^(firstly|first|secondly|second|finally|lastly|to begin with)$/i,'Từ nối trình tự']];
@@ -903,7 +903,7 @@ const pats=x=>PAT.filter(p=>p[0].test(x)).slice(0,3).map(p=>[p[1],p[2]]);
 const ROLE={"Paraphrase the overall essay topic": "Diễn đạt lại đề bài bằng lời của mình.", "Write a clear opinion to answer the essay question": "Nêu rõ quan điểm để trả lời câu hỏi.", "State a clear opinion and try to include at least one of your main ideas": "Nêu rõ quan điểm, cố gắng đưa vào ít nhất một ý chính.", "Write a topic sentence with a clear main idea at the end": "Viết câu chủ đề, đặt ý chính rõ ràng ở cuối câu.", "Write another topic sentence with a new main idea at the end": "Viết câu chủ đề mới, đặt ý chính mới ở cuối câu.", "Write another topic sentence with another clear main idea at the end": "Viết câu chủ đề mới, đặt ý chính mới rõ ràng ở cuối câu.", "Begin with an example": "Mở đầu bằng một ví dụ.", "Give an example": "Đưa ra ví dụ.", "Explain your example if necessary": "Giải thích ví dụ nếu cần.", "Explain your main idea": "Giải thích ý chính.", "Use real people, places, countries, etc. to support your main idea": "Dùng người, địa điểm, quốc gia có thật để củng cố ý chính.", "State the full results of your example": "Nêu đầy đủ kết quả của ví dụ.", "State the full results": "Nêu đầy đủ kết quả.", "Develop that idea specifically": "Phát triển ý đó cụ thể hơn.", "Finish developing your main idea": "Hoàn tất phần phát triển ý chính.", "Continue to support the same main idea": "Tiếp tục củng cố cùng ý chính đó.", "Continue developing your ideas": "Tiếp tục phát triển ý.", "Start your example right away if possible": "Vào ví dụ ngay nếu có thể.", "Develop your example by stating the results": "Phát triển ví dụ bằng cách nêu kết quả.", "Conclude the paragraph with a strong statement": "Kết đoạn bằng một câu khẳng định mạnh.", "Conclude the paragraph with a strong statement and relate it to the overall essay topic": "Kết đoạn bằng một câu khẳng định mạnh, gắn với đề bài.", "Summarise your main ideas and repeat your opinion": "Tóm tắt các ý chính và nhắc lại quan điểm.", "Summarise and repeat your opinion": "Tóm tắt và nhắc lại quan điểm.", "Finish summarising and include a final thought": "Hoàn tất phần tóm tắt và thêm một suy nghĩ cuối.", "Add a final thought/detail to the end to get full marks from the IELTS examiner": "Thêm một suy nghĩ hoặc chi tiết cuối để bài trọn vẹn hơn."};
 const plain=x=>x.replace(RE(),(_,w)=>opts(w)[0]||'');
 // Dịch: ưu tiên bộ dịch có sẵn trong Chrome/Edge trên máy tính, không có thì dùng MyMemory (miễn phí, giới hạn mỗi ngày).
-async function translator(){
+async function browserMT(){
   const o={sourceLanguage:'en',targetLanguage:'vi'};
   try{
     if('Translator'in self){
@@ -916,25 +916,79 @@ async function translator(){
       }
     }
   }catch{}
+  return null;
+}
+async function memoryMT(x){
   const one=async q=>{const r=await fetch('https://api.mymemory.translated.net/get?langpair=en|vi&q='+encodeURIComponent(q)),j=await r.json(),t=j.responseData?.translatedText||'';
     if(+j.responseStatus!==200||!t||/^MYMEMORY WARNING/i.test(t))throw Error('quota');const e=document.createElement('textarea');e.innerHTML=t;return e.value};
-  return async x=>{const part=[];let c='';for(const w of x.split(' ')){if(new Blob([c+' '+w]).size>460){part.push(c);c=w}else c=c?c+' '+w:w}part.push(c);const o=[];for(const p of part)o.push(await one(p));return o.join(' ')};
+  const part=[];let c='';for(const w of x.split(' ')){if(new Blob([c+' '+w]).size>460){part.push(c);c=w}else c=c?c+' '+w:w}part.push(c);
+  const o=[];for(const p of part)o.push(await one(p));return o.join(' ');
+}
+// Bộ dịch tải về chạy ngay trong trình duyệt (Helsinki-NLP opus-mt-en-vi), không giới hạn lượt.
+let localP=null;
+const localMT=()=>localP??=(async()=>{
+  const {pipeline}=await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1');
+  const got={};const p=await pipeline('translation','Xenova/opus-mt-en-vi',{dtype:'q8',device:'wasm',progress_callback:e=>{if(e.status==='progress'&&e.total){got[e.file]=[e.loaded,e.total];const v=Object.values(got),a=v.reduce((n,x)=>n+x[0],0),b=v.reduce((n,x)=>n+x[1],0);$('trs').textContent=`Đang tải bộ dịch, chỉ cần một lần: ${Math.round(a/1e6)}/${Math.round(b/1e6)} MB`}}});
+  return async x=>(await p(x,{max_new_tokens:256}))[0].translation_text;
+})().catch(e=>{localP=null;throw e});
+// Thử lần lượt: bộ dịch của trình duyệt, MyMemory, rồi bộ dịch tải về.
+async function translator(){
+  const own=await browserMT();if(own)return own;let mem=true;
+  return async x=>{if(mem)try{return await memoryMT(x)}catch{mem=false}return(await localMT())(x)};
+}
+// Trong Claude, trang nhờ Claude dịch và phân tích cả đoạn.
+async function claudeAsk(){
+  if(!self.claude?.use)return null;
+  try{return await Promise.race([claude.use('sample'),new Promise(k=>setTimeout(k,12000,null))])}catch{return null}
+}
+async function byClaude(ask,l,ps,a){
+  const terms=blanks(l.body.trim().split(/\n\s*\n/)[a]).map(m=>opts(m[1])[0]);
+  const d=await ask.json(`Bạn soạn bài IELTS Writing cho học viên Việt Nam mới học. Dịch và phân tích từng câu của đoạn văn dưới đây.
+Trả về đúng một JSON: {"cau":[{"nghia":"bản dịch tiếng Việt tự nhiên của cả câu","khung":[["cụm tiếng Anh nguyên văn","tên thành phần bằng tiếng Việt, ví dụ Chủ ngữ, Động từ, Tân ngữ, Mệnh đề quan hệ"]],"mau":["mẫu câu đáng học bằng tiếng Anh, ví dụ no matter how + adj","nghĩa tiếng Việt ngắn"]}],"tu":["nghĩa tiếng Việt ngắn của từng cụm từ theo ngữ cảnh, đúng thứ tự"]${a?'':',"de":"bản dịch đề bài"'}}
+"cau" có đúng ${ps[a].length} phần tử. "khung" chia hết câu theo thứ tự, 3 đến 7 cụm. "tu" có đúng ${terms.length} phần tử.
+Các câu: ${JSON.stringify(ps[a].map(plain))}
+Các cụm từ: ${JSON.stringify(terms)}${a?'':'\nĐề bài: '+JSON.stringify(l.q||'')}`);
+  if(!Array.isArray(d?.cau)||d.cau.length!==ps[a].length)throw Error('shape');
+  return d;
 }
 let busy='';
 const lacks=l=>l.body.trim().split(/\n\s*\n/).some((p,a)=>cut(p).some((_,i)=>!l.vi?.[a]?.[i]));
+const tried=new Set();
+const fillTr=(id,a,i,t)=>{if(cur===id)document.querySelectorAll(`[data-s="${a}-${i}"]`).forEach(e=>e.textContent=t)};
 async function dich(id){
-  const l=mine.find(x=>x.id===id);if(!l||busy||!lacks(l))return;busy=id;$('tr').disabled=true;$('trs').textContent='Đang chuẩn bị dịch…';
-  const body=l.body;let msg='';
+  const l=mine.find(x=>x.id===id);if(!l||busy||!lacks(l))return;tried.add(id);busy=id;$('tr').hidden=true;$('trs').textContent='Đang chuẩn bị dịch…';
+  const paraOf=()=>l.body.trim().split(/\n\s*\n/).map(cut),ps=paraOf(),sig=JSON.stringify(ps.map(p=>p.map(plain))),same=()=>JSON.stringify(paraOf().map(p=>p.map(plain)))===sig;
+  const todo=ps.map((p,a)=>a).filter(a=>ps[a].some((_,i)=>!l.vi?.[a]?.[i]));let msg='',left=todo;
+  l.vi=ps.map((p,a)=>p.map((_,i)=>l.vi?.[a]?.[i]||''));
   try{
-    const go=await translator(),ps=body.trim().split(/\n\s*\n/).map(cut),all=ps.flat().length;let n=0;l.vi=ps.map((p,a)=>p.map((_,i)=>l.vi?.[a]?.[i]||''));
-    if(l.q&&!l.qvi)l.qvi=await go(l.q.replace(/\n/g,' '));
-    for(let a=0;a<ps.length;a++)for(let i=0;i<ps[a].length;i++){
-      n++;if(l.vi[a][i])continue;if(cur===id)$('trs').textContent=`Đang dịch câu ${n}/${all}…`;
-      const t=await go(plain(ps[a][i]));if(l.body!==body)throw Error('edited');l.vi[a][i]=t;l.may=true;put('bai',mine);
+    const ask=await claudeAsk();
+    if(ask)try{
+      for(const a of todo){
+        if(cur===id)$('trs').textContent=`Claude đang dịch và phân tích đoạn ${a+1}/${ps.length}…`;
+        const d=await byClaude(ask,l,ps,a);if(!same())throw Error('edited');
+        l.khung??=ps.map(()=>[]);l.note??=ps.map(()=>[]);
+        d.cau.forEach((c,i)=>{l.vi[a][i]=String(c.nghia||'');const k=(Array.isArray(c.khung)?c.khung:[]).filter(x=>Array.isArray(x)&&x[0]).map(x=>[String(x[0]),String(x[1]||'')]);l.khung[a][i]=k;l.note[a][i]=Array.isArray(c.mau)&&c.mau[0]?[String(c.mau[0]),String(c.mau[1]||'')]:null});
+        if(d.de&&!l.qvi)l.qvi=String(d.de);
+        const bs=l.body.trim().split(/\n\s*\n/);
+        if(Array.isArray(d.tu)&&d.tu.length===blanks(bs[a]).length){let n=0;bs[a]=bs[a].replace(RE(),(m,w)=>opts(w).length?`[${w}|${String(d.tu[n++]).replace(/[\[\]|]/g,'')}]`:m);l.body=bs.join('\n\n')}
+        l.may=true;put('bai',mine);if(cur===id&&$('form').hidden&&get('doc',true)){const y=scrollY;render();scrollTo(0,y)}
+      }
+    }catch(e){if(e.message==='edited')throw e}
+    left=todo.filter(a=>l.vi[a].some(t=>!t));
+    if(left.length){
+      const go=await translator(),all=left.reduce((n,a)=>n+ps[a].length,0);let n=0;
+      for(const a of left)for(let i=0;i<ps[a].length;i++){
+        n++;if(l.vi[a][i])continue;if(cur===id)$('trs').textContent=`Đang dịch câu ${n}/${all}…`;
+        const t=await go(plain(ps[a][i]));if(!same())throw Error('edited');l.vi[a][i]=t;l.may=true;fillTr(id,a,i,t);put('bai',mine);
+      }
+      if(l.q&&!l.qvi)l.qvi=await go(l.q.replace(/\n/g,' '));
     }
-  }catch(e){if(e.message!=='edited')msg=e.message==='quota'?'Đã hết lượt dịch miễn phí hôm nay. Mở bằng Chrome hoặc Edge bản mới trên máy tính để dịch không giới hạn, hoặc thử lại ngày mai.':'Chưa dịch được. Kiểm tra mạng rồi bấm lại, hoặc mở bằng Chrome hay Edge bản mới trên máy tính.'}
-  busy='';put('bai',mine);$('tr').disabled=false;if(lesson().id===id&&$('form').hidden){const y=scrollY;render();scrollTo(0,y)}$('trs').textContent=msg;
+  }catch(e){if(e.message!=='edited')msg='Chưa dịch được. Kiểm tra mạng rồi bấm Dịch lại.'}
+  busy='';put('bai',mine);if(lesson().id===id&&$('form').hidden){const y=scrollY;$('qvi').textContent=l.qvi||'';render();scrollTo(0,y)}$('trs').textContent=msg;
+  if(cur!==id)autoDich();
 }
+// Mở bài tự thêm nào chưa có bản dịch thì web tự dịch.
+const autoDich=()=>{const l=lesson();if(mine.includes(l)&&!busy&&!tried.has(l.id)&&lacks(l))dich(l.id)};
 function render(){
   const l=lesson();showing=false;undo=null;$('key').setAttribute('aria-pressed',false);say('');
   paras=split(l);if(!(part===-1||paras[part]))part=0;put('doan',part);
@@ -955,15 +1009,15 @@ function render(){
     const line=x=>{let o='',at=0;for(const m of x.matchAll(RE())){if(!opts(m[1]).length)continue;
       o+=esc(x.slice(at,m.index))+`<mark role="button" tabindex="0" data-k="${k++}">${esc(opts(m[1])[0])}</mark>`;at=m.index+m[0].length}return o+esc(x.slice(at))};
     return'<section>'+cut(p.t).map((x,i)=>{
-      const raw=plain(x),fr=kh[i]||(l.khung?[]:frame(raw)),pt=nt[i]?[nt[i]]:pats(raw),ro=tip[i]&&(ROLE[tip[i].replace(/[.\s]+$/,'')]||tip[i]);
-      const box=(tr[i]?`<h4>Nghĩa cả câu</h4><p class="row">${esc(tr[i])}</p>`:'')
+      const raw=plain(x),own=mine.includes(l),tx=tr[i]||(own?(busy===l.id?'Đang dịch…':'Chưa có bản dịch'):''),ds=`data-s="${p.k}-${i}"`,fr=kh[i]?.length?kh[i]:frame(raw),pt=nt[i]?[nt[i]]:pats(raw),ro=tip[i]&&(ROLE[tip[i].replace(/[.\s]+$/,'')]||tip[i]);
+      const box=(tx?`<h4>Nghĩa cả câu</h4><p class="row" ${ds}>${esc(tx)}</p>`:'')
         +(fr.length?`<h4>Cấu trúc câu</h4><div class="fr">${fr.map(c=>`<span><span lang="en" style="all:unset">${esc(c[0])}</span><small>${esc(c[1])}</small></span>`).join('')}</div>`:'')
         +(pt.length?`<h4>Mẫu câu nên học</h4>${pt.map(c=>`<p class="row"><b>${esc(c[0])}</b>: ${esc(c[1])}</p>`).join('')}`:'')
         +(ro?`<h4>Vai trò trong bài</h4><p class="row">${esc(ro)}</p>`:'');
-      return`<div class="sen"><p lang="en">${line(x)}</p>${tr[i]?`<p class="tr">${esc(tr[i])}</p>`:''}${box?`<div class="an">${box}</div>`:''}</div>`}).join(' ')+'</section>'}).join('');
+      return`<div class="sen"><p lang="en">${line(x)}</p>${tx?`<p class="tr" ${ds}>${esc(tx)}</p>`:''}${box?`<div class="an">${box}</div>`:''}</div>`}).join(' ')+'</section>'}).join('');
   const own=mine.includes(l),lack=own&&lacks(l);
-  $('trbox').hidden=!own;$('tr').hidden=!lack;if(!busy)$('trs').textContent='';
-  $('trn').textContent=(lack?'Nếu trình duyệt không tự dịch được, câu trong bài sẽ được gửi tới dịch vụ MyMemory để dịch. ':'')+(l.may?'Bản dịch và cấu trúc câu của bài này do máy làm, nên xem lại trước khi dạy. Bấm Sửa để chỉnh bản dịch.':'');
+  $('trbox').hidden=!own;$('tr').hidden=!lack||!!busy;if(!busy)$('trs').textContent='';
+  $('trn').textContent=(lack?'Web tự dịch bài này. Câu trong bài có thể được gửi tới dịch vụ dịch MyMemory. ':'')+(l.may?'Bản dịch và cấu trúc câu của bài này do máy làm, nên xem lại trước khi dạy. Bấm Sửa để chỉnh bản dịch.':'');
   $('pop').hidden=true;
   $('words').innerHTML=seen.flatMap(p=>blanks(p.t)).map(m=>{const w=opts(m[1])[0],[en,ipa]=l.info?.[w.toLowerCase()]||[],h=(m[2]||'').trim();
     return`<div><p style="margin:0"><b lang="en">${esc(w)}</b>${ipa?`<span>/${esc(ipa)}/</span>`:''}</p><p style="margin:0">${esc(h)}${en&&en!==h?`<i lang="en">${esc(en)}</i>`:''}</p></div>`}).join('');
@@ -1065,11 +1119,11 @@ $('form').onsubmit=e=>{
   if(!blanks(body).length){$('more').open=true;$('err').textContent='Bài cần ít nhất một từ trong ngoặc vuông, ví dụ [protection|sự bảo vệ].';$('fb').focus();return}
   const tv=$('fv').value.trim();extra.vi=tv?tv.split(/\n\s*\n/).map(p=>p.split('\n').map(x=>x.trim()).filter(Boolean)):[];
   const old=mine.find(x=>x.id===editing);
-  if(old){if(old.body!==body)delete ans[old.id];Object.assign(old,{title,q,body,...extra});cur=old.id}
+  if(old){tried.delete(old.id);if(old.body!==body){delete ans[old.id];delete old.khung;delete old.note}Object.assign(old,{title,q,body,...extra});cur=old.id}
   else{cur='b'+Date.now();mine.unshift({id:cur,title,q,body,...extra})}
   put('traloi',ans);const kept=put('bai',mine);close();
   if(!kept)say('Trình duyệt không cho lưu, bài sẽ mất khi đóng trang.');
-  dich(cur);
+  autoDich();
 };
 open(lesson().id,true);
 const d=get('nhap',null);if(d&&(d.t||d.q||d.b))form(mine.some(x=>x.id===d.id)?d.id:null,d);
