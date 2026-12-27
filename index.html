@@ -9,13 +9,14 @@
 <meta name="theme-color" content="#ffffff">
 <title>Ms. Trang Dictation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,500&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fdf3f7,#22131b);--card:light-dark(#ffffff,#331e29);--band:light-dark(#ffe1eb,#40243a);--soft:light-dark(#fff0f5,#2b1922);--tint:light-dark(#ffe4ee,#4b2639);--line:light-dark(#f5d3df,#55324a);--ink:light-dark(#3f1f2e,#fbe6ee);--mute:light-dark(#9a6b7e,#c9a1b2);--acc:light-dark(#e0508a,#ff8fb4);--acc2:light-dark(#ffb3ca,#8a3d5d);--ok:light-dark(#2f9a6f,#6fd3a6);--okbg:light-dark(#e6f7ef,#1f3a2f);--bad:light-dark(#d93a58,#ff7b93);--badbg:light-dark(#fde8ec,#4a2030)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
-h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.15;margin:0}
+body{margin:0;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cpath d='M22 20c-2-3.4-8-2.6-8 2 0 3.6 8 8 8 8s8-4.4 8-8c0-4.6-6-5.4-8-2z' fill='%23e0508a' fill-opacity='.10'/%3E%3Ccircle cx='70' cy='66' r='3' fill='%23e0508a' fill-opacity='.10'/%3E%3Cpath d='M66 18l1.6 3.6 3.9.4-2.9 2.6.8 3.8-3.4-2-3.4 2 .8-3.8-2.9-2.6 3.9-.4z' fill='%23e0508a' fill-opacity='.10'/%3E%3C/svg%3E");color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
+h1,h2,h3{font-family:'Baloo 2',Nunito,sans-serif;font-weight:700;line-height:1.15;margin:0}
+@keyframes bob{50%{transform:translateY(-5px)}}@keyframes fl{50%{transform:translateY(-7px) rotate(8deg)}}@keyframes pop{0%{transform:scale(0) rotate(-20deg)}70%{transform:scale(1.2) rotate(8deg)}100%{transform:scale(1) rotate(0)}}
 button,select,input,textarea{font:inherit;color:inherit}
 button{cursor:pointer;border:0;background:none;min-height:44px;font-weight:700}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
@@ -26,11 +27,36 @@ button{cursor:pointer;border:0;background:none;min-height:44px;font-weight:700}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-bunny" viewBox="0 0 120 124">
+<path d="M38 52C30 30 32 6 42 5s14 22 12 46" fill="#fff" stroke="#4a2335" stroke-width="3" stroke-linejoin="round"/>
+<path d="M66 51c-2-24 6-46 16-44s8 28-2 48" fill="#fff" stroke="#4a2335" stroke-width="3" stroke-linejoin="round"/>
+<path d="M41 46c-4-14-3-30 2-32s7 14 6 30" fill="#ffc2d6"/><path d="M70 46c0-14 5-29 10-28s3 17-3 31" fill="#ffc2d6"/>
+<circle cx="60" cy="80" r="36" fill="#fff" stroke="#4a2335" stroke-width="3"/>
+<path d="M22 80a38 38 0 0 1 76 0" fill="none" stroke="#e0508a" stroke-width="7" stroke-linecap="round"/>
+<rect x="12" y="68" width="18" height="28" rx="9" fill="#e0508a" stroke="#4a2335" stroke-width="3"/>
+<rect x="90" y="68" width="18" height="28" rx="9" fill="#e0508a" stroke="#4a2335" stroke-width="3"/>
+<circle cx="47" cy="81" r="4.5" fill="#4a2335"/><circle cx="73" cy="81" r="4.5" fill="#4a2335"/>
+<circle cx="48.6" cy="79.4" r="1.5" fill="#fff"/><circle cx="74.6" cy="79.4" r="1.5" fill="#fff"/>
+<ellipse cx="39" cy="92" rx="6" ry="3.6" fill="#ffb3ca"/><ellipse cx="81" cy="92" rx="6" ry="3.6" fill="#ffb3ca"/>
+<path d="M57 88h6l-3 3z" fill="#e0508a" stroke="#e0508a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M54 95q3 4 6 0q3 4 6 0" fill="none" stroke="#4a2335" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M88 40l-11-7v14zM88 40l11-7v14z" fill="#ff8fb4" stroke="#4a2335" stroke-width="2.5" stroke-linejoin="round"/><circle cx="88" cy="40" r="3.5" fill="#e0508a" stroke="#4a2335" stroke-width="2.5"/>
+</symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></symbol>
+<symbol id="i-note" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="3"/><circle cx="17.5" cy="16" r="3"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l2.6 6.6 7 .7-5.3 4.4 1.6 6.8L12 17l-5.9 3.5 1.6-6.8L2.4 9.3l7-.7z"/></symbol>
+<symbol id="i-cassette" viewBox="0 0 120 80"><rect x="4" y="6" width="112" height="68" rx="10" fill="#ffd6e3" stroke="#4a2335" stroke-width="3"/><rect x="18" y="16" width="84" height="30" rx="6" fill="#fff" stroke="#4a2335" stroke-width="3"/><circle cx="40" cy="31" r="8" fill="#ffb3ca" stroke="#4a2335" stroke-width="3"/><circle cx="80" cy="31" r="8" fill="#ffb3ca" stroke="#4a2335" stroke-width="3"/><path d="M48 31h24" stroke="#4a2335" stroke-width="3"/><path d="M28 74l8-16h48l8 16" fill="#fff" stroke="#4a2335" stroke-width="3" stroke-linejoin="round"/><path d="M60 70s-6-3.5-6-7a3.2 3.2 0 0 1 6-1.5 3.2 3.2 0 0 1 6 1.5c0 3.5-6 7-6 7z" fill="#e0508a"/></symbol>
+<symbol id="i-book" viewBox="0 0 120 96"><path d="M8 14q26-10 52 4q26-14 52-4v70q-26-10-52 4q-26-14-52-4z" fill="#fff" stroke="#4a2335" stroke-width="3" stroke-linejoin="round"/><path d="M60 18v70" stroke="#4a2335" stroke-width="3"/><path d="M20 32q16-5 30 1M20 46q16-5 30 1M20 60q16-5 30 1M70 33q14-6 30-1M70 47q14-6 30-1M70 61q14-6 30-1" fill="none" stroke="#f4a6c0" stroke-width="3" stroke-linecap="round"/><path d="M96 4l14 14-40 40-17 4 4-17z" fill="#ffb3ca" stroke="#4a2335" stroke-width="3" stroke-linejoin="round"/><path d="M90 10l14 14" stroke="#4a2335" stroke-width="3"/></symbol>
+</defs></svg>
 <style>
 header{background:var(--card);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:12px;padding-block:12px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none}
-.logo h1{font-size:30px;color:var(--acc)}
+.logo h1{font-size:30px;color:var(--acc);line-height:1}
+.logo small{display:block;color:var(--mute);font-weight:700;font-size:12px;margin-top:2px}
+.logo svg{flex:none;animation:bob 3.2s ease-in-out infinite}
+header{position:relative}header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:4px;background:repeating-linear-gradient(90deg,var(--acc2) 0 14px,transparent 14px 22px);opacity:.7}
 nav{display:flex;gap:2px;flex-wrap:wrap}
 nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:800;font-size:15px}
 nav a[aria-current=page]{background:var(--tint);color:var(--acc)}
@@ -42,8 +68,8 @@ nav a[aria-current=page]{background:var(--tint);color:var(--acc)}
 <header>
 <div class="wrap">
 <a class="logo" href="#luyen-nghe">
-<svg width="44" height="44" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="25" fill="#fff" stroke="#f4a6c0" stroke-width="2"/><path d="M14 28v-4a12 12 0 0 1 24 0v4" fill="none" stroke="#e0508a" stroke-width="3.5" stroke-linecap="round"/><rect x="10" y="26" width="8" height="12" rx="4" fill="#e0508a"/><rect x="34" y="26" width="8" height="12" rx="4" fill="#e0508a"/><path d="M22 34l3 3 6-7" fill="none" stroke="#ffb3ca" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-<h1>Ms. Trang</h1>
+<svg width="48" height="50" aria-hidden="true"><use href="#i-bunny"/></svg>
+<span><h1>Ms. Trang</h1><small>Dictation · chép chính tả</small></span>
 </a>
 <nav>
 <a href="#luyen-nghe" data-v="luyen-nghe">Luyện nghe</a>
@@ -62,7 +88,15 @@ nav a[aria-current=page]{background:var(--tint);color:var(--acc)}
 <style>
 main{padding-block:18px 40px}
 .pc{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 2px 10px light-dark(#f6d6e2,#0004)}
-.pc .top{padding:20px 20px 14px}
+.pc .top{padding:18px 20px 14px;display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,var(--band),var(--card) 75%)}
+.tt{flex:1}
+.ill{position:relative;width:128px;height:112px;flex:none}
+.ill .bn{position:absolute;left:14px;bottom:0;width:100px;height:104px;animation:bob 3s ease-in-out infinite}
+.ill .d1,.ill .d2,.ill .d3{position:absolute;animation:fl 2.6s ease-in-out infinite}
+.ill .d1{left:0;top:6px;width:22px;height:22px;color:var(--acc);fill:var(--acc)}
+.ill .d2{right:0;top:0;width:22px;height:22px;fill:#ff8fb4;animation-delay:.6s}
+.ill .d3{right:6px;bottom:14px;width:16px;height:16px;fill:#ffc94d;animation-delay:1.2s}
+@media(max-width:520px){.pc .top{position:relative;display:block}.tt h2{padding-right:84px}.ill{position:absolute;right:10px;top:8px;width:78px;height:72px}.ill .bn{width:62px;height:66px;left:8px}.ill .d1,.ill .d2{width:16px;height:16px}.ill .d3{width:12px;height:12px}}
 .pc h2{font-size:clamp(22px,4vw,30px)}
 .tabs{display:flex;gap:8px;margin-top:14px;overflow-x:auto;scrollbar-width:none}
 .tabs button{flex:none;border-radius:14px;padding:0 18px;background:var(--soft);font-size:16px}
@@ -98,6 +132,9 @@ main{padding-block:18px 40px}
 .cnt{margin-top:14px;font-weight:800;color:var(--mute);font-size:14px}
 .sc{background:var(--card);border-radius:12px;box-shadow:0 2px 10px light-dark(#f3d3df,#0003);margin:10px auto 0;max-width:760px;padding:32px 26px;font-size:clamp(21px,3.4vw,27px);line-height:2.1;text-align:left;min-height:140px}
 .sc.one{text-align:center}
+.sc{position:relative;border:1.5px solid var(--line)}
+.sc::before{content:"";position:absolute;top:-11px;left:50%;width:96px;height:22px;margin-left:-48px;background:repeating-linear-gradient(45deg,#ffc2d6cc 0 8px,#ffe1ebcc 8px 16px);transform:rotate(-3deg);border-radius:3px}
+.sc.win::after{content:"";position:absolute;right:-12px;top:-16px;width:48px;height:48px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z' fill='%23e0508a' stroke='%23fff' stroke-width='1.5'/%3E%3Cpath d='M8.5 11.5l2.3 2.3 4.7-4.6' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;animation:pop .45s ease-out}
 .tk{white-space:pre-wrap}
 .gap{font:inherit;font-size:.95em;border:0;border-bottom:2.5px solid var(--line);background:transparent;padding:0 2px;height:1.6em;text-align:center;color:var(--ink);border-radius:0;max-width:100%;transition:border-color .15s,background .15s}
 .gap:focus{outline:none;border-bottom-color:var(--acc);background:var(--soft)}
@@ -126,11 +163,14 @@ main{padding-block:18px 40px}
 <section id="v-luyen-nghe">
 <div class="pc">
 <div class="top">
+<div class="tt">
 <h2 id="lt">Bài nghe</h2>
 <div class="tabs" role="tablist">
 <button role="tab" aria-selected="true" id="tabD">Luyện nghe chép chính tả</button>
 <button role="tab" aria-selected="false" id="tabT">Luyện nghe có transcript</button>
 </div>
+</div>
+<div class="ill" aria-hidden="true"><svg class="bn"><use href="#i-bunny"/></svg><svg class="d1"><use href="#i-note"/></svg><svg class="d2"><use href="#i-heart"/></svg><svg class="d3"><use href="#i-star"/></svg></div>
 </div>
 <div class="pl">
 <button id="play" aria-label="Phát"><svg id="pIc" width="26" height="26" viewBox="0 0 24 24"><path d="M7 4v16l13-8z" fill="currentColor"/></svg></button>
@@ -138,7 +178,7 @@ main{padding-block:18px 40px}
 <span class="tm" id="tm">00:00</span>
 <button id="vol" aria-label="Tắt tiếng"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path id="volW" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 <div class="pop">
-<button id="gear" aria-label="Tốc độ"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm8.4 5.1l1.6 1.2-2 3.5-1.9-.7a8 8 0 0 1-1.8 1l-.3 2h-4l-.3-2a8 8 0 0 1-1.8-1l-1.9.7-2-3.5 1.6-1.2a8 8 0 0 1 0-2.2L2 10.2l2-3.5 1.9.7a8 8 0 0 1 1.8-1l.3-2h4l.3 2a8 8 0 0 1 1.8 1l1.9-.7 2 3.5-1.6 1.2a8 8 0 0 1 0 2.2z" fill="currentColor"/></svg></button>
+<button id="gear" aria-label="Tốc độ và giọng đọc"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 7h9M18 7h2M4 17h4M13 17h7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="15.5" cy="7" r="2.6" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="10.5" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
 <div class="menu hide" id="spdM"><b>Tốc độ</b></div>
 </div>
 </div>
@@ -189,6 +229,13 @@ main{padding-block:18px 40px}
 @media(max-width:860px){.form{grid-template-columns:minmax(0,1fr)}}
 .box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
 .form h2,.lib h2{font-size:clamp(24px,4vw,32px);margin-bottom:6px}
+.fh{display:flex;align-items:center;gap:12px;justify-content:space-between}.fh svg{width:84px;height:56px;flex:none;animation:bob 3s ease-in-out infinite}
+.lh{display:flex;align-items:center;gap:14px;margin-bottom:16px}.lh svg{width:92px;height:74px;flex:none}.lh h2{margin:0}.lh p{margin:2px 0 0}
+.box{box-shadow:0 2px 10px light-dark(#f6d6e2,#0004)}
+.li{position:relative;overflow:hidden;padding-top:0}
+.lic{margin:0 -20px 14px;height:84px;background:linear-gradient(135deg,var(--band),var(--soft));display:flex;align-items:center;justify-content:center;position:relative}
+.lic svg.m{height:70px;width:90px}
+.lic svg.h{position:absolute;width:18px;height:18px;fill:#ff8fb4;left:22px;top:16px}.lic svg.s{position:absolute;width:14px;height:14px;fill:#ffc94d;right:26px;bottom:16px}
 label.f{display:block;font-weight:800;margin:16px 0 6px}
 input.t,textarea,select.t{width:100%;font-size:16px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);padding:12px 14px}
 textarea{min-height:280px;resize:vertical;line-height:1.6}
@@ -213,7 +260,7 @@ textarea{min-height:280px;resize:vertical;line-height:1.6}
 <section id="v-tao-bai" class="hide">
 <div class="form">
 <div class="box">
-<h2 id="fTitle">Tạo bài chép chính tả</h2>
+<div class="fh"><h2 id="fTitle">Tạo bài chép chính tả</h2><svg aria-hidden="true"><use href="#i-cassette"/></svg></div>
 <p class="small">Dán transcript. Mỗi câu kết thúc bằng dấu . ! ? hoặc xuống dòng sẽ thành một câu luyện. Bài hội thoại thì ghi tên người nói đầu dòng: <i>WOMAN: …</i></p>
 <label class="f" for="fName">Tên bài</label>
 <input class="t" id="fName" placeholder="VD: Practice Set 15 · Test 1 · Section 1">
@@ -233,7 +280,7 @@ textarea{min-height:280px;resize:vertical;line-height:1.6}
 <div id="fInfo" class="small" style="margin-top:8px"></div>
 </div>
 <input type="file" id="fAud" accept="audio/*,video/mp4,video/webm" class="hide">
-<p class="small">Web tự ước lượng thời điểm từng câu theo độ dài transcript. Câu nào lệch, khi luyện bạn dùng thanh <b>Căn đầu câu</b> ngay dưới trình phát để chỉnh; web sẽ nhớ.</p>
+<p class="small">Web tự căn từng câu theo khoảng lặng trong file nghe (bỏ qua phần giới thiệu không có trong transcript). Câu nào lệch, khi luyện bạn dùng thanh <b>Căn câu</b> ngay dưới trình phát; web sẽ nhớ.</p>
 </div>
 <div id="pTts" class="hide">
 <label class="f" for="fVoice">Giọng đọc (ưu tiên Anh – Anh như IELTS)</label>
@@ -254,15 +301,16 @@ textarea{min-height:280px;resize:vertical;line-height:1.6}
 </div>
 </section>
 <section id="v-thu-vien" class="hide lib">
-<h2>Thư viện bài</h2>
+<div class="lh"><svg aria-hidden="true"><use href="#i-book"/></svg><div><h2>Thư viện bài</h2><p class="small">Chọn một bài để luyện tiếp nhé.</p></div></div>
 <div class="grid" id="libG"></div>
 <p class="small" style="margin-top:16px">Bài, file âm thanh và tiến độ được lưu trong trình duyệt trên máy này.</p>
 </section>
 </main>
 <style>
 .done{position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--card);border-top:1px solid var(--line);border-radius:22px 22px 0 0;box-shadow:0 -4px 16px light-dark(#f3d3df,#0004)}
-.done button{width:100%;min-height:64px;font-family:Fredoka,sans-serif;font-weight:600;font-size:clamp(16px,3.6vw,20px);letter-spacing:.01em;color:var(--ink);display:flex;align-items:center;justify-content:center;gap:10px}
+.done button{width:100%;min-height:64px;font-family:'Baloo 2',Nunito,sans-serif;font-weight:600;font-size:clamp(16px,3.6vw,20px);letter-spacing:.01em;color:var(--ink);display:flex;align-items:center;justify-content:center;gap:10px}
 .done button:hover{color:var(--acc)}
+.done .dh{width:20px;height:20px;fill:var(--acc)}
 .dw{position:fixed;inset:0;z-index:40;background:#3a1a2a55;display:flex}
 .dw.r{justify-content:flex-end}
 .dw .pn{background:var(--card);width:min(340px,88vw);height:100%;overflow-y:auto;padding:18px;box-shadow:0 0 30px #0003}
@@ -279,15 +327,15 @@ textarea{min-height:280px;resize:vertical;line-height:1.6}
 .chips button.cur{border-color:var(--acc);box-shadow:0 0 0 3px var(--tint)}
 .st{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
 .st div{background:var(--soft);border-radius:14px;padding:10px 12px}
-.st b{display:block;font-family:Fredoka,sans-serif;font-size:26px;color:var(--acc);font-weight:600;line-height:1.1}
+.st b{display:block;font-family:'Baloo 2',Nunito,sans-serif;font-size:26px;color:var(--acc);font-weight:600;line-height:1.1}
 .syn{position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--card);border-top:3px solid var(--acc);padding:16px 20px 22px;box-shadow:0 -6px 20px #0003;text-align:center}
 .syn #synS{font-size:20px;margin:6px auto 12px;max-width:760px;font-weight:700}
 .syn button{min-height:52px;margin:4px;font-size:17px}
 </style>
-<div class="done" id="doneBar"><button id="doneB">HOÀN THÀNH &amp; HỌC BÀI TIẾP THEO <svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div>
+<div class="done" id="doneBar"><button id="doneB"><svg class="dh" aria-hidden="true"><use href="#i-heart"/></svg>HOÀN THÀNH &amp; HỌC BÀI TIẾP THEO <svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div>
 <div class="syn hide" id="syn"><p class="small" id="synH" style="margin:0"></p><p id="synS"></p><button class="btn pri" id="synB">Câu này bắt đầu ▶</button><button class="btn" id="synX">Dừng</button></div>
 <div class="dw hide" id="dwL"><div class="pn">
-<h3>Bài học <button data-close aria-label="Đóng">×</button></h3>
+<h3><span style="display:flex;align-items:center;gap:8px"><svg width="36" height="38" aria-hidden="true"><use href="#i-bunny"/></svg>Bài học</span><button data-close aria-label="Đóng">×</button></h3>
 <div class="ll" id="llL"></div>
 <button class="btn pri go" id="newL">+ Tạo bài mới</button>
 </div></div>
@@ -448,7 +496,7 @@ const sh=(prog.hint&&prog.hint[idx]||[]).includes(i);
 const cls='gap'+(ok?(sh?' shown':' ok'):'');
 return `<input class="${cls}" data-i="${i}" data-a="${esc(t)}" value="${esc(v)}" style="width:${Math.max(4,t.length*0.55+1.2)}em" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-label="Ô trống ${++k}" ${ok?'readonly':''}>`;
 }).join('');
-const sc=$('#sent');sc.innerHTML=html;sc.classList.toggle('one',!bl.size||s.length<40);
+const sc=$('#sent');sc.innerHTML=html;sc.classList.toggle('one',!bl.size||s.length<40);sc.classList.toggle('win',st==='ok');
 $('#cnt').textContent=`Câu ${idx+1} / ${sents.length}`+(spk[idx]?` · ${spk[idx]}`:'');
 $('#calN').textContent=idx+1;
 setBar(0);
@@ -794,7 +842,7 @@ location.hash='luyen-nghe';await open(id);
 function lib(){
 $('#libG').innerHTML=all().map(l=>{
 const n=split(l.text).length,d=Object.keys(store.get(progKey(l.id),{st:{}}).st||{}).length;
-return `<div class="box li"><h3>${esc(l.title)}</h3>
+return `<div class="box li"><div class="lic"><svg class="m" aria-hidden="true"><use href="#i-${l.src==='tts'?'bunny':'cassette'}"/></svg><svg class="h" aria-hidden="true"><use href="#i-heart"/></svg><svg class="s" aria-hidden="true"><use href="#i-star"/></svg></div><h3>${esc(l.title)}</h3>
 <div class="small">${n} câu · ${l.src==='tts'?'Giọng đọc máy':'File: '+esc(l.audioName||'')}</div>
 <div class="pb"><i style="width:${n?d/n*100:0}%"></i></div>
 <div class="small" style="margin-bottom:10px">Đã chép ${d}/${n} câu</div>
