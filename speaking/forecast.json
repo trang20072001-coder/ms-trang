@@ -1,32 +1,32 @@
 {
  "version": 1,
  "start": "2026-12-27",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "sources": [
   {
    "id": "ielts9",
    "name": "IELTS9",
    "url": "https://ielts9.io/blog/ielts-speaking-cue-cards-september-december-2026",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "id": "score",
    "name": "Scorefactory",
    "url": "https://vn.scorefactory.io/ielts_speaking_forecast",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "id": "onthi",
    "name": "Ôn thi IELTS",
    "url": "https://onthiielts.com.vn/bo-de-du-doan-ielts-speaking-forecast-2027/",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "next": true
   },
   {
    "id": "actual",
    "name": "IELTS Actual Tests",
    "url": "https://ieltsactualtests.com/speaking/2026-q3",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "id": "bro",
@@ -38,56 +38,56 @@
    "id": "ladder",
    "name": "BandLadder",
    "url": "https://bandladder.com/ielts-speaking-predictions",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "id": "vega",
    "name": "IELTS Vega",
    "url": "https://www.ieltsvega.com/blog/recent-ielts-speaking-questions-december-2026",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "id": "vietop",
    "name": "Vietop",
    "url": "https://vietop.edu.vn/ebook/ebook-giai-de-ielts-speaking-forecast-thang-9-12-2026/",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "id": "real",
    "name": "The Real IELTS",
    "url": "https://therealielts.vn/luyen-thi/speaking/forecast-quy-1-2027/",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "next": true
   },
   {
    "id": "catho",
    "name": "Cathoven",
    "url": "https://resources.cathoven.com/ielts-speaking/topics-2026",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "id": "ece",
    "name": "ECE",
    "url": "https://ece.edu.vn/bo-de-du-doan-ielts-speaking-quy-4-2026/",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "id": "clc",
    "name": "CLC Corp",
    "url": "https://anhnguclc.vn/bo-de-forecast-ielts-speaking-q4-2026/",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "id": "trang",
    "name": "Tram Nguyen IELTS",
    "url": "https://www.tramnguyenielts.com/post/ielts-speaking-forecast-quy1-2025",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   {
    "id": "vega27",
    "name": "IELTS Vega 1/2027",
    "url": "https://www.ieltsvega.com/blog/recent-ielts-speaking-questions-january-2027",
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "next": true
   },
   {
@@ -113,7 +113,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "ielts9",
     "score",
@@ -155,7 +155,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "score",
     "onthi",
@@ -200,7 +200,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "score",
     "onthi",
@@ -246,7 +246,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "ielts9",
     "onthi",
@@ -288,7 +288,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "ielts9",
     "score",
@@ -331,7 +331,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "ielts9",
     "score",
@@ -373,7 +373,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "ielts9",
     "onthi",
@@ -412,7 +412,7 @@
    "status": "forecast",
    "season": "1-4/2027",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "onthi",
     "clc",
@@ -455,7 +455,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "bro",
@@ -505,7 +505,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "bro",
@@ -535,7 +535,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "bro",
     "catho",
@@ -586,7 +586,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "bro",
     "catho",
@@ -617,7 +617,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "ielts9",
     "vietop",
@@ -642,7 +642,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "ielts9",
     "vietop",
@@ -669,7 +669,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "vietop",
     "ladder",
@@ -695,7 +695,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "vietop",
     "ladder",
@@ -723,7 +723,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "vietop",
     "ladder",
@@ -770,7 +770,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "vietop",
     "ladder",
@@ -797,7 +797,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "vega",
@@ -847,7 +847,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "vega",
@@ -877,7 +877,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "ielts9",
     "vega",
@@ -905,7 +905,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "ielts9",
     "vega",
@@ -935,7 +935,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "real",
@@ -960,7 +960,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "real",
@@ -987,7 +987,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ece",
@@ -1016,7 +1016,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ece",
@@ -1047,7 +1047,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "catho",
     "real",
@@ -1058,7 +1058,8 @@
     "ece",
     "clc",
     "trang",
-    "vega27"
+    "vega27",
+    "score"
    ],
    "q": [
     "Describe a person who helped you learn something useful.\nYou should say:\n– who this person is\n– what they taught you\n– how they taught it\nand explain how it has helped you since."
@@ -1077,7 +1078,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "catho",
     "real",
@@ -1088,7 +1089,8 @@
     "ece",
     "clc",
     "trang",
-    "vega27"
+    "vega27",
+    "score"
    ],
    "q": [
     "What makes a good teacher?",
@@ -1109,7 +1111,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1156,7 +1158,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "score",
@@ -1195,7 +1197,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1235,7 +1237,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1277,7 +1279,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1360,7 +1362,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1404,7 +1406,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1449,7 +1451,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1492,7 +1494,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1532,7 +1534,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1573,7 +1575,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1616,7 +1618,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1656,7 +1658,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1700,7 +1702,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1741,7 +1743,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1788,7 +1790,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1832,7 +1834,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1878,7 +1880,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1920,7 +1922,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -1965,7 +1967,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2008,7 +2010,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2054,7 +2056,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2101,7 +2103,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2129,7 +2131,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2159,7 +2161,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "vietop",
@@ -2183,7 +2185,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "vietop",
@@ -2209,7 +2211,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2237,7 +2239,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2267,7 +2269,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ladder",
@@ -2289,7 +2291,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ladder",
@@ -2313,14 +2315,15 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
     "score",
     "onthi",
     "catho",
-    "trang"
+    "trang",
+    "ece"
    ],
    "q": [
     "Describe someone you know who managed to do something very hard.\nYou should say:\n– who the person is\n– what they wanted to do\n– what made it hard\nand explain how you felt about their success."
@@ -2339,14 +2342,15 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
     "score",
     "onthi",
     "catho",
-    "trang"
+    "trang",
+    "ece"
    ],
    "q": [
     "Is talent more important than effort?",
@@ -2367,7 +2371,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2393,7 +2397,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2421,7 +2425,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2446,7 +2450,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2473,7 +2477,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ielts9",
@@ -2499,7 +2503,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ielts9",
@@ -2527,7 +2531,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "catho",
@@ -2554,7 +2558,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "catho",
@@ -2583,7 +2587,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2609,7 +2613,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2637,7 +2641,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2665,7 +2669,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2695,7 +2699,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2722,7 +2726,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2751,7 +2755,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "onthi",
@@ -2775,7 +2779,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "onthi",
@@ -2801,7 +2805,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2830,7 +2834,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2861,7 +2865,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2883,7 +2887,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -2907,7 +2911,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4"
@@ -2928,7 +2932,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4"
@@ -2951,7 +2955,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ielts9",
@@ -2974,7 +2978,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ielts9",
@@ -2999,7 +3003,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "real",
@@ -3021,7 +3025,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "real",
@@ -3045,7 +3049,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "score",
@@ -3068,7 +3072,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "score",
@@ -3093,7 +3097,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3117,7 +3121,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3143,7 +3147,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3168,7 +3172,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3195,7 +3199,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "vega",
@@ -3221,7 +3225,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "vega",
@@ -3249,7 +3253,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3276,7 +3280,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3305,7 +3309,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "score",
@@ -3329,7 +3333,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "score",
@@ -3355,7 +3359,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ladder",
@@ -3379,7 +3383,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ladder",
@@ -3405,7 +3409,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "catho",
@@ -3430,7 +3434,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "catho",
@@ -3457,7 +3461,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3483,7 +3487,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3511,7 +3515,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3536,7 +3540,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3563,7 +3567,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ielts9",
@@ -3591,7 +3595,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ielts9",
@@ -3621,7 +3625,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "real"
@@ -3643,7 +3647,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "real"
@@ -3667,10 +3671,15 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
-    "vega"
+    "vega",
+    "score",
+    "catho",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Describe someone you know who is very well organised.\nYou should say:\n– who the person is\n– how you know them\n– how they organise their life\nand explain how their habits affect others."
@@ -3691,10 +3700,15 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
-    "vega"
+    "vega",
+    "score",
+    "catho",
+    "ece",
+    "clc",
+    "trang"
    ],
    "q": [
     "Can people learn to be organised?",
@@ -3717,7 +3731,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "onthi",
@@ -3740,7 +3754,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "onthi",
@@ -3765,7 +3779,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3788,7 +3802,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3813,7 +3827,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "onthi",
@@ -3837,7 +3851,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "onthi",
@@ -3863,7 +3877,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3888,7 +3902,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3915,7 +3929,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual"
    ],
@@ -3935,7 +3949,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual"
    ],
@@ -3957,7 +3971,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -3983,7 +3997,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -4011,7 +4025,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -4036,7 +4050,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -4063,7 +4077,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4"
@@ -4084,7 +4098,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4"
@@ -4107,7 +4121,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ielts9",
@@ -4133,7 +4147,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "ielts9",
@@ -4161,7 +4175,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -4188,7 +4202,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "actual",
     "study4",
@@ -4217,7 +4231,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -4258,7 +4272,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -4299,14 +4313,15 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
     "onthi",
     "catho",
     "ece",
-    "trang"
+    "trang",
+    "ladder"
    ],
    "q": [
     "Do you enjoy long journeys?",
@@ -4340,7 +4355,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -4381,7 +4396,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -4422,7 +4437,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "onthi",
@@ -4462,7 +4477,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -4504,7 +4519,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "onthi",
@@ -4544,7 +4559,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "onthi",
@@ -4586,7 +4601,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ece",
@@ -4625,7 +4640,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -4668,7 +4683,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -4710,7 +4725,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -4752,7 +4767,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -4792,7 +4807,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -4835,7 +4850,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "onthi",
@@ -4857,7 +4872,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "onthi",
@@ -4881,7 +4896,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -4904,7 +4919,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -4929,7 +4944,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -4955,7 +4970,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -5025,7 +5040,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -5049,7 +5064,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -5075,7 +5090,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -5102,7 +5117,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -5131,7 +5146,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -5155,7 +5170,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -5223,7 +5238,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ladder",
@@ -5246,7 +5261,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ladder",
@@ -5271,7 +5286,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -5299,7 +5314,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -5329,7 +5344,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -5353,7 +5368,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -5379,7 +5394,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -5402,7 +5417,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -5427,7 +5442,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -5451,7 +5466,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -5477,7 +5492,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ece",
@@ -5499,7 +5514,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ece",
@@ -5523,7 +5538,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -5547,7 +5562,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "score",
@@ -5573,7 +5588,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "onthi",
@@ -5596,7 +5611,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "onthi",
@@ -5621,7 +5636,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ladder"
@@ -5642,7 +5657,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ladder"
@@ -5665,7 +5680,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -5688,7 +5703,7 @@
    "status": "reported",
    "season": "9-12/2026",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "study4",
     "ielts9",
@@ -5711,12 +5726,14 @@
    "status": "reported",
    "season": "",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "ielts9",
     "score",
     "onthi",
-    "trang"
+    "trang",
+    "catho",
+    "ece"
    ],
    "samples": {},
    "auto": true,
@@ -5735,12 +5752,14 @@
    "status": "reported",
    "season": "",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "ielts9",
     "score",
     "onthi",
-    "trang"
+    "trang",
+    "catho",
+    "ece"
    ],
    "samples": {},
    "auto": true,
@@ -5761,7 +5780,7 @@
    "status": "reported",
    "season": "",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "ielts9",
     "score"
@@ -5783,7 +5802,7 @@
    "status": "reported",
    "season": "",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "ielts9",
     "score"
@@ -5807,10 +5826,11 @@
    "status": "reported",
    "season": "",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "score",
-    "onthi"
+    "onthi",
+    "real"
    ],
    "samples": {},
    "auto": true,
@@ -5829,10 +5849,11 @@
    "status": "reported",
    "season": "",
    "first": "2026-12-27",
-   "last": "2026-12-27",
+   "last": "2026-12-28",
    "src": [
     "score",
-    "onthi"
+    "onthi",
+    "real"
    ],
    "samples": {},
    "auto": true,
@@ -5845,6 +5866,236 @@
     "What do people usually admire in others?",
     "How do the people around us influence us?",
     "Do you think people are different from the past?"
+   ]
+  },
+  {
+   "topic": "A place in your country or part of your country that you would like to…",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "score",
+    "ladder"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "visitor country recommend"
+   ],
+   "id": "aaplaceinyourcountryorpartofyourcount",
+   "part": 2,
+   "q": [
+    "Describe a place in your country or part of your country that you would like to recommend to visitor.\nYou should say:\n– where it is\n– what it is like there\n– what people do there\nand explain how you feel about it."
+   ]
+  },
+  {
+   "topic": "A place in your country or part of your country that you would like to…",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "score",
+    "ladder"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "visitor country recommend"
+   ],
+   "id": "aaplaceinyourcountryorpartofyourcountp3",
+   "part": 3,
+   "q": [
+    "Why do some places attract more visitors than others?",
+    "How have places like this changed over the years?",
+    "Who should look after places like this?"
+   ]
+  },
+  {
+   "topic": "A health article you read",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "score",
+    "onthi"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "read health article"
+   ],
+   "id": "aahealtharticleyouread",
+   "part": 2,
+   "q": [
+    "Describe a health article you read.\nYou should say:\n– what it is\n– how you first came across it\n– how it is part of your life\nand explain why it matters to you."
+   ]
+  },
+  {
+   "topic": "A health article you read",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "score",
+    "onthi"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "read health article"
+   ],
+   "id": "aahealtharticleyoureadp3",
+   "part": 3,
+   "q": [
+    "Why do people have different opinions about things like this?",
+    "How has technology affected this?",
+    "Will this be more or less important in the future?"
+   ]
+  },
+  {
+   "topic": "A place you have travelled to that you would like to recommend to others",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "onthi",
+    "trang"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "other travell recommend"
+   ],
+   "id": "aaplaceyouhavetravelledtothatyouwould",
+   "part": 2,
+   "q": [
+    "Describe a place you have travelled to that you would like to recommend to others.\nYou should say:\n– where it is\n– what it is like there\n– what people do there\nand explain how you feel about it."
+   ]
+  },
+  {
+   "topic": "A place you have travelled to that you would like to recommend to others",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "onthi",
+    "trang"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "other travell recommend"
+   ],
+   "id": "aaplaceyouhavetravelledtothatyouwouldp3",
+   "part": 3,
+   "q": [
+    "Why do some places attract more visitors than others?",
+    "How have places like this changed over the years?",
+    "Who should look after places like this?"
+   ]
+  },
+  {
+   "topic": "A time when you sent a message or an email to someone but received no…",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "onthi",
+    "trang"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "reply receiv message"
+   ],
+   "id": "aatimewhenyousentamessageoranemailtos",
+   "part": 2,
+   "q": [
+    "Describe a time when you sent a message or an email to someone but received no reply for a long time.\nYou should say:\n– when it happened\n– who was with you\n– what happened\nand explain how you felt about it."
+   ]
+  },
+  {
+   "topic": "A time when you sent a message or an email to someone but received no…",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "onthi",
+    "trang"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "reply receiv message"
+   ],
+   "id": "aatimewhenyousentamessageoranemailtosp3",
+   "part": 3,
+   "q": [
+    "Why do people remember some events better than others?",
+    "Do young and older people react differently to things like this?",
+    "How might this kind of experience change in the future?"
+   ]
+  },
+  {
+   "topic": "Your least favourite movie",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "onthi",
+    "trang"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "least movie favourite"
+   ],
+   "id": "ayourleastfavouritemovie",
+   "part": 2,
+   "q": [
+    "Describe your least favourite movie.\nYou should say:\n– what it is\n– how you first came across it\n– how it is part of your life\nand explain why it matters to you."
+   ]
+  },
+  {
+   "topic": "Your least favourite movie",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "onthi",
+    "trang"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "least movie favourite"
+   ],
+   "id": "ayourleastfavouritemoviep3",
+   "part": 3,
+   "q": [
+    "Why do people have different opinions about things like this?",
+    "How has technology affected this?",
+    "Will this be more or less important in the future?"
    ]
   }
  ]
