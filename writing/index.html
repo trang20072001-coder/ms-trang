@@ -132,20 +132,23 @@ details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;f
 #form code{background:var(--hint);border-radius:4px;padding:2px 5px;overflow-wrap:anywhere}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 #del{color:var(--bad);margin-left:auto}
+#got{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:14px 0}#got b{color:var(--blue)}#got p{margin:4px 0 0}#more{margin-top:14px}
 #err{color:var(--bad);font-weight:600;margin:12px 0 0}
 </style>
 <form class="card" id="form" hidden novalidate>
 <h2 id="fh">Thêm bài</h2>
-<div id="paste"><label for="raw">Dán nguyên bài từ web</label>
-<p class="note">Bài cần có mục Answers liệt kê từ vựng. Trang tự lấy đề, bài mẫu, từ cần điền, phiên âm và bỏ dòng quảng cáo dính cuối câu.</p>
-<textarea id="raw" rows="6"></textarea><div class="acts" style="margin-top:10px"><button class="btn" id="split" type="button">Tách tự động</button></div><p class="note" id="got" role="status" style="margin-top:8px"></p></div>
+<div id="paste"><label for="raw">Dán nguyên bài mẫu vào đây</label>
+<p class="note">Chép cả trang, gồm các mục Analysis, Vocabulary, Answers và Pronunciation. Web tự tách bài và bỏ quảng cáo.</p>
+<textarea id="raw" rows="9"></textarea><div class="acts" style="margin-top:10px"><button class="btn" id="split" type="button">Tách lại</button></div></div>
+<div id="got" role="status" hidden></div>
+<details id="more"><summary>Xem và sửa chi tiết</summary>
 <label for="ft">Tên bài</label><input id="ft" maxlength="80">
 <label for="fq">Đề bài</label><textarea id="fq" rows="3"></textarea>
 <label for="fb">Bài mẫu</label>
 <p class="note">Đặt từ cần điền trong ngoặc vuông, kèm nghĩa sau dấu gạch đứng: <code>[protection|sự bảo vệ]</code>. Nếu chấp nhận nhiều cách viết, ngăn bằng dấu gạch chéo: <code>[stabilise/stabilize|ổn định]</code>. Cách một dòng trống để sang đoạn mới.</p>
 <textarea id="fb" rows="12"></textarea>
 <p class="note" id="count" role="status"></p>
-<label for="fv">Bản dịch (không bắt buộc)</label><p class="note">Mỗi câu một dòng, cách một dòng trống khi sang đoạn mới.</p><textarea id="fv" rows="5"></textarea>
+<label for="fv">Bản dịch (không bắt buộc)</label><p class="note">Mỗi câu một dòng, cách một dòng trống khi sang đoạn mới.</p><textarea id="fv" rows="5"></textarea></details>
 <p id="err" role="alert"></p>
 <div class="acts"><button class="btn main" type="submit">Lưu bài</button><button class="btn" id="cancel" type="button">Huỷ</button><button class="btn" id="del" type="button">Xoá bài</button></div>
 <p class="note" style="margin:16px 0 0">Bài bạn tự thêm chỉ lưu trong trình duyệt này.</p>
@@ -422,6 +425,357 @@ const BUILTIN=[
   ]
  ]
 }
+,{
+ "id": "cam15-newspapers",
+ "title": "Printed Newspapers and Reading Online",
+ "q": "In the future, nobody will buy printed newspapers or books because they will be able to read everything they want online without paying.\nTo what extent do you agree or disagree with this statement?",
+ "body": "The popularity of [physical newspapers|báo giấy] and books is in [steep decline|sự sụt giảm mạnh], nearing [irrelevance|sự không còn quan trọng]. In my opinion, although [select segments|một số nhóm nhất định] of the population still [value|coi trọng] books, the [move|sự chuyển dịch] towards [free online media|truyền thông trực tuyến miễn phí] is [inevitable|không thể tránh khỏi].\n\nThe argument against this is that [certain individuals|một số người nhất định] continue to pay for print versions. These [tend to be|thường là] older people and [only applies|chỉ áp dụng] to the [most well-known|nổi tiếng nhất] books and newspapers. For example, The New York Times still [generates sizeable revenue|tạo ra doanh thu đáng kể] from [subscriptions|việc đăng ký đọc báo] and is one of the only magazines in the United States [currently publishing|hiện vẫn đang xuất bản] a daily, physical [edition|ấn bản]. Moreover, [hard copies|bản in] of books are still popular. The [vast majority|đại đa số] of [middle-aged|trung niên] and older people [relish|rất thích, tận hưởng] the [texture|cảm giác khi chạm vào] and character of [actual books|sách giấy thật] and [lack|thiếu] the [technological know-how|hiểu biết về công nghệ] to [download E-Books|tải sách điện tử]. Even many younger people prefer reading [paperbacks|sách bìa mềm] and [hardcovers|sách bìa cứng] to [reduce eye strain|giảm mỏi mắt].\n\nNonetheless, someday nearly everyone will [read solely online|chỉ đọc trên mạng]. The [clearest evidence|bằng chứng rõ nhất] for this can be seen in the number of publishers [resigned|đành chấp nhận] to [discontinue printing|ngừng in] such as The Boston Globe, The Atlantic, and The Independent. Those [still in print|vẫn còn được in] have seen [circulation drop precipitously|lượng phát hành giảm mạnh] as individuals access the same news for free, more conveniently on their [mobile devices|thiết bị di động]. This same [trend|xu hướng] is [occurring|diễn ra] slowly with E-Books due to the [rise|sự trỗi dậy] of [Amazon’s online platforms|các nền tảng trực tuyến của Amazon]. Companies [charging|thu phí] for online subscriptions have found their [readership|lượng độc giả] is [trending towards obsolescence|dần trở nên lỗi thời] as [competitors|đối thủ cạnh tranh] are willing to [post free content|đăng nội dung miễn phí] and [earn profits|kiếm lợi nhuận] through [targeted advertising|quảng cáo nhắm đúng đối tượng]. These are [entrenched habits|thói quen ăn sâu] for young people and it is [only a matter of time until|chỉ là vấn đề thời gian trước khi] print media disappears [entirely|hoàn toàn].\n\nIn conclusion, a [rapid decline|sự suy giảm nhanh chóng] in publishing cannot be [halted|ngăn lại] as [reading habits|thói quen đọc] have changed [irrevocably|không thể đảo ngược]. This means websites will have to become as [reliable|đáng tin cậy] and responsible as newspapers.",
+ "info": {
+  "physical newspapers": [
+   "actually printed papers",
+   "ˈfɪzɪkəl ˈnjuːzˌpeɪpəz"
+  ],
+  "steep decline": [
+   "decreasing quickly",
+   "stiːp dɪˈklaɪn"
+  ],
+  "irrelevance": [
+   "not important anymore",
+   "ɪˈrɛlɪvəns"
+  ],
+  "select segments": [
+   "certain parts of",
+   "sɪˈlɛkt ˈsɛgmənts"
+  ],
+  "value": [
+   "importance",
+   "ˈvæljuː"
+  ],
+  "move": [
+   "movement/development",
+   "muːv"
+  ],
+  "free online media": [
+   "websites, blogs",
+   "friː ˈɒnˌlaɪn ˈmiːdiə"
+  ],
+  "inevitable": [
+   "can’t be stopped",
+   "ɪnˈɛvɪtəbl"
+  ],
+  "certain individuals": [
+   "some people",
+   "ˈsɜːtn ˌɪndɪˈvɪdjʊəlz"
+  ],
+  "tend to be": [
+   "are usually",
+   "tɛnd tuː biː"
+  ],
+  "only applies": [
+   "just relates to",
+   "ˈəʊnli əˈplaɪz tuː"
+  ],
+  "most well-known": [
+   "famous",
+   "məʊst wɛl-nəʊn"
+  ],
+  "generates sizeable revenue": [
+   "makes a lot of money",
+   "ˈʤɛnəreɪts ˈsaɪzəbl ˈrɛvɪnjuː"
+  ],
+  "subscriptions": [
+   "signing up to receive regularly",
+   "səbˈskrɪpʃənz"
+  ],
+  "currently publishing": [
+   "now releasing",
+   "ˈkʌrəntli ˈpʌblɪʃɪŋ"
+  ],
+  "edition": [
+   "copy of a book/magazine",
+   "ɪˈdɪʃən"
+  ],
+  "hard copies": [
+   "physical book",
+   "hɑːd ˈkɒpiz"
+  ],
+  "vast majority": [
+   "most of",
+   "vɑːst məˈʤɒrɪti"
+  ],
+  "middle-aged": [
+   "40s or 50s",
+   "ˈmɪdlˈeɪʤd"
+  ],
+  "relish": [
+   "really enjoy",
+   "ˈrɛlɪʃ"
+  ],
+  "texture": [
+   "how it feels",
+   "ˈtɛksʧə"
+  ],
+  "actual books": [
+   "real, physical books",
+   "ˈækʧʊəl bʊks"
+  ],
+  "lack": [
+   "not having",
+   "læk"
+  ],
+  "technological know-how": [
+   "ability to use tech",
+   "ˌtɛknəˈlɒʤɪk(ə)l ˈnəʊhaʊ"
+  ],
+  "download e-books": [
+   "purchase and keep online books",
+   "ˌdaʊnˈləʊd ˈiːbʊks"
+  ],
+  "paperbacks": [
+   "soft cover, physical books",
+   "ˈpeɪpəbæks"
+  ],
+  "hardcovers": [
+   "hard, large cover books",
+   "ˈhɑːdˌkʌvəz"
+  ],
+  "reduce eye strain": [
+   "not hurt your eyes so much",
+   "rɪˈdjuːs aɪ streɪn"
+  ],
+  "read solely online": [
+   "only read online",
+   "riːd ˈsəʊlli ˈɒnˌlaɪn"
+  ],
+  "clearest evidence": [
+   "best instance",
+   "ˈklɪərɪst ˈɛvɪdəns"
+  ],
+  "resigned": [
+   "accepted",
+   "rɪˈzaɪnd"
+  ],
+  "discontinue printing": [
+   "stop publishing",
+   "ˌdɪskənˈtɪnju(ː) ˈprɪntɪŋ"
+  ],
+  "still in print": [
+   "continuing to publish",
+   "stɪl ɪn prɪnt"
+  ],
+  "circulation drop precipitously": [
+   "sales falling a lot",
+   "ˌsɜːkjʊˈleɪʃən drɒp prɪˈsɪpɪtəsli"
+  ],
+  "mobile devices": [
+   "smartphones, tablets",
+   "ˈməʊbaɪl dɪˈvaɪsɪz"
+  ],
+  "trend": [
+   "pattern",
+   "trɛnd"
+  ],
+  "occurring": [
+   "happening",
+   "əˈkɜːrɪŋ"
+  ],
+  "rise": [
+   "increase",
+   "raɪz"
+  ],
+  "amazon’s online platforms": [
+   "Kindle, Audible, etc.",
+   "ˈæməzənz ˈɒnˌlaɪn ˈplætfɔːmz"
+  ],
+  "charging": [
+   "paying for",
+   "ˈʧɑːʤɪŋ"
+  ],
+  "readership": [
+   "people who read",
+   "ˈriːdəʃɪp"
+  ],
+  "trending towards obsolescence": [
+   "starting to disappear",
+   "ˈtrɛndɪŋ təˈwɔːdz ˌɒbsəˈlɛs(ə)ns"
+  ],
+  "competitors": [
+   "other publishers",
+   "kəmˈpɛtɪtəz"
+  ],
+  "post free content": [
+   "put up articles for no charge",
+   "pəʊst friː ˈkɒntɛnt"
+  ],
+  "earn profits": [
+   "make money",
+   "ɜːn ˈprɒfɪts"
+  ],
+  "targeted advertising": [
+   "ads at specific people/groups",
+   "ˈtɑːgɪtɪd ˈædvətaɪzɪŋ"
+  ],
+  "entrenched habits": [
+   "can’t change habits",
+   "ɪnˈtrɛnʧt ˈhæbɪts"
+  ],
+  "only a matter of time until": [
+   "will eventually happen",
+   "ˈəʊnli ə ˈmætər ɒv taɪm ənˈtɪl"
+  ],
+  "entirely": [
+   "completely",
+   "ɪnˈtaɪəli"
+  ],
+  "rapid decline": [
+   "quickly decrease",
+   "ˈræpɪd dɪˈklaɪn"
+  ],
+  "halted": [
+   "stopped",
+   "ˈhɔːltɪd"
+  ],
+  "reading habits": [
+   "how people read",
+   "ˈriːdɪŋ ˈhæbɪts"
+  ],
+  "irrevocably": [
+   "can’t be reversed",
+   "ɪˈrɛvəkəbli"
+  ],
+  "reliable": [
+   "can be trusted",
+   "rɪˈlaɪəbl"
+  ]
+ },
+ "qvi": "Trong tương lai, sẽ không ai mua báo in hay sách in nữa vì họ có thể đọc mọi thứ mình muốn trên mạng mà không phải trả tiền.\nBạn đồng ý hay không đồng ý với nhận định này đến mức độ nào?",
+ "vi": [
+  [
+   "Sự phổ biến của báo giấy và sách giấy đang sụt giảm mạnh, gần như không còn quan trọng.",
+   "Theo tôi, dù một số nhóm nhất định trong dân số vẫn coi trọng sách, sự chuyển dịch sang truyền thông trực tuyến miễn phí là không thể tránh khỏi."
+  ],
+  [
+   "Lập luận phản đối điều này là một số người nhất định vẫn tiếp tục trả tiền cho bản in.",
+   "Đó thường là người lớn tuổi, và điều này chỉ áp dụng với những cuốn sách và tờ báo nổi tiếng nhất.",
+   "Chẳng hạn, The New York Times vẫn tạo ra doanh thu đáng kể từ việc đăng ký đọc báo và là một trong số ít tạp chí ở Hoa Kỳ hiện vẫn đang xuất bản ấn bản giấy hằng ngày.",
+   "Hơn nữa, sách in vẫn được ưa chuộng.",
+   "Đại đa số người trung niên và lớn tuổi rất thích cảm giác khi chạm vào và nét riêng của sách giấy thật, đồng thời thiếu hiểu biết về công nghệ để tải sách điện tử.",
+   "Ngay cả nhiều người trẻ cũng thích đọc sách bìa mềm và bìa cứng để giảm mỏi mắt."
+  ],
+  [
+   "Dù vậy, một ngày nào đó gần như mọi người sẽ chỉ đọc trên mạng.",
+   "Bằng chứng rõ nhất là số nhà xuất bản đành chấp nhận ngừng in, như The Boston Globe, The Atlantic và The Independent.",
+   "Những tờ vẫn còn được in chứng kiến lượng phát hành giảm mạnh khi người đọc tiếp cận cùng tin tức đó miễn phí và thuận tiện hơn trên thiết bị di động.",
+   "Xu hướng tương tự đang diễn ra chậm rãi với sách điện tử nhờ sự trỗi dậy của các nền tảng trực tuyến của Amazon.",
+   "Các công ty thu phí đăng ký đọc trực tuyến nhận thấy lượng độc giả của họ dần mất đi, vì đối thủ cạnh tranh sẵn sàng đăng nội dung miễn phí và kiếm lợi nhuận qua quảng cáo nhắm đúng đối tượng.",
+   "Đây là những thói quen ăn sâu ở người trẻ, và chỉ là vấn đề thời gian trước khi báo in, sách in biến mất hoàn toàn."
+  ],
+  [
+   "Tóm lại, không thể ngăn sự suy giảm nhanh chóng của ngành xuất bản in vì thói quen đọc đã thay đổi không thể đảo ngược.",
+   "Điều này có nghĩa là các trang web sẽ phải trở nên đáng tin cậy và có trách nhiệm như báo in."
+  ]
+ ],
+ "note": [
+  [
+   [
+    "be in steep decline",
+    "đang sụt giảm mạnh"
+   ],
+   [
+    "although + mệnh đề, mệnh đề chính",
+    "dù …, nhưng …; không dùng thêm but"
+   ]
+  ],
+  [
+   [
+    "the argument against this is that …",
+    "lập luận phản đối điều này là …"
+   ],
+   [
+    "tend to + động từ",
+    "thường, có xu hướng"
+   ],
+   [
+    "one of the only + danh từ số nhiều",
+    "một trong số ít …"
+   ],
+   [
+    "Moreover, …",
+    "hơn nữa; dùng để thêm ý"
+   ],
+   [
+    "lack sth to do sth",
+    "thiếu điều gì để làm gì"
+   ],
+   [
+    "prefer + V-ing",
+    "thích làm gì hơn"
+   ]
+  ],
+  [
+   [
+    "Nonetheless, …",
+    "dù vậy; dùng để chuyển sang ý đối lập"
+   ],
+   [
+    "such as + ví dụ",
+    "chẳng hạn như …"
+   ],
+   [
+    "see sth + động từ nguyên mẫu",
+    "chứng kiến điều gì xảy ra"
+   ],
+   [
+    "due to + danh từ",
+    "do, nhờ vào điều gì"
+   ],
+   [
+    "be willing to do sth",
+    "sẵn sàng làm gì"
+   ],
+   [
+    "it is only a matter of time until + mệnh đề",
+    "sớm muộn gì … cũng xảy ra"
+   ]
+  ],
+  [
+   [
+    "cannot be + V3",
+    "không thể bị/được …"
+   ],
+   [
+    "as + tính từ + as",
+    "… như, ngang bằng với"
+   ]
+  ]
+ ],
+ "tips": [
+  [
+   "Diễn đạt lại đề bài bằng lời của mình.",
+   "Nêu rõ quan điểm, cố gắng đưa vào ít nhất một ý chính."
+  ],
+  [
+   "Viết câu chủ đề, đặt ý chính rõ ràng ở cuối câu.",
+   "Giải thích ý chính.",
+   "Đưa ra ví dụ.",
+   "Chuyển sang nói cả về sách.",
+   "Phát triển ý đó cụ thể hơn.",
+   "Hoàn tất phần phát triển ý chính."
+  ],
+  [
+   "Viết câu chủ đề mới, đặt ý chính mới rõ ràng ở cuối câu.",
+   "Vào ví dụ ngay nếu có thể.",
+   "Phát triển ví dụ bằng cách nêu kết quả.",
+   "Nhớ bàn cả về sách.",
+   "Tiếp tục phát triển ý.",
+   "Kết đoạn bằng một câu khẳng định mạnh, gắn với đề bài."
+  ],
+  [
+   "Tóm tắt và nhắc lại quan điểm.",
+   "Hoàn tất phần tóm tắt và thêm một suy nghĩ cuối."
+  ]
+ ]
+}
 ];
 const $=i=>document.getElementById(i),mem={};
 const get=(k,d)=>{try{const v=localStorage.getItem('chepbai:'+k);return v?JSON.parse(v):d}catch{return mem[k]??d}};
@@ -441,7 +795,16 @@ const right=(v,i)=>opts(keys[i]).some(o=>norm(o)===norm(v||''));
 const say=t=>{$('msg').textContent=t};
 
 function parse(raw){
-  const L=raw.split('\n').map(x=>x.replace(/\s+/g,' ').trim().replace(/([.?!])[A-Z][A-Za-z]+(?: [A-Z][a-z]+){1,4}$/,'$1')).filter(Boolean);
+  // Bỏ quảng cáo: cụm viết hoa dính liền cuối dòng ("bookRead Bestsellers") và khối "Discover more" cùng 3 dòng theo sau.
+  const glued=/([a-z.?!,)])([A-Z][\w-]+(?: [A-Z][\w-]*)+)$/,rows=raw.split('\n').map(x=>x.replace(/\s+/g,' ').trim()).filter(Boolean);
+  const ads=new Set(rows.map(x=>x.match(glued)?.[2]).filter(Boolean)),heads=/^(analysis|vocabulary|answers|pronunciation|vocabulary practice)$/i;
+  const L=[];let skip=0,cutAds=0;
+  for(let x of rows){
+    if(/^discover more$/i.test(x)){skip=3;cutAds++;continue}
+    if(skip&&!heads.test(x)){skip--;cutAds++;continue}
+    skip=0;for(const ad of ads)if(x.endsWith(ad)&&x!==ad){x=x.slice(0,-ad.length).trim();cutAds++}
+    if(!ads.has(x))L.push(x);
+  }
   const at=re=>L.findIndex(x=>re.test(x)),to=(...n)=>Math.min(L.length,...n.filter(k=>k>=0));
   const a=at(/^analysis$/i),v=at(/^vocabulary$/i),n=at(/^answers$/i),p=at(/^pronunciation$/i),z=at(/^vocabulary practice$/i);
   if(n<0)return null;
@@ -463,14 +826,14 @@ function parse(raw){
       if(hit)break;
     }
     if(!hit){miss.push(line);return}
-    hits.push(hit);cur=hit.e;info[text.slice(hit.i,hit.e).toLowerCase()]=[hit.en,ipa.length===list.length?ipa[k]:''];
+    hits.push(hit);cur=hit.e;info[text.slice(hit.i,hit.e).toLowerCase()]=[hit.en,ipa.length===list.length?ipa[k].replace(/\.$/,''):''];
   });
   if(!hits.length)return null;
   hits.sort((x,y)=>x.i-y.i);let body='',o=0;
   for(const h of hits){body+=text.slice(o,h.i)+'['+text.slice(h.i,h.e)+'|'+h.en+']';o=h.e}
   const tips=[];if(a>=0)for(const x of L.slice(a+1,to(v,n)))if(/^1\. /.test(x))tips.push([]);else tips.at(-1)?.push(x);
   const head=L.slice(0,st).filter((_,i)=>i!==src);
-  return{title:(head[0]||'').split(':').pop().trim().slice(0,80),q:head.slice(1).join('\n'),body:body+text.slice(o),info,tips,miss};
+  return{title:(head[0]||'').split(':').pop().trim().slice(0,80),q:head.slice(1).join('\n'),body:body+text.slice(o),info,tips,miss,cutAds,paras:end-st,ipa:ipa.length===list.length&&ipa.length>0};
 }
 const LV=[['Dễ',1/3],['Vừa',2/3],['Khó',1],['Không thẻ từ',1],['Khó nhất',1]];
 let extra={},groups=[],paras=[],part=get('doan',0),lv=LV[get('muc',0)]?get('muc',0):0;
@@ -587,19 +950,22 @@ $('clear').onclick=()=>{
 const draft=()=>put('nhap',{id:editing,t:$('ft').value,q:$('fq').value,b:$('fb').value,v:$('fv').value,x:extra});
 const count=()=>{const n=blanks($('fb').value).length;$('count').textContent=n?`Có ${n} chỗ trống.`:'Chưa có chỗ trống nào.'};
 function form(id,d){
-  editing=id;extra=d?.x||{};$('raw').value='';$('got').textContent='';$('paste').hidden=!!id;$('fh').textContent=id?'Sửa bài':'Thêm bài';$('ft').value=d?.t||'';$('fq').value=d?.q||'';$('fb').value=d?.b||'';$('fv').value=d?.v||'';
+  editing=id;extra=d?.x||{};$('raw').value='';$('got').hidden=true;$('more').open=!!id||!!d;$('paste').hidden=!!id;$('fh').textContent=id?'Sửa bài':'Thêm bài';$('ft').value=d?.t||'';$('fq').value=d?.q||'';$('fb').value=d?.b||'';$('fv').value=d?.v||'';
   $('del').hidden=!id;$('del').textContent='Xoá bài';$('err').textContent='';$('view').hidden=true;$('form').hidden=false;count();
 }
 const close=()=>{put('nhap',null);open(lesson().id)};
-$('add').onclick=()=>{if($('form').hidden||editing){form(null);$('ft').focus()}};
+$('add').onclick=()=>{if($('form').hidden||editing){form(null);$('raw').focus()}};
 $('edit').onclick=()=>{const l=lesson();form(l.id,{t:l.title,q:l.q,b:l.body,v:(l.vi||[]).map(p=>p.join('\n')).join('\n\n'),x:{info:l.info,tips:l.tips}})};
 $('form').oninput=()=>{count();draft()};
-$('split').onclick=()=>{
-  const d=parse($('raw').value);
-  if(!d){$('got').textContent='Chưa tách được. Kiểm tra xem bài dán có mục Answers và phần bài mẫu không.';return}
-  $('ft').value=d.title;$('fq').value=d.q;$('fb').value=d.body;extra={info:d.info,tips:d.tips};count();draft();
-  $('got').textContent=`Đã tách ${Object.keys(d.info).length} từ. Xem lại bên dưới rồi bấm Lưu bài.`+(d.miss.length?' Không tìm thấy trong bài: '+d.miss.join('; ')+'.':'');
+const auto=()=>{
+  const d=parse($('raw').value),g=$('got');g.hidden=false;$('err').textContent='';
+  if(!d){g.textContent='Chưa tách được. Bài dán cần có phần bài mẫu và mục Answers liệt kê từ vựng.';return}
+  $('ft').value=d.title;$('fq').value=d.q;$('fb').value=d.body;$('fv').value='';extra={info:d.info,tips:d.tips};count();draft();
+  const n=blanks(d.body).length;
+  g.innerHTML=`<b>${esc(d.title||'Chưa có tên bài')}</b><p>${d.paras} đoạn, ${n} từ cần điền${d.ipa?', có phiên âm':', chưa ghép được phiên âm'}${d.tips.length?', có phân tích câu':''}.${d.cutAds?` Đã bỏ ${d.cutAds} chỗ quảng cáo.`:''}</p>`+(d.miss.length?`<p>Không tìm thấy trong bài: ${esc(d.miss.join('; '))}</p>`:'')+'<p>Bấm Lưu bài để dùng ngay.</p>';
 };
+$('split').onclick=auto;
+$('raw').addEventListener('paste',()=>setTimeout(auto));
 $('cancel').onclick=close;
 $('del').onclick=()=>{
   if($('del').textContent==='Xoá bài'){$('del').textContent='Bấm lần nữa để xoá';return}
@@ -607,8 +973,8 @@ $('del').onclick=()=>{
 };
 $('form').onsubmit=e=>{
   e.preventDefault();const title=$('ft').value.trim(),q=$('fq').value.trim(),body=$('fb').value.trim();
-  if(!title){$('err').textContent='Bạn chưa nhập tên bài.';$('ft').focus();return}
-  if(!blanks(body).length){$('err').textContent='Bài cần ít nhất một từ trong ngoặc vuông, ví dụ [protection|sự bảo vệ].';$('fb').focus();return}
+  if(!title){$('more').open=true;$('err').textContent='Bạn chưa nhập tên bài.';$('ft').focus();return}
+  if(!blanks(body).length){$('more').open=true;$('err').textContent='Bài cần ít nhất một từ trong ngoặc vuông, ví dụ [protection|sự bảo vệ].';$('fb').focus();return}
   const tv=$('fv').value.trim();extra.vi=tv?tv.split(/\n\s*\n/).map(p=>p.split('\n').map(x=>x.trim()).filter(Boolean)):[];
   const old=mine.find(x=>x.id===editing);
   if(old){if(old.body!==body)delete ans[old.id];Object.assign(old,{title,q,body,...extra});cur=old.id}
