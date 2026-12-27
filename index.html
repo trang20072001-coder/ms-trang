@@ -87,7 +87,7 @@ nav a[aria-current=page]{background:var(--tint);color:var(--acc)}
 </div>
 <style>
 main{padding-block:18px 40px}
-.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 2px 10px light-dark(#f6d6e2,#0004)}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;overflow:clip;box-shadow:0 2px 10px light-dark(#f6d6e2,#0004)}
 .pc .top{padding:18px 20px 14px;display:flex;gap:14px;align-items:center;background:linear-gradient(135deg,var(--band),var(--card) 75%)}
 .tt{flex:1}
 .ill{position:relative;width:128px;height:112px;flex:none}
@@ -158,6 +158,45 @@ main{padding-block:18px 40px}
 .tr li.cur{border-color:var(--acc);background:var(--tint)}
 .tr li span.n{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--acc);font-weight:800;font-size:13px;margin-top:2px}
 .side{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:20;width:40px;height:64px;min-height:64px;border-radius:14px 0 0 14px;background:var(--card);box-shadow:-2px 2px 10px #0002;color:var(--acc);display:grid;place-items:center}
+
+.stk{position:sticky;top:0;z-index:12;background:var(--card);box-shadow:0 6px 10px -8px light-dark(#e9a9c0,#0008)}
+.lp{overflow:visible;position:relative;height:7px}.lp i{border-radius:9px}
+.lp .rb{position:absolute;left:0;top:50%;width:26px;height:27px;transform:translateY(-60%);transition:left .4s;filter:drop-shadow(0 1px 1px #0002)}
+.lpw{padding:4px 20px 12px}
+#seek{-webkit-appearance:none;appearance:none;height:26px;background:transparent;cursor:pointer}
+#seek::-webkit-slider-runnable-track{height:8px;border-radius:9px;background:linear-gradient(90deg,var(--acc) var(--p,0%),var(--line) var(--p,0%))}
+#seek::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-9px;border:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z' fill='%23e0508a' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E") center/contain no-repeat}
+#seek::-moz-range-track{height:8px;border-radius:9px;background:var(--line)}
+#seek::-moz-range-progress{height:8px;border-radius:9px;background:var(--acc)}
+#seek::-moz-range-thumb{width:26px;height:26px;border:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z' fill='%23e0508a' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E") center/contain no-repeat}
+.body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cpath d='M22 20c-2-3.4-8-2.6-8 2 0 3.6 8 8 8 8s8-4.4 8-8c0-4.6-6-5.4-8-2z' fill='%23e0508a' fill-opacity='.10'/%3E%3Ccircle cx='70' cy='66' r='3' fill='%23e0508a' fill-opacity='.10'/%3E%3Cpath d='M66 18l1.6 3.6 3.9.4-2.9 2.6.8 3.8-3.4-2-3.4 2 .8-3.8-2.9-2.6 3.9-.4z' fill='%23e0508a' fill-opacity='.10'/%3E%3C/svg%3E");position:relative}
+.scw{position:relative;max-width:760px;margin:30px auto 0;isolation:isolate}
+.scw .sc{margin:0;z-index:1}
+.scw .pk{position:absolute;left:26px;top:-40px;width:52px;height:54px;z-index:0;animation:bob 3s ease-in-out infinite}
+.dk{display:none}
+@media(min-width:900px){.dk{display:block}.dk svg{position:absolute;z-index:0;animation:fl 3s ease-in-out infinite}
+.dk .k1{left:-84px;top:8px;width:68px;height:46px;transform:rotate(-10deg);animation-name:bob}
+.dk .k2{left:-60px;bottom:6px;width:26px;height:26px;color:var(--acc);fill:var(--acc);animation-delay:.5s}
+.dk .k3{left:-76px;bottom:44px;width:18px;height:18px;fill:#ff8fb4;animation-delay:1s}
+.dk .k4{right:-50px;top:-6px;width:20px;height:20px;fill:#ffc94d;animation-delay:.3s}
+.dk .k5{right:-82px;bottom:4px;width:66px;height:54px;animation-name:bob;animation-delay:.8s}
+.dk .k6{right:-36px;top:46px;width:16px;height:16px;fill:#e0508a;animation-delay:1.4s}}
+@media(max-width:520px){
+header .wrap{flex-wrap:nowrap;padding-block:6px;gap:6px}.logo{gap:6px}.logo svg{width:32px;height:34px}.logo h1{font-size:20px;white-space:nowrap}nav{flex-wrap:nowrap}.logo small{display:none}
+nav a{padding:0 7px;font-size:13px;min-height:40px;white-space:nowrap}
+.sub button{min-height:40px;font-size:15px}
+.pc .top{padding:12px 14px 10px}.pc h2{font-size:20px}.tt h2{padding-right:66px}
+.tabs{margin-top:10px}.tabs button{min-height:36px;font-size:14px;padding:0 12px}
+.ill{width:62px;height:58px;right:6px;top:4px}.ill .bn{width:50px;height:52px;left:6px}
+.pl{padding:6px 10px 2px;gap:6px}.pl button{width:40px;min-height:40px}.pl .tm{font-size:13px}
+.lpw{padding:2px 14px 10px;font-size:12px}
+.body{padding:12px 10px 20px}
+.mode{flex-wrap:nowrap;font-size:15px;gap:6px}.mode select{min-height:40px;font-size:15px;padding:0 12px}
+.grp{margin-top:10px}.cnt{margin-top:8px}
+.scw{margin-top:34px}.scw .pk{left:16px;top:-36px;width:44px;height:46px}
+.sc{padding:20px 14px;min-height:96px;line-height:1.95}
+.msg{margin-top:8px;font-size:14px}.tg{margin-top:10px;font-size:16px}.keys{font-size:14px;margin-top:14px}
+.side{top:auto;bottom:96px;transform:none;height:52px;min-height:52px;width:34px}}
 </style>
 <main class="wrap">
 <section id="v-luyen-nghe">
@@ -172,7 +211,7 @@ main{padding-block:18px 40px}
 </div>
 <div class="ill" aria-hidden="true"><svg class="bn"><use href="#i-bunny"/></svg><svg class="d1"><use href="#i-note"/></svg><svg class="d2"><use href="#i-heart"/></svg><svg class="d3"><use href="#i-star"/></svg></div>
 </div>
-<div class="pl">
+<div class="stk"><div class="pl">
 <button id="play" aria-label="Phát"><svg id="pIc" width="26" height="26" viewBox="0 0 24 24"><path d="M7 4v16l13-8z" fill="currentColor"/></svg></button>
 <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Vị trí">
 <span class="tm" id="tm">00:00</span>
@@ -182,7 +221,7 @@ main{padding-block:18px 40px}
 <div class="menu hide" id="spdM"><b>Tốc độ</b></div>
 </div>
 </div>
-<div class="lpw"><span>Tiến độ cả bài</span><div class="lp"><i id="lpI"></i></div><span id="lpT">0/0 câu</span></div>
+<div class="lpw"><span>Tiến độ cả bài</span><div class="lp"><i id="lpI"></i><svg class="rb" id="lpR" aria-hidden="true"><use href="#i-bunny"/></svg></div><span id="lpT">0/0 câu</span></div></div>
 <div class="att hide" id="att"><span id="attT"></span><button id="attB">🎧 Gắn file nghe</button><input type="file" id="attF" accept="audio/*,video/mp4,video/webm" class="hide"></div>
 <div class="cal hide" id="cal"><span id="aName" style="flex-basis:100%"></span>Căn câu:
 <button id="autoA">Tự căn lại</button><button id="manA">Căn bằng tay</button><span>· Câu <span id="calN"></span>:</span><button id="nb">−0.3s</button><button id="na">+0.3s</button><button id="mk">Đặt tại đây</button>
@@ -203,7 +242,8 @@ main{padding-block:18px 40px}
 <button id="next">Câu sau<svg width="14" height="14" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
 </div></div>
 <div class="cnt" id="cnt"></div>
-<div class="sc" id="sent" aria-live="polite"></div>
+<div class="scw"><svg class="pk" aria-hidden="true"><use href="#i-bunny"/></svg><div class="sc" id="sent" aria-live="polite"></div>
+<div class="dk" aria-hidden="true"><svg class="k1"><use href="#i-cassette"/></svg><svg class="k2"><use href="#i-note"/></svg><svg class="k3"><use href="#i-heart"/></svg><svg class="k4"><use href="#i-star"/></svg><svg class="k5"><use href="#i-book"/></svg><svg class="k6"><use href="#i-heart"/></svg></div></div>
 <div class="msg" id="msg"></div>
 <div class="grp grp2">
 <button id="clr"><svg width="18" height="18" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 9l6 6M15 9l-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Xoá hết</button>
@@ -431,7 +471,7 @@ if(keep&&voices.some(v=>v.name===keep))sel.value=keep;
 }
 try{loadVoices();speechSynthesis.onvoiceschanged=loadVoices}catch(e){}
 const pickVoice=n=>voices.find(v=>v.name===n)||voices[0]||null;
-function setBar(f){$('#seek').value=Math.max(0,Math.min(1,f||0))*1000}
+function setBar(f){const v=Math.max(0,Math.min(1,f||0));$('#seek').value=v*1000;$('#seek').style.setProperty('--p',v*100+'%')}
 function bounds(i){const d=aud.duration||0;return [times[i]||0,times[i+1]??d]}
 function speak(text,vname,rate,onend,pitch,vobj,onb){
 try{
@@ -511,7 +551,7 @@ if(f&&tab==='d'&&matchMedia('(hover:hover)').matches)f.focus({preventScroll:true
 function side(){
 $('#chips').innerHTML=sents.map((_,i)=>`<button data-j="${i}" class="${prog.st[i]||''} ${i===idx?'cur':''}" aria-label="Câu ${i+1}">${i+1}</button>`).join('');
 const st=Object.values(prog.st);
-$('#lpI').style.width=(sents.length?st.length/sents.length*100:0)+'%';$('#lpT').textContent=`${st.length}/${sents.length} câu`;
+const pc=(sents.length?st.length/sents.length*100:0)+'%';$('#lpI').style.width=pc;$('#lpR').style.left=`calc((100% - 26px) * ${parseFloat(pc)/100})`;$('#lpT').textContent=`${st.length}/${sents.length} câu`;
 $('#sDone').textContent=`${st.length}/${sents.length}`;
 $('#sAcc').textContent=st.length?Math.round(st.filter(x=>x==='ok').length/st.length*100)+'%':'–';
 }
@@ -652,7 +692,7 @@ let j=idx;
 if(contMode){j=0;while(j+1<times.length&&times[j+1]<=t)j++}
 const[a,b]=bounds(j);setBar((t-a)/Math.max(0.1,b-a));$('#tm').textContent=`${fmt(t-a)} / ${fmt(b-a)}`;
 }
-$('#seek').oninput=e=>{
+$('#seek').oninput=e=>{e.target.style.setProperty('--p',e.target.value/10+'%');
 if(mode==='tts')return;
 const d=aud.duration;if(!d)return;
 if(!times.length){aud.currentTime=e.target.value/1000*d;return}
