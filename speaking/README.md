@@ -20,4 +20,6 @@ Mở `http://localhost:8000`.
 
 - `index.html`: toàn bộ giao diện và nội dung
 - `site.js`: kết nối Claude API
+- `forecast.json`: chủ đề forecast cập nhật hằng ngày, kèm nguồn. Câu hỏi và bài mẫu do Claude viết
+- `check_forecast.py`: kiểm tra `forecast.json` trước khi đẩy lên
 - `vendor/`: PDF.js (Apache 2.0) và Mammoth (BSD 2-Clause), dùng để đọc đề PDF và Word

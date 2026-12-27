@@ -1,0 +1,835 @@
+{
+ "version": 1,
+ "start": "2026-12-27",
+ "updated": "2026-12-27",
+ "sources": [
+  {
+   "id": "ielts9",
+   "name": "IELTS9",
+   "url": "https://ielts9.io/blog/ielts-speaking-cue-cards-september-december-2026",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "score",
+   "name": "Scorefactory",
+   "url": "https://vn.scorefactory.io/ielts_speaking_forecast",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "onthi",
+   "name": "Ôn thi IELTS",
+   "url": "https://onthiielts.com.vn/bo-de-du-doan-ielts-speaking-forecast-2027/",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "actual",
+   "name": "IELTS Actual Tests",
+   "url": "https://ieltsactualtests.com/speaking/2026-q3",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "bro",
+   "name": "The IELTS Bro",
+   "url": "https://www.theieltsbro.com/ielts-speaking-forecast",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "ladder",
+   "name": "BandLadder",
+   "url": "https://bandladder.com/ielts-speaking-predictions",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "vega",
+   "name": "IELTS Vega",
+   "url": "https://www.ieltsvega.com/blog/recent-ielts-speaking-questions-december-2026",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "vietop",
+   "name": "Vietop",
+   "url": "https://vietop.edu.vn/ebook/ebook-giai-de-ielts-speaking-forecast-thang-9-12-2026/",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "real",
+   "name": "The Real IELTS",
+   "url": "https://therealielts.vn/luyen-thi/speaking/forecast-quy-1-2027/",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "catho",
+   "name": "Cathoven",
+   "url": "https://resources.cathoven.com/ielts-speaking/topics-2026",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "ece",
+   "name": "ECE",
+   "url": "https://ece.edu.vn/bo-de-du-doan-ielts-speaking-quy-4-2026/",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "clc",
+   "name": "CLC Corp",
+   "url": "https://anhnguclc.vn/bo-de-forecast-ielts-speaking-q4-2026/",
+   "checked": "2026-12-27"
+  }
+ ],
+ "topics": [
+  {
+   "id": "headphones",
+   "part": 1,
+   "topic": "Headphones",
+   "vi": "Tai nghe",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "score"
+   ],
+   "q": [
+    "When do you normally put on headphones?",
+    "Do you prefer headphones or speakers?",
+    "Are there places where you would never wear headphones?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Mostly on the bus, to be honest. It's a noisy ride, so music helps me tune everything out. I also put them on when I need to focus on an essay. I do take them off when I'm crossing the road, though.",
+     "tu": [
+      {
+       "en": "tune everything out",
+       "vi": "bỏ ngoài tai mọi thứ"
+      },
+      {
+       "en": "to be honest",
+       "vi": "thật lòng mà nói"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "oldbuildings",
+   "part": 1,
+   "topic": "Old buildings",
+   "vi": "Công trình cổ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "score",
+    "onthi"
+   ],
+   "q": [
+    "Are there many old buildings near your home?",
+    "Do you enjoy visiting old buildings?",
+    "Would you like to live in one?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "There are a handful, mainly around the old market. Most of them have been turned into cafés, which I quite like. A few are in poor shape, sadly. I'd love to see them restored rather than knocked down.",
+     "tu": [
+      {
+       "en": "a handful",
+       "vi": "một vài"
+      },
+      {
+       "en": "in poor shape",
+       "vi": "xuống cấp"
+      },
+      {
+       "en": "knock down",
+       "vi": "phá bỏ"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "space",
+   "part": 1,
+   "topic": "Outer space and stars",
+   "vi": "Vũ trụ và các vì sao",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "score",
+    "onthi"
+   ],
+   "q": [
+    "Are you interested in space?",
+    "Did you learn about the stars at school?",
+    "Would you travel to space if you had the chance?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I am, though I'm hardly an expert. I got hooked after watching a documentary about Mars. What fascinates me is how tiny we are by comparison. On clear nights, I still catch myself staring at the sky.",
+     "tu": [
+      {
+       "en": "get hooked",
+       "vi": "mê, nghiện"
+      },
+      {
+       "en": "by comparison",
+       "vi": "khi so sánh"
+      },
+      {
+       "en": "catch myself",
+       "vi": "bất giác thấy mình"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "politeness",
+   "part": 1,
+   "topic": "Politeness",
+   "vi": "Phép lịch sự",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "onthi"
+   ],
+   "q": [
+    "Would you say you are a polite person?",
+    "Who taught you good manners?",
+    "How do people show politeness in your country?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "I'd like to think so. My parents were quite strict about manners, so it's become second nature. I always greet older people first, for example. That said, I can be a bit short with people when I'm tired.",
+     "tu": [
+      {
+       "en": "second nature",
+       "vi": "thói quen tự nhiên"
+      },
+      {
+       "en": "be short with someone",
+       "vi": "cộc lốc với ai"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "adverts",
+   "part": 1,
+   "topic": "Advertisements",
+   "vi": "Quảng cáo",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "score"
+   ],
+   "q": [
+    "Where do you see the most adverts?",
+    "Has an advert ever made you buy something?",
+    "What kind of adverts annoy you?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "On my phone, without question. They pop up between videos and even in the middle of articles. Most of the time I just skip them. Every now and then, one is clever enough to make me watch to the end.",
+     "tu": [
+      {
+       "en": "pop up",
+       "vi": "bất ngờ hiện ra"
+      },
+      {
+       "en": "every now and then",
+       "vi": "thỉnh thoảng"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "names",
+   "part": 1,
+   "topic": "Remembering names",
+   "vi": "Nhớ tên người khác",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "score"
+   ],
+   "q": [
+    "Are you good at remembering people's names?",
+    "What do you do when you forget a name?",
+    "Does your own name have a special meaning?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "Honestly, I'm terrible at it. I never forget a face, but names go in one ear and out the other. These days I repeat the name out loud when I meet someone. It feels a little awkward, but it does work.",
+     "tu": [
+      {
+       "en": "go in one ear and out the other",
+       "vi": "nghe xong quên ngay"
+      },
+      {
+       "en": "out loud",
+       "vi": "thành tiếng"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "losing",
+   "part": 1,
+   "topic": "Losing things",
+   "vi": "Làm mất đồ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "onthi"
+   ],
+   "q": [
+    "Do you often lose things?",
+    "What was the last thing you lost?",
+    "What would you do if you found a stranger’s wallet?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "More often than I'd like to admit. My keys go missing at least once a week. They usually turn up in a coat pocket. I've started leaving them in a bowl by the door, which has made a big difference.",
+     "tu": [
+      {
+       "en": "go missing",
+       "vi": "bị thất lạc"
+      },
+      {
+       "en": "turn up",
+       "vi": "xuất hiện, tìm thấy lại"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "tidy",
+   "part": 1,
+   "topic": "Keeping things tidy",
+   "vi": "Giữ đồ đạc ngăn nắp",
+   "status": "forecast",
+   "season": "1-4/2027",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "onthi",
+    "clc"
+   ],
+   "q": [
+    "Do you keep your room tidy?",
+    "Which part of your home gets messy fastest?",
+    "Were you a tidy child?"
+   ],
+   "samples": {
+    "0": {
+     "bai": "It goes through phases. When I'm on top of my work, my room is spotless. During exam season, there are clothes and papers everywhere. I usually have a big clear-out on Sunday evenings.",
+     "tu": [
+      {
+       "en": "go through phases",
+       "vi": "lúc thế này lúc thế khác"
+      },
+      {
+       "en": "spotless",
+       "vi": "sạch bong"
+      },
+      {
+       "en": "a clear-out",
+       "vi": "đợt dọn dẹp lớn"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "crowded",
+   "part": 2,
+   "topic": "A crowded place",
+   "vi": "Một nơi đông người",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "bro",
+    "catho"
+   ],
+   "q": [
+    "Describe a crowded place that you once visited.\nYou should say:\n– where it was\n– when you were there\n– who went with you\nand explain how you felt about being there."
+   ],
+   "samples": {
+    "0": {
+     "bai": "I'd like to talk about a night market I went to during the holidays last year. A couple of old friends were back in town, so we decided to meet there. We got there around eight in the evening, which was a big mistake. The whole street was packed, and we could barely move. There were food stalls on both sides, with smoke and music coming from every direction. At one point I lost sight of my friends completely. We ended up finding each other next to a woman selling grilled corn. To be honest, I felt overwhelmed for the first half hour. I'm not someone who copes well with noise. But once we grabbed some food and found a corner to sit in, I started to enjoy it. Everyone around us seemed to be in such a good mood. There was a small band playing, and strangers were singing along. Looking back, the crowd was part of the charm. An empty market would have felt rather sad. I'd go again, but I'd definitely turn up earlier next time.",
+     "tu": [
+      {
+       "en": "packed",
+       "vi": "chật kín"
+      },
+      {
+       "en": "lose sight of",
+       "vi": "mất dấu"
+      },
+      {
+       "en": "cope well with",
+       "vi": "chịu đựng tốt"
+      },
+      {
+       "en": "part of the charm",
+       "vi": "một phần làm nên nét thú vị"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "crowdedp3",
+   "part": 3,
+   "topic": "A crowded place",
+   "vi": "Một nơi đông người",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "bro",
+    "catho"
+   ],
+   "q": [
+    "Why are some places always packed at weekends?",
+    "How can cities manage large crowds better?",
+    "Do you think online services will make public places less crowded?"
+   ],
+   "samples": {}
+  },
+  {
+   "id": "decision",
+   "part": 2,
+   "topic": "A decision that worked out",
+   "vi": "Một quyết định đúng đắn",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "bro",
+    "catho"
+   ],
+   "q": [
+    "Describe a hard choice you made that turned out well.\nYou should say:\n– what you had to decide\n– why it was not easy\n– how you made up your mind\nand explain why you are pleased with the result."
+   ],
+   "samples": {
+    "0": {
+     "bai": "The choice I want to describe is leaving a job after only four months. On the surface, it was a great position. The pay was decent, and the office was close to home. The trouble was that I had nothing to learn there. Every day felt exactly the same as the one before. It wasn't an easy call, because my parents were proud of me for getting it. I was also worried about how it would look on my CV. In the end, I wrote down what I wanted my life to look like in five years. Nothing on that list matched what I was doing. So I handed in my notice the following Monday. The next two months were nerve-racking, and I lived on a very tight budget. Then I came across a small company that was willing to train me. I earned less at first, but I was learning something new every week. I'm glad I took the risk, because it taught me to trust my own judgement. It also showed me that a safe option isn't always the right one.",
+     "tu": [
+      {
+       "en": "hand in my notice",
+       "vi": "nộp đơn nghỉ việc"
+      },
+      {
+       "en": "nerve-racking",
+       "vi": "căng thẳng"
+      },
+      {
+       "en": "a tight budget",
+       "vi": "ngân sách eo hẹp"
+      },
+      {
+       "en": "trust my own judgement",
+       "vi": "tin vào phán đoán của mình"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "decisionp3",
+   "part": 3,
+   "topic": "A decision that worked out",
+   "vi": "Một quyết định đúng đắn",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "bro",
+    "catho"
+   ],
+   "q": [
+    "Should teenagers make big decisions on their own?",
+    "Why do some people ask others before deciding?",
+    "Is it better to decide quickly or slowly?"
+   ],
+   "samples": {}
+  },
+  {
+   "id": "planchange",
+   "part": 2,
+   "topic": "A plan you had to change",
+   "vi": "Một kế hoạch phải thay đổi",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "vietop"
+   ],
+   "q": [
+    "Describe an occasion when your plans had to change.\nYou should say:\n– what you had planned\n– what went wrong\n– what you did instead\nand explain how you felt in the end."
+   ],
+   "samples": {}
+  },
+  {
+   "id": "planchangep3",
+   "part": 3,
+   "topic": "A plan you had to change",
+   "vi": "Một kế hoạch phải thay đổi",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "vietop"
+   ],
+   "q": [
+    "Why do some people dislike sudden changes?",
+    "Is careful planning always a good thing?",
+    "What kinds of jobs require people to be flexible?"
+   ],
+   "samples": {}
+  },
+  {
+   "id": "riverlake",
+   "part": 2,
+   "topic": "A river or lake that matters",
+   "vi": "Một con sông hoặc hồ quan trọng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "vietop",
+    "ladder"
+   ],
+   "q": [
+    "Describe a river or lake that is important in your country.\nYou should say:\n– where it is\n– what it looks like\n– how people use it\nand explain why it matters to people there."
+   ],
+   "samples": {}
+  },
+  {
+   "id": "riverlakep3",
+   "part": 3,
+   "topic": "A river or lake that matters",
+   "vi": "Một con sông hoặc hồ quan trọng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "vietop",
+    "ladder"
+   ],
+   "q": [
+    "How do rivers help local economies?",
+    "Why are many rivers becoming polluted?",
+    "Who should be responsible for keeping lakes clean?"
+   ],
+   "samples": {}
+  },
+  {
+   "id": "specialfood",
+   "part": 2,
+   "topic": "Food for special occasions",
+   "vi": "Món ăn trong dịp đặc biệt",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "vietop",
+    "ladder"
+   ],
+   "q": [
+    "Describe a dish your family has on special days.\nYou should say:\n– what the dish is\n– how it is made\n– when you have it\nand explain why it is special to you."
+   ],
+   "samples": {
+    "0": {
+     "bai": "I'm going to talk about sticky rice cakes, which we make every year for the Lunar New Year. They're square, wrapped in green leaves, and filled with pork and mung beans. They take ages to prepare. You soak the rice the night before, and then everyone sits down to wrap them. My grandmother is in charge, and she's very particular about the corners. Mine always come out a bit lopsided, and she never lets me forget it. After that, they have to boil for around ten hours. Somebody has to keep an eye on the pot through the night. When I was small, that was my favourite part. My cousins and I would stay up, tell ghost stories and roast sweet potatoes in the ashes. You can buy these cakes in any shop now, and they're perfectly tasty. But to me, it's not really about the taste. It's the one time of year when four generations sit on the same floor. I hope I'll be able to pass the recipe on to my own children one day.",
+     "tu": [
+      {
+       "en": "be particular about",
+       "vi": "kỹ tính về"
+      },
+      {
+       "en": "keep an eye on",
+       "vi": "để mắt tới"
+      },
+      {
+       "en": "lopsided",
+       "vi": "méo, lệch"
+      },
+      {
+       "en": "pass something on",
+       "vi": "truyền lại"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "specialfoodp3",
+   "part": 3,
+   "topic": "Food for special occasions",
+   "vi": "Món ăn trong dịp đặc biệt",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "vietop",
+    "ladder"
+   ],
+   "q": [
+    "Why is food such a big part of celebrations?",
+    "Are traditional recipes being forgotten?",
+    "Should children learn to cook at school?"
+   ],
+   "samples": {}
+  },
+  {
+   "id": "happyperson",
+   "part": 2,
+   "topic": "A very happy person",
+   "vi": "Một người rất vui vẻ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "vega"
+   ],
+   "q": [
+    "Describe someone you know who always seems happy.\nYou should say:\n– who this person is\n– how you met\n– what makes them cheerful\nand explain how they affect the people around them."
+   ],
+   "samples": {
+    "0": {
+     "bai": "The happiest person I know is a man who runs a tiny coffee stall near my old school. Everyone calls him Uncle Ba. I met him about six years ago, when I started buying iced coffee there every morning. He must be in his sixties, and he's on his feet from five in the morning. You'd expect him to be exhausted, but he greets every customer with a joke. He remembers what everybody drinks and asks about their families. I once asked him how he stayed so cheerful. He said he'd had a serious illness years before, and every day since then felt like a bonus. That really stuck with me. I don't think he earns very much, but he never seems bothered by it. What I admire most is the effect he has on others. I've seen people arrive in a terrible mood and leave with a smile. On the morning of my final exam, he refused to let me pay and told me to go and make him proud. It was a small thing, but I've never forgotten it.",
+     "tu": [
+      {
+       "en": "be on his feet",
+       "vi": "đứng, làm việc liên tục"
+      },
+      {
+       "en": "feel like a bonus",
+       "vi": "như được tặng thêm"
+      },
+      {
+       "en": "stick with someone",
+       "vi": "đọng lại trong ai"
+      },
+      {
+       "en": "in a terrible mood",
+       "vi": "đang rất bực bội"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "happypersonp3",
+   "part": 3,
+   "topic": "A very happy person",
+   "vi": "Một người rất vui vẻ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "vega"
+   ],
+   "q": [
+    "Does money make people happier?",
+    "Are children happier than adults?",
+    "What can employers do to keep staff happy?"
+   ],
+   "samples": {}
+  },
+  {
+   "id": "admireolder",
+   "part": 2,
+   "topic": "An older person you admire",
+   "vi": "Một người lớn tuổi bạn ngưỡng mộ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "vega"
+   ],
+   "q": [
+    "Describe a person older than you that you respect.\nYou should say:\n– who this person is\n– how you know them\n– what they have done\nand explain why you look up to them."
+   ],
+   "samples": {}
+  },
+  {
+   "id": "admireolderp3",
+   "part": 3,
+   "topic": "An older person you admire",
+   "vi": "Một người lớn tuổi bạn ngưỡng mộ",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "ielts9",
+    "vega"
+   ],
+   "q": [
+    "What can young people learn from the older generation?",
+    "Do older people get enough respect today?",
+    "Should older people keep working if they want to?"
+   ],
+   "samples": {}
+  },
+  {
+   "id": "badfilm",
+   "part": 2,
+   "topic": "A disappointing film",
+   "vi": "Một bộ phim gây thất vọng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "real"
+   ],
+   "q": [
+    "Describe a film that you did not enjoy.\nYou should say:\n– what the film was about\n– where you saw it\n– what you had expected\nand explain why it let you down."
+   ],
+   "samples": {}
+  },
+  {
+   "id": "badfilmp3",
+   "part": 3,
+   "topic": "A disappointing film",
+   "vi": "Một bộ phim gây thất vọng",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "real"
+   ],
+   "q": [
+    "Why do some expensive films fail?",
+    "Do you trust film reviews?",
+    "Will cinemas survive in the age of streaming?"
+   ],
+   "samples": {}
+  },
+  {
+   "id": "noisyplace",
+   "part": 2,
+   "topic": "A noisy place",
+   "vi": "Một nơi ồn ào",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "ece"
+   ],
+   "q": [
+    "Describe somewhere very noisy that you have been to.\nYou should say:\n– where it was\n– why you were there\n– where the noise came from\nand explain how the noise affected you."
+   ],
+   "samples": {}
+  },
+  {
+   "id": "noisyplacep3",
+   "part": 3,
+   "topic": "A noisy place",
+   "vi": "Một nơi ồn ào",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "actual",
+    "ece"
+   ],
+   "q": [
+    "How does noise affect people’s health?",
+    "Why are cities getting louder?",
+    "Should there be stricter rules about noise?"
+   ],
+   "samples": {}
+  },
+  {
+   "id": "taughtyou",
+   "part": 2,
+   "topic": "A person who taught you something",
+   "vi": "Một người đã dạy bạn điều gì đó",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "catho",
+    "real"
+   ],
+   "q": [
+    "Describe a person who helped you learn something useful.\nYou should say:\n– who this person is\n– what they taught you\n– how they taught it\nand explain how it has helped you since."
+   ],
+   "samples": {}
+  },
+  {
+   "id": "taughtyoup3",
+   "part": 3,
+   "topic": "A person who taught you something",
+   "vi": "Một người đã dạy bạn điều gì đó",
+   "status": "reported",
+   "season": "9-12/2026",
+   "first": "2026-12-27",
+   "last": "2026-12-27",
+   "src": [
+    "catho",
+    "real"
+   ],
+   "q": [
+    "What makes a good teacher?",
+    "Can parents be better teachers than schools?",
+    "Are practical skills more valuable than academic ones?"
+   ],
+   "samples": {}
+  }
+ ]
+}
