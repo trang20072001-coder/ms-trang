@@ -884,7 +884,10 @@ for(const l of mine)if(l.cam===undefined){const b=BUILTIN.find(x=>x.title===l.ti
 const all=()=>[...mine,...BUILTIN];
 const lesson=()=>all().find(x=>x.id===cur)||all()[0];
 const boxes=()=>[...$('text').querySelectorAll('input')];
-const vals=()=>ans[lesson().id]||[];
+// Mỗi mức độ có bài làm riêng, để từ đã điền ở mức dễ không hiện sẵn ở mức khó.
+const ak=(id=lesson().id)=>id+'@'+lv;
+const vals=()=>ans[ak()]||[];
+const wipe=id=>{for(const k of Object.keys(ans))if(k===id||k.startsWith(id+'@'))delete ans[k]};
 const right=(v,i)=>opts(keys[i]).some(o=>norm(o)===norm(v||''));
 const say=t=>{$('msg').textContent=t};
 
@@ -957,7 +960,7 @@ function nav(){
   const l=lesson();
   $('books').innerHTML='<h2>Cambridge IELTS</h2>'+shelf().map((c,k)=>{const n=all().filter(x=>(x.cam||0)===c).length;
     return`<button type="button" data-b="${c}" class="${n?'':'no'}" style="--c:${COL[k%COL.length]}" aria-pressed="${c===book}" aria-label="${c?'Cambridge '+c:'Bài khác'}, ${n} bài">${c||'<span style="font-size:15px">Khác</span>'}<small>${n} bài</small></button>`}).join('');
-  const item=x=>{const on=split(x).flatMap(p=>[...p.on]),n=on.length,d=on.filter(i=>(ans[x.id]||[])[i]).length;
+  const item=x=>{const on=split(x).flatMap(p=>[...p.on]),n=on.length,d=on.filter(i=>(ans[ak(x.id)]||[])[i]).length;
     return `<button type="button" data-id="${esc(x.id)}" aria-current="${x.id===l.id}">${picOf(x)}<span>${esc(x.title)}<small>${x.test?`Test ${+x.test}. `:''}Đã điền ${d}/${n}</small><i style="--p:${n?d/n*100:0}%"></i></span></button>`};
   const here=all().filter(x=>(x.cam||0)===book);
   {const w=$('books'),b=w.querySelector('[aria-pressed=true]');if(b&&w.scrollWidth>w.clientWidth)w.scrollLeft=b.offsetLeft-w.clientWidth/2+30}
@@ -1125,8 +1128,9 @@ function render(){
     return`<div><p style="margin:0"><b lang="en">${esc(w)}</b>${ipa?`<span>/${esc(ipa)}/</span>`:''}</p><p style="margin:0">${esc(h)}${en&&en!==h?`<i lang="en">${esc(en)}</i>`:''}</p></div>`}).join('');
   $('go').textContent=part<0?'Điền từ cả bài':'Điền từ đoạn này';
   $('level').innerHTML=LV.map((x,k)=>btn(k,k===lv,x[0])).join('');
-  $('gau').className='coach';$('lnote').textContent=boxes().length+' chỗ trống. '+(lv===4?'Không còn gợi ý nào, bạn tự nhớ và gõ từ nhé.':lv===3?'Bạn tự gõ từ theo nghĩa tiếng Việt.':'Bấm thẻ từ để điền, hoặc tự gõ.');
+  $('gau').className='coach';$('lnote').textContent=boxes().length+' chỗ trống. '+(lv===4?'Không có thẻ từ và nghĩa tiếng Việt, chỉ còn chữ đầu và chữ cuối.':lv===3?'Bạn tự gõ từ theo nghĩa, chữ đầu và chữ cuối.':'Bấm thẻ từ để điền, hoặc tự gõ.');
   $('text').classList.toggle('first',lv>=3);
+  if(lv>=3)for(const b of boxes()){const w=opts(keys[b.dataset.i])[0];b.placeholder=w.length>2?w[0]+'____'+w.at(-1):w[0]+'__'}
   now=live().find(i=>!vals()[i])??live()[0]??0;fill();aim();nav();
 }
 function fill(){
@@ -1140,7 +1144,7 @@ function used(){
   });
 }
 function aim(){for(const b of boxes())b.classList.toggle('now',+b.dataset.i===now&&!showing)}
-function save(i,v){roll();{const k=lesson().id+':'+i;if(!J.try.includes(k)){J.try.push(k);keep()}}const a=keys.map((_,n)=>vals()[n]||'');a[i]=v;ans[lesson().id]=a;put('traloi',ans);used();nav()}
+function save(i,v){roll();{const k=lesson().id+':'+i;if(!J.try.includes(k)){J.try.push(k);keep()}}const a=keys.map((_,n)=>vals()[n]||'');a[i]=v;ans[ak()]=a;put('traloi',ans);used();nav()}
 function hideKey(){if(showing){showing=false;$('key').setAttribute('aria-pressed',false);fill();aim();say('')}}
 function show(m){
   const l=lesson(),x=blanks(l.body)[+m.dataset.k],w=opts(x[1])[0],[en,ipa]=l.info?.[w.toLowerCase()]||[],h=(x[2]||'').trim();
@@ -1195,8 +1199,8 @@ $('check').onclick=()=>{
 $('key').onclick=()=>{showing=!showing;$('key').setAttribute('aria-pressed',showing);fill();aim();say(showing?'Đang hiện đáp án. Bấm lần nữa để quay lại bài của bạn.':'')};
 $('clear').onclick=()=>{
   hideKey();const on=live();if(!on.some(i=>vals()[i])){say('Chưa điền từ nào.');return}
-  undo=vals();ans[lesson().id]=undo.map((v,i)=>on.includes(i)?'':v);put('traloi',ans);now=on[0];fill();aim();nav();say('Đã xoá.');
-  link('Hoàn tác',()=>{ans[lesson().id]=undo;put('traloi',ans);fill();aim();nav();say('')});
+  undo=vals();ans[ak()]=undo.map((v,i)=>on.includes(i)?'':v);put('traloi',ans);now=on[0];fill();aim();nav();say('Đã xoá.');
+  link('Hoàn tác',()=>{ans[ak()]=undo;put('traloi',ans);fill();aim();nav();say('')});
 };
 
 const where=(c,k,e)=>{$('fc').value=c||'';$('fk').value=k||'';$('fe').value=e||''};
@@ -1325,7 +1329,7 @@ $('raw').addEventListener('paste',()=>setTimeout(auto));
 $('cancel').onclick=close;
 $('del').onclick=()=>{
   if($('del').textContent==='Xoá bài'){$('del').textContent='Bấm lần nữa để xoá';return}
-  mine=mine.filter(x=>x.id!==editing);delete ans[editing];put('bai',mine);put('traloi',ans);cur='';close();
+  mine=mine.filter(x=>x.id!==editing);wipe(editing);put('bai',mine);put('traloi',ans);cur='';close();
 };
 $('form').onsubmit=e=>{
   e.preventDefault();const title=$('ft').value.trim(),q=$('fq').value.trim(),body=$('fb').value.trim();
@@ -1333,12 +1337,17 @@ $('form').onsubmit=e=>{
   if(!blanks(body).length){$('more').open=true;$('err').textContent='Bài cần ít nhất một từ trong ngoặc vuông, ví dụ [protection|sự bảo vệ].';$('fb').focus();return}
   const tv=$('fv').value.trim();Object.assign(extra,{cam:num($('fc').value),task:+$('fk').value||0,test:+$('fe').value||0,img:extra.img});extra.vi=tv?tv.split(/\n\s*\n/).map(p=>p.split('\n').map(x=>x.trim()).filter(Boolean)):[];
   const old=mine.find(x=>x.id===editing);
-  if(old){tried.delete(old.id);old.by=2;if(old.body!==body){delete ans[old.id];delete old.khung;delete old.note}Object.assign(old,{title,q,body,...extra});cur=old.id}
+  if(old){tried.delete(old.id);old.by=2;if(old.body!==body){wipe(old.id);delete old.khung;delete old.note}Object.assign(old,{title,q,body,...extra});cur=old.id}
   else{cur='b'+Date.now();mine.unshift({id:cur,title,q,body,...extra})}
   put('traloi',ans);const kept=put('bai',mine);close();
   if(!kept)say('Trình duyệt không cho lưu, bài sẽ mất khi đóng trang.');
   autoDich();up();
 };
+// Bài làm lưu kiểu cũ (chung mọi mức): chuyển về mức thấp nhất chứa đủ các từ đã điền.
+{const was=lv;let ch=false;for(const l of all()){const a=ans[l.id];if(!Array.isArray(a))continue;ch=true;
+  const f=a.map((v,i)=>v?i:-1).filter(i=>i>=0);for(lv=0;lv<2;lv++){const on=new Set(split(l).flatMap(p=>[...p.on]));if(f.every(i=>on.has(i)))break}
+  if(f.length)ans[ak(l.id)]??=a;delete ans[l.id]}
+lv=was;if(ch)put('traloi',ans)}
 joy();open(lesson().id,true);
 const d=get('nhap',null);if(d&&(d.t||d.q||d.b))form(mine.some(x=>x.id===d.id)?d.id:null,d);
 }
