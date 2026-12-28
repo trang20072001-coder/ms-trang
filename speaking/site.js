@@ -39,36 +39,5 @@
     const from = text.search(/[[{]/), to = Math.max(text.lastIndexOf(']'), text.lastIndexOf('}'));
     try { return JSON.parse(text.slice(from, to + 1)); } catch { throw { code: 'bad_json' }; }
   };
-  /* Không có khóa: nhờ người dùng chép yêu cầu sang claude.ai rồi dán câu trả lời về. */
-  const parse = text => {
-    const from = text.search(/[[{]/), to = Math.max(text.lastIndexOf(']'), text.lastIndexOf('}'));
-    if (from < 0 || to <= from) throw new Error('json');
-    return JSON.parse(text.slice(from, to + 1));
-  };
-  function bridge(prompt) {
-    return new Promise((ok, no) => {
-      const d = document.createElement('dialog');
-      d.className = 'bridge';
-      d.innerHTML = `<style>.bridge{border:0;border-radius:24px;padding:26px;width:min(560px,calc(100vw - 32px));max-height:88vh;overflow:auto;background:var(--card);color:var(--ink)}.bridge::backdrop{background:#3f1c2e88}.bridge ol{padding-left:22px;margin:12px 0}.bridge li{margin:8px 0}.bridge a{color:var(--blue);font-weight:700}</style>
-        <h2>Nhờ Claude viết giúp, không cần khóa</h2>
-        <ol><li>Bấm <b>Chép yêu cầu</b>.</li><li><a href="https://claude.ai/new" target="_blank" rel="noopener">Mở Claude</a>, dán vào và gửi. Việc này dùng hạn mức gói Claude của bạn.</li><li>Chép trọn câu trả lời, quay lại đây và dán vào ô dưới.</li></ol>
-        <div class="row"><button class="go" id="br-copy" type="button">Chép yêu cầu</button><button id="br-x" type="button">Đóng</button></div>
-        <label for="br-in" style="display:block;margin:16px 0 6px">Câu trả lời của Claude</label><textarea id="br-in" spellcheck="false" style="min-height:110px"></textarea>
-        <p id="br-msg" class="sm" role="status" style="min-height:22px;margin-top:6px"></p><button class="go" id="br-ok" type="button">Dùng kết quả này</button>`;
-      document.body.append(d);
-      const q = s => d.querySelector(s), box = q('#br-in'), msg = t => { q('#br-msg').textContent = t; };
-      const end = (fn, v) => { d.close(); d.remove(); fn(v); };
-      const use = quiet => { let v; try { v = parse(box.value); } catch { if (!quiet) msg('Chưa đọc được. Hãy chép trọn câu trả lời của Claude rồi dán lại.'); return; } end(ok, v); };
-      q('#br-copy').onclick = async () => { try { await navigator.clipboard.writeText(prompt); msg('Đã chép. Giờ mở Claude và dán vào.'); } catch { box.value = prompt; box.select(); msg('Bấm Ctrl+C để chép phần đang chọn, rồi xóa ô này.'); } };
-      box.onpaste = () => setTimeout(() => use(true), 50);
-      q('#br-ok').onclick = () => use(false);
-      q('#br-x').onclick = () => end(no, { code: 'cancel' });
-      d.oncancel = e => { e.preventDefault(); end(no, { code: 'cancel' }); };
-      d.showModal();
-    });
-  }
-  const manual = () => Promise.reject({ code: 'cancel' });
-  manual.limits = async () => ({ images: false });
-  manual.json = prompt => bridge(prompt + '\nChỉ trả về JSON, không thêm chữ nào khác.');
-  window.claude = { use: async name => (name === 'sample' ? (site.hasKey() ? sample : manual) : null) };
+  window.claude = { use: async name => (name === 'sample' && site.hasKey() ? sample : null) };
 })();

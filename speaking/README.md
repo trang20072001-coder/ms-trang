@@ -6,7 +6,7 @@ Web tĩnh luyện IELTS Speaking, mục tiêu 7.5: shadowing 5 bước, 28 bài 
 
 Mở trang bằng Chrome hoặc Edge trên máy tính để nhận giọng nói. Tiến độ lưu trong trình duyệt, sao lưu ở trang **Cài đặt**.
 
-Mọi tính năng dùng được không cần khóa: chấm nhanh chạy trong trình duyệt, phần cần Claude viết thì chép và dán qua claude.ai. Muốn web tự làm bước đó, nhập khóa Claude API của riêng bạn ở **Cài đặt**. Khóa nằm trong trình duyệt của bạn, không nằm trong mã nguồn. **Không commit khóa vào repo này.**
+Mọi tính năng chạy được không cần khóa. Muốn Claude chấm kỹ hơn và viết bài mẫu theo ý riêng, nhập khóa Claude API của bạn ở **Cài đặt**. Khóa nằm trong trình duyệt của bạn, không nằm trong mã nguồn. **Không commit khóa vào repo này.**
 
 ## Chạy trên máy
 
