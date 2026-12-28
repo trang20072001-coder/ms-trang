@@ -311,17 +311,17 @@ function plain(t){t=t.replace(/<!--[\s\S]*?-->|<ref[\s\S]*?(<\/ref>|\/>)/g,'');f
 function wikDef(x){const m=x.match(/(\{\{-eng-\}\}|==\s*(?:\{\{langname\|en\}\}|Tiếng Anh)\s*==)([\s\S]*?)(?=\n\{\{-(?:[a-z]{3}|[a-z]{2})-\}\}(?!\s*\n'''|\s*\n#)|\n==[^=]|$)/i);if(!m)return{};
  const D=m[2].split('\n').filter(l=>/^#[^:*#]/.test(l)).map(l=>l.slice(1));const form=D[0]?.match(/\{\{[^{}|]*(?:of|form|quá khứ|số nhiều)[^{}|]*\|(?:en\|)?(?:\[\[)?([a-z' -]+)/i);
  const good=D.filter(l=>!/\{\{term\|[^}]*(cổ|hiếm|lóng|tục)/i.test(l)).map(plain).filter(t=>/\p{L}/u.test(t));
- const cut=t=>{const p=t.replace(/[.…]+$/,'').split(/\s*[;,.]\s*/).filter(y=>y&&!/\s(vì|của|cho|với|bằng|ở|từ|về|đến|để|như|là|hoặc|và)$/i.test(y)),o=[],W=y=>y.split(' ').length,b=p.findIndex(y=>W(y)<=2);if(b>0&&W(p[0])>=4)p.unshift(...p.splice(b,1));for(const y of p){if(o.length&&(o.length>1||(o.join('; ')+y).length>46))break;o.push(y)}const q=o.join('; ');return q.charAt(0).toLowerCase()+q.slice(1)};
+ const cut=t=>{const p=t.replace(/[.…]+$/,'').split(/\s*[;,.]\s*/).filter(y=>y&&!/\s(vì|của|cho|với|bằng|ở|từ|về|đến|để|như|là|hoặc|và)$/i.test(y)),o=[],W=y=>y.split(' ').length,b=p.findIndex(y=>W(y)<=2);if(b>0&&W(p[0])>=4)p.unshift(...p.splice(b,1));for(const y of p){if(o.length&&(o.length>1||(o.join('; ')+y).length>46))break;o.push(y)}return o.map(y=>y.charAt(0).toLowerCase()+y.slice(1)).join('; ')};
  return{base:form&&form[1].trim(),def:good.length?cut(good[0]):''}}
 async function wikMany(W){const o={};for(let i=0;i<W.length;i+=20){const d=await wiki('vi.wiktionary.org',{prop:'revisions',rvprop:'content',rvslots:'main',redirects:'1',titles:W.slice(i,i+20).join('|')}),back={};for(const z of[...(d.query?.normalized||[]),...(d.query?.redirects||[])])back[z.to]=back[z.from]||z.from;for(const p of d.query?.pages||[]){const c=p.revisions?.[0]?.slots?.main?.content;if(c)o[back[p.title]||p.title]=wikDef(c)}}return o}
 async function memo(w){const d=await api('https://api.mymemory.translated.net/get',{q:w,langpair:'en|vi'});if(d.quotaFinished||+d.responseStatus===429)throw{code:'web_quota'};
  const M=(d.matches||[]).filter(m=>norm(m.segment||'')===norm(w)&&norm(m.translation||'')!==norm(w)&&m.translation.length<=Math.max(60,w.length*3)).map(m=>({t:plain(esc(m.translation).replace(/&[#\w]+;/g,' ')),q:(isV(m.translation)?100:0)+(m['created-by']==='MT!'?40:0)+(+m.quality||0)/4}));M.sort((a,b)=>b.q-a.q);const t=M[0]?.t||'';return t&&t.charAt(0).toLowerCase()+t.slice(1).replace(/[.]+$/,'')}
-const seenT=ls('tr2')||{};
+const seenT=ls('tr3')||{};
 async function webTr(W){const K=W.map(w=>w.toLowerCase().replace(/[|#<>\[\]{}]/g,' ').replace(/’/g,"'").trim()),todo=[...new Set(K.filter(k=>k&&!seenT[k]))];let bad=null,D={},B={};
  try{D=await wikMany(todo);const b=[...new Set(todo.map(k=>D[k]?.base).filter(Boolean))];if(b.length)B=await wikMany(b)}catch(e){bad=e}
  const rest=[];for(const k of todo){const d=D[k];if(d?.def&&!d.base)seenT[k]=d.def;else rest.push(k)}
  const work=async()=>{for(let k;(k=rest.shift());){let t=B[D[k]?.base]?.def||'';if(!t&&bad?.code!=='web_quota')try{t=await memo(k)}catch(e){bad=e}t=t||D[k]?.def;if(t)seenT[k]=t}};await Promise.all([work(),work(),work()]);
- ls('tr2',seenT);const o=K.map((k,i)=>({i,vi:seenT[k]||''}));if(bad&&o.every(x=>!x.vi))throw bad;return o}
+ ls('tr3',seenT);const o=K.map((k,i)=>({i,vi:seenT[k]||''}));if(bad&&o.every(x=>!x.vi))throw bad;return o}
 /* photos */
 const NSFW=/nud|naked|sex|erot|porn|genital|penis|vulva|vagina|breast|topless|corpse|cadaver|autopsy|ejaculat|masturbat|fetish|bdsm/i;
 const strip=t=>new DOMParser().parseFromString(String(t||''),'text/html').body.textContent.replace(/\s+/g,' ').trim();
