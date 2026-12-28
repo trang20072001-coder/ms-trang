@@ -127,14 +127,13 @@ const P=id=>prog[id]??={l:{},s:{}};
 const lv=(id,c)=>P(id).l[c]|0;
 const S=()=>sets?.find(x=>x.id===view.id);
 const say=(t,rate=.9)=>{try{const l='en-US';speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=l;u.rate=rate;speechSynthesis.speak(u)}catch{toast('Trình duyệt này không đọc được từ.')}};
-const msg=$('#msg');/* encouragement: soft chime made in the page + a short spoken phrase, queued after the word itself */
+const msg=$('#msg');/* encouragement: soft chime made in the page + a short phrase on screen, no voice */
 const YAY=[['Nice!','Good job!','Keep going!','You can do it!','Well done!','Great!','Lovely!','Way to go!'],['Excellent!','Amazing!','You did it!','Fantastic!','Brilliant!','Perfect!','Super star!','Wonderful!']];
-const CH=[['v','Giọng nói và chuông'],['c','Chỉ tiếng chuông'],['0','Tắt']];let actx=null,lastY='';
+const CH=[['c','Bật'],['0','Tắt']];let actx=null,lastY='';
 function chime(N,vol){try{actx??=new(window.AudioContext||window.webkitAudioContext)();if(actx.state==='suspended')actx.resume();const t0=actx.currentTime+.02;N.forEach((q,i)=>{const t=t0+i*.11;[[1,vol],[2,vol*.25]].forEach(([k,v])=>{const o=actx.createOscillator(),g=actx.createGain();o.type='sine';o.frequency.value=q*k;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+.7);o.connect(g).connect(actx.destination);o.start(t);o.stop(t+.75)})})}catch{}}
-function cheer(big){const m=set().cheer??'v';if(m==='0')return;chime(big?[523.25,659.25,783.99,1046.5]:[659.25,880],big?.13:.07);
- let p;do p=YAY[big?1:0][Math.random()*8|0];while(p===lastY);lastY=p;document.querySelectorAll('.yay').forEach(e=>e.remove());const e=document.createElement('div');e.className='yay'+(big?' big':'');e.textContent=p;e.setAttribute('aria-hidden','true');document.body.append(e);setTimeout(()=>e.remove(),1600);
- if(m==='v')try{const u=new SpeechSynthesisUtterance(p);u.lang='en-US';u.rate=1;u.pitch=1.250;u.volume=.85;speechSynthesis.speak(u)}catch{}}
-const cheerSel=()=>`<label>Tiếng khích lệ<select data-cheer>${CH.map(x=>`<option value="${x[0]}" ${(set().cheer??'v')===x[0]?'selected':''}>${x[1]}</option>`).join('')}</select></label>`;
+function cheer(big){const m=set().cheer??'c';if(m==='0')return;chime(big?[523.25,659.25,783.99,1046.5]:[659.25,880],big?.13:.07);
+ let p;do p=YAY[big?1:0][Math.random()*8|0];while(p===lastY);lastY=p;document.querySelectorAll('.yay').forEach(e=>e.remove());const e=document.createElement('div');e.className='yay'+(big?' big':'');e.textContent=p;e.setAttribute('aria-hidden','true');document.body.append(e);setTimeout(()=>e.remove(),1600);}
+const cheerSel=()=>`<label>Tiếng khích lệ<select data-cheer>${CH.map(x=>`<option value="${x[0]}" ${(set().cheer??'c')===x[0]?'selected':''}>${x[1]}</option>`).join('')}</select></label>`;
 let tt=0;function toast(m){const d=$('#pd');(d?.open?d:document.body).append(msg);msg.textContent=m;clearTimeout(tt);tt=setTimeout(()=>msg.textContent='',3500)}
 const wait={},busy={};
 function keep(id){ls('prog',prog);if(!db||!me)return;clearTimeout(wait[id]);wait[id]=setTimeout(async()=>{if(busy[id])return keep(id);busy[id]=1;try{await db.doc(`data/users/${me}/${id}`).set({...JSON.parse(JSON.stringify(P(id))),t:Date.now()})}catch{}busy[id]=0},900)}
@@ -234,7 +233,7 @@ function learn(){if(!st)round();const s=S(),c=st.q[0],full=s.cards.filter(c=>lv(
 function pass(c){const p=P(view.id);p.r??={};const n=st.miss.has(c.id)?1:Math.min(GAP.length,(p.r[c.id]?.n||0)+1);p.r[c.id]={n,at:day(GAP[n-1])};st.fin.add(c.id);level(c.id,3)}
 function reply(t){const c=st.q[0];if(st.ans)return;const ok=st.typ?same(t||'',c.a):t===c[st.key];st.ans={t,ok};
  if(!ok)st.miss.add(c.id);if(!st.typ)level(c.id,ok?2:1);else if(ok){pass(c);shower()}
- learn();if(set().voice)say(c.a);if(ok)st.typ?cheer(1):(set().cheer??'v')!=='0'&&chime([659.25,880],.07);$('[data-a=lgo]')?.focus()}
+ learn();if(set().voice)say(c.a);if(ok)st.typ?cheer(1):(set().cheer??'c')!=='0'&&chime([659.25,880],.07);$('[data-a=lgo]')?.focus()}
 function lgo(){const c=st.q.shift();if(!st.ans.ok&&st.step>1)st.q.splice(Math.min(3,st.q.length),0,c);next();learn()}
 
 /* ---- test ---- */
@@ -434,7 +433,7 @@ document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='ff')
 document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.ctrlKey||e.metaKey||e.altKey||!st)return;
  if((view.n==='cards'||view.n==='set')&&st.q?.[st.i]){if(e.key===' '&&(e.target.tagName!=='BUTTON'||e.target.matches('.flip'))||e.key==='Enter'&&e.target.matches('.flip')){e.preventDefault();ACT.flip()}else if(e.key==='ArrowRight')mark(1);else if(e.key==='ArrowLeft')mark(0)}
  if(view.n==='learn'&&st.q[0]&&!st.typ&&!st.ans&&st.o?.[e.key-1])reply(st.o[e.key-1])});
-document.addEventListener('change',e=>{const t=e.target;if(t.id==='odir'||t.id==='ovoice'){ls('opt',{...set(),[t.id==='odir'?'dir':'voice']:t.id==='odir'?t.value:+t.value})}if(t.id==='autotr'){ls('opt',{...set(),tr:t.checked?1:0});autoTr()}if(t.id==='autodr'){ls('opt',{...set(),dr:t.checked?1:0});autoDraw()}if(t.dataset.k){const c=draft.cards[t.dataset.e];if(c&&t.dataset.k!=='p'){mine4.add(c.id);setTimeout(autoTr,400)}}if(t.dataset.cheer!==undefined){ls('opt',{...set(),cheer:t.value});if(t.value!=='0')cheer(0);else try{speechSynthesis.cancel()}catch{}}if(t.id==='imode'){impMode=t.value;preview()}if(t.id==='ifile'&&t.files.length)takeFiles([...t.files]);else if(t.type==='file'&&t.files[0])photo(+t.dataset.f,t.files[0])});
+document.addEventListener('change',e=>{const t=e.target;if(t.id==='odir'||t.id==='ovoice'){ls('opt',{...set(),[t.id==='odir'?'dir':'voice']:t.id==='odir'?t.value:+t.value})}if(t.id==='autotr'){ls('opt',{...set(),tr:t.checked?1:0});autoTr()}if(t.id==='autodr'){ls('opt',{...set(),dr:t.checked?1:0});autoDraw()}if(t.dataset.k){const c=draft.cards[t.dataset.e];if(c&&t.dataset.k!=='p'){mine4.add(c.id);setTimeout(autoTr,400)}}if(t.dataset.cheer!==undefined){ls('opt',{...set(),cheer:t.value});if(t.value!=='0')cheer(0)}if(t.id==='imode'){impMode=t.value;preview()}if(t.id==='ifile'&&t.files.length)takeFiles([...t.files]);else if(t.type==='file'&&t.files[0])photo(+t.dataset.f,t.files[0])});
 for(const n of['dragover','dragleave','drop'])document.addEventListener(n,e=>{const z=$('#imp');if(!z||!e.dataTransfer?.types.includes('Files'))return;e.preventDefault();z.classList.toggle('over',n==='dragover');if(n==='drop')takeFiles([...e.dataTransfer.files])});
 let sw=null;document.addEventListener('touchstart',e=>{const t=e.touches[0];sw=e.target.closest('.flip')&&{x:t.clientX,y:t.clientY}},{passive:true});
 document.addEventListener('touchend',e=>{if(!sw)return;const t=e.changedTouches[0],x=t.clientX-sw.x,y=t.clientY-sw.y;sw=null;if(Math.abs(x)>60&&Math.abs(x)>2*Math.abs(y)){e.preventDefault();mark(x>0?1:0)}},{passive:false});
