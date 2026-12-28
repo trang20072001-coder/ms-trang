@@ -50,6 +50,9 @@ main{position:relative;z-index:1}
 .hi{position:relative;background:var(--cream);padding:30px 24px 18px;margin:12px 0 18px;box-shadow:0 2px 3px #5a30351f,0 10px 22px #5a303522;display:grid;gap:8px}
 .hi::before{content:"";position:absolute;left:50%;top:-12px;width:120px;height:26px;margin-left:-60px;background:#b3d1d9cc;rotate:-2deg}
 .hi h1{font:600 clamp(36px,7vw,54px)/1.15 var(--hand);color:var(--pink)}.hi blockquote{margin:0;font:500 clamp(20px,3.2vw,26px)/1.4 var(--serif);max-width:32em}.hi .ic{padding:0 10px 0 0;color:var(--navy);font-weight:500}
+.todo{position:relative;background:var(--card);margin:0 0 18px;padding:26px 14px 18px 50px;box-shadow:0 2px 3px #5a30351f,0 10px 22px #5a303522;border-radius:4px}
+.todo::before{content:"";position:absolute;left:14px;top:20px;bottom:20px;width:14px;background:radial-gradient(circle at 7px 14px,var(--bg) 6px,#0000 6.6px) 0 0/14px 44px repeat-y}.todo::after{content:"";position:absolute;left:35px;top:0;bottom:0;width:1.5px;background:#e9a3bd}
+.todo form{display:flex;gap:8px;margin:12px 0 6px}.todo form input{flex:1}.todo form .b{flex:none}.todo .st{border-bottom:1px solid #c9dfe5}.todo .ic{font-size:14px}.todo .sr{font-size:22px;line-height:1}.todo .sr[aria-pressed=true]{color:var(--pink)}.todo .dn{display:flex;align-items:center;gap:2px}.todo .dn button{min-width:44px;min-height:44px;font-size:22px;border-radius:22px}.todo .dn b{min-width:92px;text-align:center}
 .hg{display:grid;gap:18px;align-items:start}@media(min-width:900px){.hg{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
 .co{position:relative;aspect-ratio:100/138;width:100%;max-width:640px;margin:0 auto 52px;container-type:inline-size}
 .co>*{position:absolute}.co img{display:block;width:100%;height:100%;object-fit:cover}
@@ -201,6 +204,11 @@ const pctCal=()=>{const [y,m]=ui.pc.split('-').map(Number),n=new Date(y,m,0).get
  return `<section class="card stack" id="pcal"><h2>Phần trăm hoàn thành mỗi ngày</h2><div class="row sb"><button class="b g sm" data-a="pcm" data-id="-1" aria-label="Tháng trước">Trước</button><b>Tháng ${m}/${y}</b><button class="b g sm" data-a="pcm" data-id="1" aria-label="Tháng sau">Sau</button></div>
  <div class="dp">${ring(avg,96)}<div><b>${avg===null?'Chưa có số liệu':'Trung bình tháng'}</b><p class="m">${ok.filter(x=>x===100).length} ngày đạt 100%, chuỗi hiện tại ${fullStreak()} ngày</p></div></div>
  <div class="cal hc">${['T2','T3','T4','T5','T6','T7','CN'].map(x=>`<span class="m">${x}</span>`).join('')}${'<span></span>'.repeat(off)}${ds.map((d,i)=>{const p=v[i];return `<button data-a="openday" data-id="${d}" aria-label="${dm(d)}, ${p===null?'chưa có số liệu':p+'%'}" style="${p===null?'':`background:color-mix(in srgb,var(--pink) ${p>=70?p:Math.round(p*.55)}%,#fbeeee);color:${p>=70?'#fff':'var(--ink)'}`}">${i+1}${p===null?'':`<small>${p}%</small>`}</button>`}).join('')}</div><p class="m">Tính trên việc trong ngày và việc đều đặn. Ngày không có việc thì không tính. Chạm một ngày để mở ra xem.</p></section>`};
+const todoCard=()=>{const t=today(),d=ui.td,l=kind('t_').filter(x=>x.date===d).sort((a,b)=>!!a.done-!!b.done||!!b.star-!!a.star),ok=l.filter(x=>x.done).length,old=kind('t_').filter(x=>x.date<t&&!x.done),nm=d===t?'Hôm nay':d===add(t,1)?'Ngày mai':d===add(t,-1)?'Hôm qua':WD[day(d).getDay()]+', '+dm(d);
+ return `<section class="todo" id="todo"><div class="row sb"><h2>To-do của mình</h2><div class="dn"><button data-a="td" data-id="-1" aria-label="Ngày trước">‹</button><b>${nm}</b><button data-a="td" data-id="1" aria-label="Ngày sau">›</button></div></div>
+ <form id="tdf"><input id="tdi" maxlength="160" autocomplete="off" enterkeyhint="done" aria-label="Thêm việc vào to-do" placeholder="Việc cần làm…"><button class="b">Thêm</button></form>
+ ${l.map(x=>{const o=S[x.goal];return `<div class="st">${tick(x.done,'task',x.id,x.t,o?` <span class="tag">${esc(o.t)}</span>`:'')}<button class="ic sr" data-a="star" data-id="${x.id}" aria-pressed="${!!x.star}" aria-label="Đánh dấu quan trọng: ${esc(x.t)}">${x.star?'★':'☆'}</button><button class="ic" data-a="edit" data-k="task" data-id="${x.id}" aria-label="Sửa ${esc(x.t)}">Sửa</button><button class="ic sr" data-a="rm" data-id="${x.id}" aria-label="Xóa ${esc(x.t)}">×</button></div>`}).join('')||'<p class="m" style="padding:10px 0">Danh sách còn trống. Bạn muốn làm gì trước tiên?</p>'}
+ ${l.length?`<p class="m" style="padding-top:10px">${ok===l.length?'Xong hết danh sách rồi ♡':`Đã xong ${ok}/${l.length} việc`}</p>`:''}${d===t&&old.length?`<button class="b g sm" style="margin-top:10px" data-a="pull">Dời ${old.length} việc còn dang dở sang hôm nay</button>`:''}</section>`};
 const wdText=w=>w.length===7?'Mỗi ngày':[1,2,3,4,5,6,0].filter(x=>w.includes(x)).map(x=>WD[x]).join(', ');
 const count=(h,p)=>Object.entries(S).filter(([k,v])=>k.startsWith('d_'+p)&&v.h?.[h]).length;
 const streak=h=>{let d=today(),n=0;if(!doc('d_'+d).h?.[h])d=add(d,-1);while(doc('d_'+d).h?.[h]){n++;d=add(d,-1)}return n};
@@ -263,7 +271,7 @@ const hello=()=>{const t=today(),h=new Date().getHours(),c=doc('cfg'),nm=(c.name
  return `<section class="hi"><p class="m">${WDN[day(t).getDay()]}, ${dm(t)}/${t.slice(0,4)}</p><h1>${hi}${esc(nm)} ♡</h1><blockquote>${esc(msg)}</blockquote>${ps?`<p>${ps}</p>`:''}<div class="row"><button class="ic" data-a="alt" data-id="">Câu khác</button><button class="ic" data-a="edit" data-k="name" data-id="cfg">Đổi tên gọi</button></div></section>`};
 
 /* ---------- giao diện ---------- */
-const ui={sel:today(),area:'',sc:'q',q:qOf(curM()),m:curM(),open:{},mon:today().slice(0,7),pc:today().slice(0,7),md:today(),draft:''};
+const ui={sel:today(),td:today(),area:'',sc:'q',q:qOf(curM()),m:curM(),open:{},mon:today().slice(0,7),pc:today().slice(0,7),md:today(),draft:''};
 const tick=(on,a,id,t,x='',d='')=>`<button class="li ${on?'on d':''}" data-a="${a}" data-id="${id}" data-d="${d}" aria-pressed="${!!on}"><span class="ck">${on?'♥\uFE0E':''}</span><span class="t">${esc(t)}${x}</span></button>`;
 const head=(t,p,x='')=>`<header class="head">${branch}<h1>${t}</h1><p>${p}</p>${x}</header>`;
 const moodPick=d=>`<div class="moods">${MOODS.map((m,i)=>`<button style="background:${m[1]}" data-a="mood" data-id="${i+1}" data-d="${d}" aria-pressed="${doc('d_'+d).mood===i+1}">${m[0]}</button>`).join('')}</div>`;
@@ -279,9 +287,9 @@ const SH=[['Uống đủ nước'],['Đọc 10 trang'],['Đi bộ 20 phút'],['N
 const V={
 home(){const t=today(),left=Math.round((new Date(2027,0,1)-day(t))/864e5),end=Math.round((new Date(2028,0,1)-day(t))/864e5);
  const c=doc('cfg'),ws=c.words||WORDS,w=i=>`<button data-a="word" data-id="${i}" aria-pressed="${!!c.word&&c.word===ws[i]}">${esc(ws[i])}</button>`;
- const ts=dayList(t),hs=kind('h_');
+ const ts=routines(t),hs=kind('h_');
  const P=(k,st,t,ps='')=>{const d=doc('v_'+k);return `<button class="pol" data-a="go" data-id="${k}" aria-label="Xem mục tiêu ${esc(d.t||AREAS[k][0])}" style="${st}">${`<div style="${ps}">${pic(k,d.img)}</div>`}${t?`<span>${esc(d.cap||t)}</span>`:''}</button>`};
- return `${hello()}<div class="hg"><section class="co"><div class="torn" style="left:40%;top:9%;width:30%;height:36%;rotate:3deg"></div><div class="torn" style="left:4%;top:52%;width:62%;height:22%;rotate:-3deg"></div><div class="torn" style="left:62%;top:44%;width:36%;height:32%;rotate:4deg"></div>
+ return `${hello()}${todoCard()}<div class="hg"><section class="co"><div class="torn" style="left:40%;top:9%;width:30%;height:36%;rotate:3deg"></div><div class="torn" style="left:4%;top:52%;width:62%;height:22%;rotate:-3deg"></div><div class="torn" style="left:62%;top:44%;width:36%;height:32%;rotate:4deg"></div>
  ${P('travel','left:2%;top:3%;width:46%;rotate:-5.5deg','Nhật Bản mùa hoa','aspect-ratio:1.04')}${P('health','left:57%;top:1%;width:37%;rotate:6deg','Kỷ luật và bền bỉ','aspect-ratio:.86')}${P('love','left:71%;top:37%;width:28%;rotate:7deg','Về một nhà','aspect-ratio:.74')}
  <div class="tk" style="left:1%;top:45%;width:33%;height:13%;rotate:6deg;padding-right:6.5cqw;background:var(--blue);color:var(--ink)"><div>${left>0?`Còn ${left}<small>ngày đến 2027</small>`:end>0?`${end} ngày<small>còn lại của 2027</small>`:'2027<small>đã khép lại</small>'}</div></div>
  <div class="memo" style="left:28.5%;top:41%;width:43%;height:29%"><h2>VISION<br>BOARD</h2><p>2027</p></div>${clip}
@@ -290,7 +298,7 @@ home(){const t=today(),left=Math.round((new Date(2027,0,1)-day(t))/864e5),end=Ma
  <div class="tk" style="left:55%;top:100.5%;width:38%;height:10%;rotate:-4deg"><div>${esc(c.word||'2027')}<small>từ khóa của năm</small></div></div></section>
  <div class="stack"><section class="card stack"><div class="row sb"><h2>Từ khóa của năm</h2><button class="ic" data-a="edit" data-k="words" data-id="cfg">Đổi từ</button></div><div class="words">${[0,1,2,3,4,5].map(w).join('')}</div></section>
  ${dayCard()}
- <section class="card stack"><div class="row sb"><h2>Việc hôm nay</h2><button class="b sm" data-a="edit" data-k="task">Thêm việc</button></div>${ts.map(x=>taskRow(x,false,t)).join('')||'<p class="m">Hôm nay chưa có việc nào. Một việc nhỏ thôi cũng đủ để bắt đầu.</p>'}</section>
+ ${ts.length?`<section class="card stack"><h2>Việc đều đặn hôm nay</h2><div>${ts.map(x=>taskRow(x,false,t)).join('')}</div></section>`:''}
  <section class="card stack"><h2>Hôm nay bạn thấy sao?</h2>${moodPick(t)}${hs.length?`<h3>Thói quen</h3><div>${hs.map(h=>tick(doc('d_'+t).h?.[h.id],'habit',h.id,h.t,'',t)).join('')}</div>`:'<a class="b g" style="text-decoration:none;justify-self:start" href="#habits">Gieo thói quen đầu tiên</a>'}</section></div>`},
 vision(){const extra=kind('v_').filter(x=>!AREAS[x.id.slice(2)]);
  const cell=(id,t,x,img,a)=>`<button data-a="edit" data-k="vision" data-id="${id}">${pic(a,img)}<span><b>${esc(t)}</b>${esc(x)}</span></button>`;
@@ -396,6 +404,8 @@ const A={
  word:(b,id)=>edit('cfg',c=>{const w=(c.words||WORDS)[id];c.word=c.word===w?'':w}),
  task:(b,id)=>{edit(id,o=>{o.done=!o.done});cheer(doc(id).date,doc(id).done)},
  openday:(b,id)=>{ui.sel=id;if(view()==='action')render(true);else location.hash='action'},
+ td:(b,x)=>{ui.td=add(ui.td,+x);render(true)},star:(b,id)=>edit(id,o=>{o.star=!o.star}),
+ rm:(b,id)=>{const o=S[id];if(put(id,null)){render(true);toast('Đã xóa việc',()=>{put(id,o);render(true)})}},
  alt(){ui.alt=(ui.alt||0)+1;render(true)},
  pcm:(b,x)=>{const [y,m]=ui.pc.split('-').map(Number);ui.pc=iso(new Date(y,m-1+ +x,1)).slice(0,7);render(true)},
  gdone:(b,id)=>edit(id,o=>{o.done=!o.done}),
@@ -418,6 +428,7 @@ const A={
 };
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)A[b.dataset.a]?.(b,b.dataset.id)});
 main.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
+ if(f.id==='tdf'){const i=$('#tdi'),t=i.value.trim();if(t&&put('t_'+uid(),{t,date:ui.td,goal:'',done:false,at:Date.now()}))render(true);$('#tdi').focus({preventScroll:true});return}
  if(f.dataset.goal){const inp=f.querySelector('input'),t=inp.value.trim(),g=f.dataset.goal,k=f.dataset.key;if(!t)return inp.focus();const rep=f.querySelector('select')?.value;
   if(k==='day')rep?put('r_'+uid(),{t,goal:g,wd:rep==='all'?[0,1,2,3,4,5,6]:rep==='wd'?[1,2,3,4,5]:[day(ui.sel).getDay()],from:ui.sel,to:'',at:Date.now()}):put('t_'+uid(),{t,goal:g,date:ui.sel,done:false,at:Date.now()});
   else{const o=structuredClone(doc(g));o[k]=[...list(o,k),{t,d:false}];put(g,o)}
@@ -435,7 +446,7 @@ let kept=null;const hot=self.claude?.hot;
 function restore(){const f=kept?.form;kept=null;if(f)openForm(f.k,f.id,f.v)}
 hot?.snapshot?.(()=>({ui,tm,form:cur&&$('#form')?{k:cur.k,id:cur.id,v:Object.fromEntries(Object.entries(read()).filter(([,v])=>typeof v==='string'))}:null}));
 function start(d){if(d?.ui)Object.assign(ui,d.ui);if(d?.tm)Object.assign(tm,d.tm);kept=d;render(true);showTab();connect();navigator.storage?.persist?.().catch(()=>{})}
-let seen=today();document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(seen!==today()){seen=ui.sel=ui.md=today();ui.alt=0}if(!dlg.open)render()}});
+let seen=today();document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(seen!==today()){seen=ui.sel=ui.md=ui.td=today();ui.alt=0}if(!dlg.open)render()}});
 addEventListener('storage',e=>{if(e.key==='vb2027'&&!col){try{S=JSON.parse(e.newValue)||{};render()}catch{}}});
 if(hot?.ready)hot.ready(start);else start(hot?.data);
 }
