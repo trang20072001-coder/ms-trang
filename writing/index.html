@@ -1125,9 +1125,8 @@ function render(){
     return`<div><p style="margin:0"><b lang="en">${esc(w)}</b>${ipa?`<span>/${esc(ipa)}/</span>`:''}</p><p style="margin:0">${esc(h)}${en&&en!==h?`<i lang="en">${esc(en)}</i>`:''}</p></div>`}).join('');
   $('go').textContent=part<0?'Điền từ cả bài':'Điền từ đoạn này';
   $('level').innerHTML=LV.map((x,k)=>btn(k,k===lv,x[0])).join('');
-  $('gau').className='coach';$('lnote').textContent=boxes().length+' chỗ trống. '+(lv===4?'Không có thẻ từ và nghĩa tiếng Việt, chỉ còn chữ đầu và chữ cuối.':lv===3?'Tự gõ từ theo chữ đầu và chữ cuối.':'Bấm thẻ từ để điền, hoặc tự gõ.');
+  $('gau').className='coach';$('lnote').textContent=boxes().length+' chỗ trống. '+(lv===4?'Không còn gợi ý nào, bạn tự nhớ và gõ từ nhé.':lv===3?'Bạn tự gõ từ theo nghĩa tiếng Việt.':'Bấm thẻ từ để điền, hoặc tự gõ.');
   $('text').classList.toggle('first',lv>=3);
-  if(lv>=3)for(const b of boxes()){const w=opts(keys[b.dataset.i])[0];b.placeholder=w.length>2?w[0]+'____'+w.at(-1):w[0]+'__'}
   now=live().find(i=>!vals()[i])??live()[0]??0;fill();aim();nav();
 }
 function fill(){
