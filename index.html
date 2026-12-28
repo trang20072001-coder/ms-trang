@@ -240,6 +240,35 @@ main,header,.sub{position:relative;z-index:1}
 .gdn .gn{transform-box:fill-box;animation:note 4.2s ease-out infinite;opacity:0}.gdn .g2{animation-delay:1s}.gdn .g3{animation-delay:2.1s}.gdn .g4{animation-delay:3.1s}
 @keyframes sway2{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
 @media(max-width:520px){.gdn{margin-bottom:-20px}}
+
+.mot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:760px;margin:0 auto 14px}
+.mc{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;gap:0;min-height:0;font-weight:700;box-shadow:0 2px 8px light-dark(#f6d6e2,#0003)}
+button.mc:hover{border-color:var(--acc2)}
+.mc b{font-family:'Baloo 2',Nunito,sans-serif;font-size:20px;line-height:1.1;color:var(--acc)}
+.mc small{font-size:11.5px;color:var(--mute);font-weight:700;line-height:1.2}
+.mc .fi{font-size:20px;line-height:1.2}
+.ring{width:26px;height:26px;border-radius:50%;background:conic-gradient(var(--acc) var(--g,0%),var(--line) 0);display:grid;place-items:center;margin-bottom:1px}
+.ring i{width:18px;height:18px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-style:normal;font-size:9px;color:var(--acc);font-weight:800}
+.mc.hot{animation:pop .5s}
+.mc.lit .fi{animation:fl 1.2s ease-in-out infinite}
+.bub{position:absolute;left:78px;top:-46px;z-index:3;max-width:min(300px,70vw);background:var(--card);border:1.5px solid var(--acc2);color:var(--acc);font-weight:800;font-size:14px;line-height:1.3;padding:7px 12px;border-radius:14px 14px 14px 4px;box-shadow:0 4px 12px light-dark(#f3c6d6,#0005);opacity:0;transform:translateY(6px) scale(.9);transition:opacity .25s,transform .25s;pointer-events:none;text-align:left}
+.bub.on{opacity:1;transform:none}
+@media(max-width:520px){.bub{left:64px;top:-42px;font-size:13px}.mot{gap:6px}.mc{padding:6px 2px;border-radius:12px}.mc b{font-size:17px}.mc small{font-size:10.5px}.mc .fi{font-size:17px}}
+.hb{position:absolute;width:18px;height:18px;pointer-events:none;z-index:4;fill:#ff8fb4;animation:hb .9s ease-out forwards}
+@keyframes hb{0%{opacity:1;transform:translate(0,0) scale(.4)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.1) rotate(var(--r))}}
+.cele{position:fixed;inset:0;z-index:60;background:#3a1a2a66;display:grid;place-items:center;padding:16px}
+.cc{background:var(--card);border-radius:24px;padding:22px 20px 18px;width:min(360px,100%);text-align:center;box-shadow:0 20px 50px #0004;animation:pop .45s ease-out;border:2px solid var(--acc2)}
+.cc .cb0{width:96px;height:100px;animation:bob 1.6s ease-in-out infinite}
+.cst{font-size:34px;letter-spacing:4px;margin:4px 0}
+.cst span{display:inline-block;animation:pop .5s backwards}.cst span:nth-child(2){animation-delay:.2s}.cst span:nth-child(3){animation-delay:.4s}
+.cc h3{font-size:24px;color:var(--acc)}
+.cc p{margin:6px 0 14px;color:var(--ink);font-weight:600}
+.cc .row .btn{min-height:46px}
+.cf{position:fixed;inset:0;pointer-events:none;z-index:61;overflow:hidden}
+.cf i{position:absolute;top:-20px;width:10px;height:14px;border-radius:3px;animation:cf 2.6s ease-in forwards}
+@keyframes cf{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--dx),110vh) rotate(var(--r));opacity:.9}}
+#sfxB #sfxX{display:none}#sfxB.off #sfxX{display:inline}#sfxB.off{color:var(--mute)}
+@media(max-width:520px){#sfxB{width:34px!important}}
 </style>
 <div class="fpt" aria-hidden="true"><i class="pt"></i><i class="pt"></i><i class="pt"></i><i class="pt"></i><i class="pt"></i></div>
 <main class="wrap">
@@ -289,6 +318,7 @@ main,header,.sub{position:relative;z-index:1}
 <button id="play" aria-label="Phát"><svg id="pIc" width="26" height="26" viewBox="0 0 24 24"><path d="M7 4v16l13-8z" fill="currentColor"/></svg></button>
 <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Vị trí">
 <span class="tm" id="tm">00:00</span>
+<button id="sfxB" aria-label="Âm thanh khích lệ" title="Âm thanh khích lệ"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path id="sfxX" d="M4 4l16 16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
 <button id="vol" aria-label="Tắt tiếng"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path id="volW" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 <div class="pop">
 <button id="gear" aria-label="Tốc độ và giọng đọc"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 7h9M18 7h2M4 17h4M13 17h7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="15.5" cy="7" r="2.6" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="10.5" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
@@ -301,6 +331,7 @@ main,header,.sub{position:relative;z-index:1}
 <button id="autoA">Tự căn lại</button><button id="manA">Căn bằng tay</button><span>· Câu <span id="calN"></span>:</span><button id="nb">−0.3s</button><button id="na">+0.3s</button><button id="mk">Đặt tại đây</button>
 </div>
 <div class="body" id="pD"><i class="pt"></i><i class="pt"></i><i class="pt"></i><i class="pt"></i><i class="pt"></i><i class="pt"></i><i class="pt"></i><i class="pt"></i><i class="pt"></i>
+<div class="mot" id="mot"><button class="mc" id="mStreak" title="Chuỗi ngày học liên tiếp"><span class="fi">🔥</span><b id="mStrN">0</b><small>ngày liên tiếp</small></button><button class="mc" id="mGoal" title="Bấm để đổi mục tiêu"><span class="ring" id="mRing"><i id="mRingT">0</i></span><b id="mGoalT">0/10</b><small>câu hôm nay</small></button><div class="mc"><span class="fi">⭐</span><b id="mStars">0</b><small>sao tích luỹ</small></div><div class="mc" id="mComboW"><span class="fi">💗</span><b id="mCombo">0</b><small>combo đúng</small></div></div>
 <label class="mode">Chọn chế độ:
 <select id="lv">
 <option value="25">Điền từ (dễ)</option>
@@ -316,7 +347,7 @@ main,header,.sub{position:relative;z-index:1}
 <button id="next">Câu sau<svg width="14" height="14" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
 </div></div>
 <div class="cnt" id="cnt"></div>
-<div class="scw"><svg class="pk" aria-hidden="true"><use href="#i-bunny"/></svg><div class="sc" id="sent" aria-live="polite"></div>
+<div class="scw"><svg class="pk" aria-hidden="true"><use href="#i-bunny"/></svg><div class="bub" id="bub" role="status" aria-live="polite"></div><div class="sc" id="sent" aria-live="polite"></div>
 <div class="dk" aria-hidden="true"><svg class="k1"><use href="#i-cassette"/></svg><svg class="k2"><use href="#i-note"/></svg><svg class="k3"><use href="#i-heart"/></svg><svg class="k4"><use href="#i-star"/></svg><svg class="k5"><use href="#i-book"/></svg><svg class="k6"><use href="#i-heart"/></svg></div><svg class="cb cb1" viewBox="0 0 46 42" aria-hidden="true"><use href="#fl" transform="translate(14 24) scale(1)"/><use href="#fl" transform="translate(31 15) scale(.8)"/><use href="#fl" transform="translate(33 31) scale(.65)"/></svg><svg class="cb cb2" viewBox="0 0 46 42" aria-hidden="true"><use href="#fl" transform="translate(14 24) scale(1)"/><use href="#fl" transform="translate(31 15) scale(.8)"/><use href="#fl" transform="translate(33 31) scale(.65)"/></svg></div>
 <div class="msg" id="msg"></div>
 <div class="grp grp2">
@@ -465,6 +496,8 @@ textarea{min-height:280px;resize:vertical;line-height:1.6}
 .syn button{min-height:52px;margin:4px;font-size:17px}
 </style>
 <div class="done" id="doneBar"><button id="doneB"><svg class="dh" aria-hidden="true"><use href="#i-heart"/></svg>HOÀN THÀNH &amp; HỌC BÀI TIẾP THEO <svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div>
+<div class="cele hide" id="cele"><div class="cc"><svg class="cb0" aria-hidden="true"><use href="#i-bunny"/></svg><div class="cst" id="cSt"></div><h3 id="cH">Hoàn thành bài!</h3><p id="cP"></p><div class="row"><button class="btn" id="cAgain">↺ Luyện lại</button><button class="btn pri" id="cNext">Bài tiếp theo →</button></div><button class="btn" id="cClose" style="margin-top:8px;width:100%">Đóng</button></div></div>
+<div class="cf" id="cf" aria-hidden="true"></div>
 <div class="syn hide" id="syn"><p class="small" id="synH" style="margin:0"></p><p id="synS"></p><button class="btn pri" id="synB">Câu này bắt đầu ▶</button><button class="btn" id="synX">Dừng</button></div>
 <div class="dw hide" id="dwL"><div class="pn">
 <h3><span style="display:flex;align-items:center;gap:8px"><svg width="36" height="38" aria-hidden="true"><use href="#i-bunny"/></svg>Bài học</span><button data-close aria-label="Đóng">×</button></h3>
@@ -660,8 +693,8 @@ prog.ans[idx]=a;prog.idx=idx;store.set(progKey(cur.id),prog);
 function markHint(i){prog.hint=prog.hint||{};const h=prog.hint[idx]=prog.hint[idx]||[];if(!h.includes(+i))h.push(+i)}
 function finish(){
 const kind=(prog.hint&&prog.hint[idx]||[]).length?'shown':'ok';
-if(!prog.st[idx])prog.st[idx]=kind;
-persist();clearTimeout(autoT);render();
+const fresh=!prog.st[idx];if(fresh)prog.st[idx]=kind;
+persist();clearTimeout(autoT);render();if(fresh)reward(kind);
 $('#chk').focus({preventScroll:true});
 }
 function check(){
@@ -674,6 +707,7 @@ else{bad++;g.classList.remove('bad');void g.offsetWidth;g.classList.add('bad')}
 });
 persist();
 if(!bad)return finish();
+sfx('bad');combo=0;updMot();cheer(pick(M.bad));
 msg(`Còn ${bad} ô chưa đúng. Nghe lại hoặc bấm Gợi ý nhé.`,'bad');
 const f=gaps().find(g=>!g.readOnly);if(f)f.focus();
 }
@@ -693,6 +727,7 @@ g.classList.add('ok');g.readOnly=true;
 if((prog.hint&&prog.hint[idx]||[]).includes(+g.dataset.i))g.classList.add('shown');
 persist();
 if(gaps().every(x=>x.readOnly))return finish();
+sfx('tick');
 moveNext(g);
 }
 persist();
@@ -719,8 +754,58 @@ g.dispatchEvent(new Event('input',{bubbles:true}));
 $('#show').onclick=()=>{gaps().forEach(g=>{if(!g.readOnly){g.value=g.dataset.a;markHint(g.dataset.i)}});finish()};
 $('#clr').onclick=()=>{delete prog.st[idx];prog.ans[idx]={};if(prog.hint)delete prog.hint[idx];store.set(progKey(cur.id),prog);render();const f=gaps()[0];if(f)f.focus()};
 $('#chk').onclick=check;
+const M={ok:['Giỏi quá! 🎉','Tai thính ghê! 👂','Chuẩn không cần chỉnh! ✨','Tuyệt vời luôn! 💖','Đỉnh của chóp! 🌸','Nghe chuẩn như người bản xứ! 🎧','Làm tốt lắm, tiếp nào! 🐰'],shown:['Không sao, lần sau sẽ nhớ nè 💪','Học từ lỗi sai là giỏi nhất đó! 📚','Đã ghi nhớ thêm một từ mới! 🌱'],bad:['Gần đúng rồi, nghe lại thử nhé 🎧','Cố lên, bạn làm được mà! 💗','Bình tĩnh nghe lại một lần nữa nha 🌷','Sai một chút thôi, thử lại nào! ✏️']};
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const dkey=d=>{d=d||new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+let stats=store.get('mstrang.stats',{days:{},stars:0,goal:10,best:0}),combo=0,bubT=0,sfxOn=store.get('mstrang.sfx',true),actx=null;
+function streak(){let n=0;const d=new Date();if(!stats.days[dkey(d)])d.setDate(d.getDate()-1);while(stats.days[dkey(d)]){n++;d.setDate(d.getDate()-1)}return n}
+function updMot(){const t=stats.days[dkey()]||0,g=stats.goal||10,st=streak();
+$('#mStrN').textContent=st;$('#mStreak').classList.toggle('lit',!!stats.days[dkey()]);
+$('#mGoalT').textContent=t+'/'+g;$('#mRing').style.setProperty('--g',Math.min(100,t/g*100)+'%');$('#mRingT').textContent=t>=g?'✓':Math.round(Math.min(1,t/g)*100)+'%';
+$('#mStars').textContent=stats.stars||0;$('#mCombo').textContent=combo}
+function bump(id){const e=$(id);e.classList.remove('hot');void e.offsetWidth;e.classList.add('hot')}
+function cheer(t){const b=$('#bub');b.textContent=t;b.classList.add('on');clearTimeout(bubT);bubT=setTimeout(()=>b.classList.remove('on'),2800)}
+function sfx(k){if(!sfxOn)return;try{actx=actx||new(window.AudioContext||window.webkitAudioContext)();if(actx.state==='suspended')actx.resume();const t0=actx.currentTime;
+const tone=(f,t,d,type,v,f2)=>{const o=actx.createOscillator(),g=actx.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f,t0+t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t0+t+d);g.gain.setValueAtTime(0,t0+t);g.gain.linearRampToValueAtTime(v||.18,t0+t+.015);g.gain.exponentialRampToValueAtTime(.0001,t0+t+d);o.connect(g);g.connect(actx.destination);o.start(t0+t);o.stop(t0+t+d+.05)};
+if(k==='tick'){tone(1318,0,.12,'sine',.09);tone(1760,.05,.12,'sine',.06)}
+else if(k==='win'){[523,659,784,1047].forEach((f,i)=>tone(f,i*.08,.35,'triangle',.16));tone(2093,.32,.4,'sine',.05)}
+else if(k==='soft'){tone(659,0,.25,'triangle',.12);tone(784,.1,.3,'triangle',.12)}
+else if(k==='bad'){tone(330,0,.22,'sine',.12,247)}
+else if(k==='combo'){[784,988,1175,1568].forEach((f,i)=>tone(f,i*.06,.25,'square',.05));[523,659,784,1047].forEach((f,i)=>tone(f,i*.08,.35,'triangle',.13))}
+else if(k==='goal'||k==='done'){[[523,0],[659,.12],[784,.24],[1047,.36],[784,.52],[1047,.64]].forEach(([f,t])=>tone(f,t,.45,'triangle',.16));tone(1568,.7,.8,'sine',.06);tone(262,0,.9,'sine',.08)}}catch(e){}}
+function hearts(){const w=document.querySelector('.scw');if(!w)return;for(let i=0;i<12;i++){const h=document.createElementNS('http://www.w3.org/2000/svg','svg');h.setAttribute('class','hb');h.innerHTML='<use href="#i-heart"/>';const x=20+Math.random()*60;h.style.left=x+'%';h.style.top='40%';h.style.setProperty('--dx',(Math.random()*160-80)+'px');h.style.setProperty('--dy',(-60-Math.random()*90)+'px');h.style.setProperty('--r',(Math.random()*80-40)+'deg');h.style.fill=['#ff8fb4','#ffb3ca','#ec84ad','#ffd36e'][i%4];w.appendChild(h);setTimeout(()=>h.remove(),1000)}}
+function confetti(){const c=$('#cf');c.innerHTML='';const col=['#ff8fb4','#ffd3e4','#ffd36e','#cfe3f0','#fde2c6','#ec84ad','#c8e6c9'];for(let i=0;i<60;i++){const e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.background=col[i%col.length];e.style.animationDelay=Math.random()*.8+'s';e.style.setProperty('--dx',(Math.random()*120-60)+'px');e.style.setProperty('--r',(Math.random()*720-360)+'deg');c.appendChild(e)}setTimeout(()=>c.innerHTML='',4000)}
+function reward(kind){
+const k=dkey(),before=stats.days[k]||0;stats.days[k]=before+1;
+if(kind==='ok'){combo++;stats.stars=(stats.stars||0)+1;stats.best=Math.max(stats.best||0,combo)}else combo=0;
+store.set('mstrang.stats',stats);updMot();bump('#mGoal');if(kind==='ok')bump('#mStars');
+const g=stats.goal||10,done=Object.keys(prog.st).length,n=sents.length;
+if(kind==='ok')hearts();
+if(done>=n){sfx('done');setTimeout(celebrate,500);return}
+if(before<g&&before+1>=g){sfx('goal');confetti();cheer('Hoàn thành mục tiêu '+g+' câu hôm nay! 🏆');return}
+if(kind==='ok'&&combo>=3&&combo%3===0){sfx('combo');bump('#mComboW');cheer('Combo '+combo+' câu đúng liền! 🔥 Không ai cản nổi!');return}
+if(done===Math.ceil(n/2)&&n>=6){sfx('win');cheer('Đã đi được nửa bài rồi, cố lên! 🌷');return}
+if(n-done===2&&n>=6){sfx(kind==='ok'?'win':'soft');cheer('Chỉ còn 2 câu nữa thôi! 💪');return}
+sfx(kind==='ok'?'win':'soft');cheer(pick(M[kind]));
+}
+function celebrate(){
+const st=Object.values(prog.st),ok=st.filter(x=>x==='ok').length,acc=st.length?Math.round(ok/st.length*100):0,stars=acc>=90?3:acc>=60?2:1;
+$('#cSt').innerHTML=[0,1,2].map(i=>'<span>'+(i<stars?'⭐':'☆')+'</span>').join('');
+$('#cH').textContent=stars===3?'Xuất sắc quá! 🎉':stars===2?'Làm tốt lắm! 💖':'Hoàn thành rồi! 🌱';
+$('#cP').textContent=`Bạn đã chép xong ${st.length} câu, tự điền đúng ${acc}%. `+(stars===3?'Tai nghe của bạn đỉnh thật đó!':stars===2?'Luyện thêm lần nữa để lấy đủ 3 sao nhé!':'Mỗi lần luyện là một lần tiến bộ, luyện lại để nhớ lâu hơn nha!')+` 🔥 Chuỗi ${streak()} ngày.`;
+$('#cele').classList.remove('hide');confetti();
+}
+$('#cClose').onclick=()=>$('#cele').classList.add('hide');
+$('#cele').onclick=e=>{if(e.target.id==='cele')$('#cele').classList.add('hide')};
+$('#cAgain').onclick=()=>{$('#cele').classList.add('hide');stop();store.del(progKey(cur.id));prog={idx:0,st:{},ans:{}};idx=0;combo=0;render();updMot();cheer('Bắt đầu lại nào, lần này lấy 3 sao nhé! ⭐')};
+$('#cNext').onclick=()=>{$('#cele').classList.add('hide');stepLesson(1)};
+$('#mGoal').onclick=()=>{const opts=[5,10,15,20,30,50],i=opts.indexOf(stats.goal||10);stats.goal=opts[(i+1)%opts.length];store.set('mstrang.stats',stats);updMot();cheer('Mục tiêu mới: '+stats.goal+' câu mỗi ngày 🎯')};
+$('#mStreak').onclick=()=>{const s=streak();cheer(s?`Bạn đã học ${s} ngày liên tiếp! Giữ lửa nhé 🔥`:'Chép 1 câu hôm nay để bắt đầu chuỗi ngày học nhé 🔥')};
+const sfxUI=()=>{$('#sfxB').classList.toggle('off',!sfxOn);$('#sfxB').setAttribute('aria-label',sfxOn?'Tắt âm thanh khích lệ':'Bật âm thanh khích lệ')};
+$('#sfxB').onclick=()=>{sfxOn=!sfxOn;store.set('mstrang.sfx',sfxOn);sfxUI();if(sfxOn){sfx('win');cheer('Đã bật âm thanh khích lệ 🔔')}else cheer('Đã tắt âm thanh khích lệ 🔕')};
+sfxUI();updMot();
 let rstT=0;
-function resetLesson(){stop();store.del(progKey(cur.id));prog={idx:0,st:{},ans:{}};idx=0;render();msg('Đã xoá tiến độ, bắt đầu luyện lại từ câu 1 nhé!','ok');document.querySelector('.scw').scrollIntoView({block:'center',behavior:'smooth'})}
+function resetLesson(){stop();combo=0;store.del(progKey(cur.id));prog={idx:0,st:{},ans:{}};idx=0;render();msg('Đã xoá tiến độ, bắt đầu luyện lại từ câu 1 nhé!','ok');document.querySelector('.scw').scrollIntoView({block:'center',behavior:'smooth'})}
 function askReset(b,lab){if(b.dataset.sure){clearTimeout(rstT);delete b.dataset.sure;lab.textContent=lab.dataset.t;b.style.background='';closeDw();resetLesson();return}
 b.dataset.sure=1;lab.dataset.t=lab.textContent;lab.textContent='Bấm lần nữa để xoá';b.style.background='var(--badbg)';clearTimeout(rstT);rstT=setTimeout(()=>{delete b.dataset.sure;lab.textContent=lab.dataset.t;b.style.background=''},3500)}
 $('#rst').onclick=()=>askReset($('#rst'),$('#rstT'));
@@ -1022,7 +1107,7 @@ document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{if
 window.addEventListener('hashchange',route);
 fillForm(null);
 route();
-open(store.get('mstrang.last','sample-s1'));
+open(store.get('mstrang.last','sample-s1')).then(()=>{const h=new Date().getHours(),g=h<11?'Chào buổi sáng':h<14?'Chào buổi trưa':h<18?'Chào buổi chiều':'Chào buổi tối',t=stats.days[dkey()]||0;setTimeout(()=>cheer(t?`${g}! Hôm nay bạn đã chép ${t} câu rồi, tiếp tục nhé 💗`:`${g}, Trang ơi! Cùng luyện vài câu nhé 🐰`),600)});
 }
 </script>
 </body>
