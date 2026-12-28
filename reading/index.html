@@ -89,7 +89,7 @@ const ON=new Set('P R,P L,P Y,B R,B L,B Y,T R,T W,D R,D W,K R,K L,K W,K Y,G R,G 
 function toIpa(t){const a=t.split(' '),v=a.map((x,i)=>/\d/.test(x)?i:-1).filter(i=>i>=0),at={};
  v.forEach((i,n)=>{const from=n?v[n-1]+1:0;let b=n?i:0;if(n)for(let k=from;k<=i;k++){const c=a.slice(k,i);if(!c.length||(c.length===1?c[0]!=='NG':ON.has(c.join(' ')))){b=k;break}}if(v.length>1&&a[i].slice(-1)>0)at[b]=a[i].slice(-1)==='1'?'ˈ':'ˌ'});
  return a.map((x,i)=>{const k=x.replace(/\d/,'');return(at[i]||'')+(IK[k]||(x.endsWith('0')&&I0[k])||IV[k])}).join('')}
-let dic=null,dl=null;const loadDic=()=>dl??=import('https://cdn.jsdelivr.net/npm/cmu-pronouncing-dictionary@3.0.0/index.js').then(m=>dic=m.dictionary).catch(()=>{dl=null});
+let dic=null,dl=null;const loadDic=()=>dl??=fetch('cmu.json').then(q=>{if(!q.ok)throw 0;return q.json()}).catch(()=>import('https://cdn.jsdelivr.net/npm/cmu-pronouncing-dictionary@3.0.0/index.js').then(m=>m.dictionary)).then(d=>dic=d).catch(()=>{dl=null});
 const seen=(()=>{try{return JSON.parse(localStorage.getItem('mamtu.ipa'))||{}}catch{return{}}})();
 function ipaOf(t){const k=t.toLowerCase().replace(/’/g,"'").replace(/\(.*?\)/g,'').trim();if(seen[k])return seen[k];if(!dic||!k||/[\/;]/.test(k))return'';const get=w=>Object.hasOwn(dic,w)?toIpa(dic[w]):null;
  const w=k.split(/\s+/).map(x=>x.replace(/[.,!?]/g,'')).filter(Boolean),o=get(k)||(()=>{const p=w.map(x=>get(x)||(x.includes('-')?(z=>z.every(Boolean)?z.join(''):null)(x.split('-').map(get)):null));return p.length&&p.every(Boolean)?p.join(' '):''})();
@@ -311,17 +311,17 @@ function plain(t){t=t.replace(/<!--[\s\S]*?-->|<ref[\s\S]*?(<\/ref>|\/>)/g,'');f
 function wikDef(x){const m=x.match(/(\{\{-eng-\}\}|==\s*(?:\{\{langname\|en\}\}|Tiếng Anh)\s*==)([\s\S]*?)(?=\n\{\{-(?:[a-z]{3}|[a-z]{2})-\}\}(?!\s*\n'''|\s*\n#)|\n==[^=]|$)/i);if(!m)return{};
  const D=m[2].split('\n').filter(l=>/^#[^:*#]/.test(l)).map(l=>l.slice(1));const form=D[0]?.match(/\{\{[^{}|]*(?:of|form|quá khứ|số nhiều)[^{}|]*\|(?:en\|)?(?:\[\[)?([a-z' -]+)/i);
  const good=D.filter(l=>!/\{\{term\|[^}]*(cổ|hiếm|lóng|tục)/i.test(l)).map(plain).filter(t=>/\p{L}/u.test(t));
- const cut=t=>{const p=t.replace(/[.…]+$/,'').split(/\s*[;,.]\s*/).filter(Boolean),o=[];for(const y of p){if(o.length&&(o.length>1||(o.join('; ')+y).length>46))break;o.push(y)}const q=o.join('; ');return q.charAt(0).toLowerCase()+q.slice(1)};
+ const cut=t=>{const p=t.replace(/[.…]+$/,'').split(/\s*[;,.]\s*/).filter(y=>y&&!/\s(vì|của|cho|với|bằng|ở|từ|về|đến|để|như|là|hoặc|và)$/i.test(y)),o=[],W=y=>y.split(' ').length,b=p.findIndex(y=>W(y)<=2);if(b>0&&W(p[0])>=4)p.unshift(...p.splice(b,1));for(const y of p){if(o.length&&(o.length>1||(o.join('; ')+y).length>46))break;o.push(y)}const q=o.join('; ');return q.charAt(0).toLowerCase()+q.slice(1)};
  return{base:form&&form[1].trim(),def:good.length?cut(good[0]):''}}
 async function wikMany(W){const o={};for(let i=0;i<W.length;i+=20){const d=await wiki('vi.wiktionary.org',{prop:'revisions',rvprop:'content',rvslots:'main',redirects:'1',titles:W.slice(i,i+20).join('|')}),back={};for(const z of[...(d.query?.normalized||[]),...(d.query?.redirects||[])])back[z.to]=back[z.from]||z.from;for(const p of d.query?.pages||[]){const c=p.revisions?.[0]?.slots?.main?.content;if(c)o[back[p.title]||p.title]=wikDef(c)}}return o}
 async function memo(w){const d=await api('https://api.mymemory.translated.net/get',{q:w,langpair:'en|vi'});if(d.quotaFinished||+d.responseStatus===429)throw{code:'web_quota'};
  const M=(d.matches||[]).filter(m=>norm(m.segment||'')===norm(w)&&norm(m.translation||'')!==norm(w)&&m.translation.length<=Math.max(60,w.length*3)).map(m=>({t:plain(esc(m.translation).replace(/&[#\w]+;/g,' ')),q:(isV(m.translation)?100:0)+(m['created-by']==='MT!'?40:0)+(+m.quality||0)/4}));M.sort((a,b)=>b.q-a.q);const t=M[0]?.t||'';return t&&t.charAt(0).toLowerCase()+t.slice(1).replace(/[.]+$/,'')}
-const seenT=ls('tr')||{};
+const seenT=ls('tr2')||{};
 async function webTr(W){const K=W.map(w=>w.toLowerCase().replace(/[|#<>\[\]{}]/g,' ').replace(/’/g,"'").trim()),todo=[...new Set(K.filter(k=>k&&!seenT[k]))];let bad=null,D={},B={};
  try{D=await wikMany(todo);const b=[...new Set(todo.map(k=>D[k]?.base).filter(Boolean))];if(b.length)B=await wikMany(b)}catch(e){bad=e}
  const rest=[];for(const k of todo){const d=D[k];if(d?.def&&!d.base)seenT[k]=d.def;else rest.push(k)}
- const work=async()=>{for(let k;(k=rest.shift());){let t='';if(bad?.code!=='web_quota')try{t=await memo(k)}catch(e){bad=e}t=t||D[k]?.def||B[D[k]?.base]?.def;if(t)seenT[k]=t}};await Promise.all([work(),work(),work()]);
- ls('tr',seenT);const o=K.map((k,i)=>({i,vi:seenT[k]||''}));if(bad&&o.every(x=>!x.vi))throw bad;return o}
+ const work=async()=>{for(let k;(k=rest.shift());){let t=B[D[k]?.base]?.def||'';if(!t&&bad?.code!=='web_quota')try{t=await memo(k)}catch(e){bad=e}t=t||D[k]?.def;if(t)seenT[k]=t}};await Promise.all([work(),work(),work()]);
+ ls('tr2',seenT);const o=K.map((k,i)=>({i,vi:seenT[k]||''}));if(bad&&o.every(x=>!x.vi))throw bad;return o}
 /* photos */
 const NSFW=/nud|naked|sex|erot|porn|genital|penis|vulva|vagina|breast|topless|corpse|cadaver|autopsy|ejaculat|masturbat|fetish|bdsm/i;
 const strip=t=>new DOMParser().parseFromString(String(t||''),'text/html').body.textContent.replace(/\s+/g,' ').trim();
@@ -331,7 +331,7 @@ async function fileInfo(F){const o={};for(let i=0;i<F.length;i+=20){const d=awai
 const LEAD={prop:'pageimages|pageprops',ppprop:'disambiguation',piprop:'name',pilicense:'free',pilimit:'max'};
 async function webPics(W){const K=W.map(w=>w.replace(/[|#<>\[\]{}]/g,' ').trim()),N={};const d=await wiki('en.wikipedia.org',{...LEAD,redirects:'1',titles:[...new Set(K)].join('|')}),to={};for(const z of[...(d.query?.normalized||[]),...(d.query?.redirects||[])])to[z.from]=z.to;const pg={};for(const p of d.query?.pages||[])if(p.pageimage&&!('disambiguation'in(p.pageprops||{})))pg[p.title]=p.pageimage;
  for(const k of K){let t=k;for(let i=0;i<3&&to[t];i++)t=to[t];if(pg[t])N[k]=pg[t]}
- for(const k of new Set(K))if(!N[k]){const e=await wiki('en.wikipedia.org',{...LEAD,generator:'search',gsrsearch:k,gsrlimit:'6'}),a=k.toLowerCase().slice(0,Math.max(4,Math.min(6,k.length-1)));const h=(e.query?.pages||[]).sort((x,y)=>x.index-y.index).find(p=>p.pageimage&&!('disambiguation'in(p.pageprops||{}))&&p.title.toLowerCase().split(/[ -]/).some(y=>y.startsWith(a)));if(h)N[k]=h.pageimage}
+ for(const k of new Set(K))if(!N[k]){const e=await wiki('en.wikipedia.org',{...LEAD,generator:'search',gsrsearch:k,gsrlimit:'6'}),a=k.toLowerCase().slice(0,Math.max(4,Math.min(6,k.length-1)));const h=(e.query?.pages||[]).sort((x,y)=>x.index-y.index).find(p=>p.pageimage&&!('disambiguation'in(p.pageprops||{}))&&p.title.toLowerCase().startsWith(a)&&p.title.split(' ').length<=k.split(' ').length);if(h)N[k]=h.pageimage}
  const I=await fileInfo([...new Set(Object.values(N))]);return K.map(k=>N[k]&&I[N[k].replace(/_/g,' ')]||null)}
 async function findPics(q){const d=await wiki('commons.wikimedia.org',{...INFO,generator:'search',gsrsearch:q+' filetype:bitmap',gsrnamespace:'6',gsrlimit:'24'});return(d.query?.pages||[]).sort((a,b)=>a.index-b.index).map(shot).filter(Boolean).slice(0,12)}
 const setW=(c,w)=>{c.w=w;delete c.i;delete c.g;delete c.u;paint(c)};
@@ -501,6 +501,8 @@ document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target
  if(view.n==='learn'&&st.q[0]&&!st.typ&&!st.ans&&st.o?.[e.key-1])reply(st.o[e.key-1])});
 document.addEventListener('change',e=>{const t=e.target;if(t.id==='odir'||t.id==='ovoice'){ls('opt',{...set(),[t.id==='odir'?'dir':'voice']:t.id==='odir'?t.value:+t.value})}if(t.id==='autotr'){ls('opt',{...set(),tr:t.checked?1:0});autoTr()}if(t.id==='autodr'){ls('opt',{...set(),dr:t.checked?1:0});autoDraw()}if(t.dataset.k){const c=draft.cards[t.dataset.e];if(c&&t.dataset.k!=='p'){mine4.add(c.id);setTimeout(autoTr,400)}}if(t.dataset.cheer!==undefined){ls('opt',{...set(),cheer:t.value});if(t.value!=='0')cheer(0)}if(t.id==='imode'){impMode=t.value;preview()}if(t.id==='ifile'&&t.files.length)takeFiles([...t.files]);else if(t.type==='file'&&t.files[0])photo(+t.dataset.f,t.files[0])});
 for(const n of['dragover','dragleave','drop'])document.addEventListener(n,e=>{const z=$('#imp');if(!z||!e.dataTransfer?.types.includes('Files'))return;e.preventDefault();z.classList.toggle('over',n==='dragover');if(n==='drop')takeFiles([...e.dataTransfer.files])});
+// a web photo that does not load: try once more, then drop a suggestion or hide the picture
+document.addEventListener('error',e=>{const m=e.target;if(m.tagName!=='IMG'||!WIMG.test(m.src))return;if(!m.dataset.again){m.dataset.again=1;const u=m.src;setTimeout(()=>{m.src='';m.src=u},1500+Math.random()*2500);return}const b=m.closest('[data-pic]'),c=b&&draft?.cards[b.dataset.pic];if(c?.wa){delete c.w;delete c.wa;noDr.set(c.id,c.a.trim());paint(c)}else if(m.closest('[data-w]'))m.closest('[data-w]').remove();else m.style.display='none'},true);
 let sw=null;document.addEventListener('touchstart',e=>{const t=e.touches[0];sw=e.target.closest('.flip')&&{x:t.clientX,y:t.clientY}},{passive:true});
 document.addEventListener('touchend',e=>{if(!sw)return;const t=e.changedTouches[0],x=t.clientX-sw.x,y=t.clientY-sw.y;sw=null;if(Math.abs(x)>60&&Math.abs(x)>2*Math.abs(y)){e.preventDefault();mark(x>0?1:0)}},{passive:false});
 addEventListener('hashchange',route);
