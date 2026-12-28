@@ -16,25 +16,49 @@
     "id": "r02",
     "a": "extreme weather",
     "b": "thời tiết cực đoan",
-    "p": "ekˈstriːm ˈweðər"
+    "p": "ekˈstriːm ˈweðər",
+    "w": {
+     "t": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/A_tornado_near_Anadarko%2C_Oklahoma%2C_on_May_3%2C_1999.jpg/500px-A_tornado_near_Anadarko%2C_Oklahoma%2C_on_May_3%2C_1999.jpg",
+     "l": "https://commons.wikimedia.org/wiki/File:A_tornado_near_Anadarko,_Oklahoma,_on_May_3,_1999.jpg",
+     "by": "Daphne Zaras",
+     "lic": "Public domain"
+    }
    },
    {
     "id": "r03",
     "a": "volatility",
     "b": "sự biến động",
-    "p": "ˌvɑːləˈtɪləti"
+    "p": "ˌvɑːləˈtɪləti",
+    "w": {
+     "t": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/VIX.png/500px-VIX.png",
+     "l": "https://commons.wikimedia.org/wiki/File:VIX.png",
+     "by": "Jashuah",
+     "lic": "CC BY-SA 3.0"
+    }
    },
    {
     "id": "r04",
     "a": "markets",
     "b": "thị trường",
-    "p": "ˈmɑːrkəts"
+    "p": "ˈmɑːrkəts",
+    "w": {
+     "t": "https://upload.wikimedia.org/wikipedia/commons/5/57/The_Moorish_Bazaar.jpg",
+     "l": "https://commons.wikimedia.org/wiki/File:The_Moorish_Bazaar.jpg",
+     "by": "Rudolf Ernst",
+     "lic": "Public domain"
+    }
    },
    {
     "id": "r05",
     "a": "adverse environments",
     "b": "môi trường khắc nghiệt; bất lợi",
-    "p": "ædˈvɜːrs ɪnˈvaɪrənmənts"
+    "p": "ædˈvɜːrs ɪnˈvaɪrənmənts",
+    "w": {
+     "t": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Rub_al_Khali_002.JPG/500px-Rub_al_Khali_002.JPG",
+     "l": "https://commons.wikimedia.org/wiki/File:Rub_al_Khali_002.JPG",
+     "by": "Nepenthes",
+     "lic": "CC BY-SA 3.0"
+    }
    },
    {
     "id": "r06",
@@ -64,7 +88,13 @@
     "id": "r10",
     "a": "state",
     "b": "chính phủ",
-    "p": "steɪt"
+    "p": "steɪt",
+    "w": {
+     "t": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg/500px-Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+     "l": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+     "by": "ThatsTheBoss",
+     "lic": "CC0"
+    }
    },
    {
     "id": "r11",
@@ -76,7 +106,13 @@
     "id": "r12",
     "a": "stock",
     "b": "lượng hàng dự trữ",
-    "p": "stɑːk"
+    "p": "stɑːk",
+    "w": {
+     "t": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg/500px-Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg",
+     "l": "https://commons.wikimedia.org/wiki/File:Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg",
+     "by": "Tomwsulcer",
+     "lic": "CC0"
+    }
    },
    {
     "id": "r13",
@@ -88,7 +124,13 @@
     "id": "r14",
     "a": "wild swing",
     "b": "biến động mạnh",
-    "p": "waɪld swɪŋ"
+    "p": "waɪld swɪŋ",
+    "w": {
+     "t": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Luna_Park_Melbourne_scenic_railway.jpg/500px-Luna_Park_Melbourne_scenic_railway.jpg",
+     "l": "https://commons.wikimedia.org/wiki/File:Luna_Park_Melbourne_scenic_railway.jpg",
+     "by": "Stevage",
+     "lic": "CC BY-SA 2.5"
+    }
    },
    {
     "id": "r15",
@@ -100,7 +142,13 @@
     "id": "r16",
     "a": "uncertainty",
     "b": "bất ổn",
-    "p": "ənˈsɜːrtənti"
+    "p": "ənˈsɜːrtənti",
+    "w": {
+     "t": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Blank_Fork.png/500px-Blank_Fork.png",
+     "l": "https://commons.wikimedia.org/wiki/File:Blank_Fork.png",
+     "by": "United States Department of Agriculture",
+     "lic": "Public domain"
+    }
    },
    {
     "id": "r17",
@@ -112,7 +160,13 @@
     "id": "r18",
     "a": "poverty",
     "b": "nghèo đói",
-    "p": "ˈpɑːvərti"
+    "p": "ˈpɑːvərti",
+    "w": {
+     "t": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Barrio_de_Caracas.jpg/500px-Barrio_de_Caracas.jpg",
+     "l": "https://commons.wikimedia.org/wiki/File:Barrio_de_Caracas.jpg",
+     "by": "Wilfredo Rodríguez (Wilfredor)",
+     "lic": "CC0"
+    }
    },
    {
     "id": "r19",
@@ -136,7 +190,13 @@
     "id": "r22",
     "a": "commodity",
     "b": "hàng hóa",
-    "p": "kəˈmɑːdəti"
+    "p": "kəˈmɑːdəti",
+    "w": {
+     "t": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Roasted_coffee_beans.jpg/500px-Roasted_coffee_beans.jpg",
+     "l": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg",
+     "by": "MarkSweep",
+     "lic": "Public domain"
+    }
    },
    {
     "id": "r23",
@@ -184,7 +244,13 @@
     "id": "r30",
     "a": "crop",
     "b": "cây trồng",
-    "p": "krɑːp"
+    "p": "krɑːp",
+    "w": {
+     "t": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Orange-tree-1117423.jpg/500px-Orange-tree-1117423.jpg",
+     "l": "https://commons.wikimedia.org/wiki/File:Orange-tree-1117423.jpg",
+     "by": "Hans Braxmeier",
+     "lic": "CC0"
+    }
    },
    {
     "id": "r31",
@@ -202,7 +268,13 @@
     "id": "r33",
     "a": "peasant",
     "b": "nông dân",
-    "p": "ˈpezənt"
+    "p": "ˈpezənt",
+    "w": {
+     "t": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Pana_Banaue_Rice_Terraces_%28Cropped%29.jpg/500px-Pana_Banaue_Rice_Terraces_%28Cropped%29.jpg",
+     "l": "https://commons.wikimedia.org/wiki/File:Pana_Banaue_Rice_Terraces_(Cropped).jpg",
+     "by": "Ori~",
+     "lic": "CC BY-SA 3.0"
+    }
    },
    {
     "id": "r34",
