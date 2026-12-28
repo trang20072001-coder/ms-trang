@@ -151,6 +151,8 @@ nav button{display:grid;grid-template-columns:46px minmax(0,1fr);gap:11px;align-
 #fin{border:0;border-radius:26px;background:var(--card);color:var(--ink);text-align:center;padding:26px 24px;width:min(400px,calc(100% - 32px));box-shadow:0 20px 60px #0004}#fin::backdrop{background:light-dark(#a3476a59,#000a)}
 #fin>svg{width:150px;height:155px;overflow:visible;animation:hop .7s ease-out 5}#fin h2{font:600 28px/1.2 "Playfair Display",Georgia,serif;color:var(--blue);margin:8px 0 6px}#fin p{margin:0 0 4px}#fin .acts{justify-content:center}
 .coach>svg{cursor:pointer}
+#keys{display:none;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mut);margin:0 0 14px}@media(hover:hover) and (pointer:fine){#keys{display:flex}}
+kbd{font:600 13px/1 Nunito,Arial,sans-serif;background:var(--card);border:1px solid var(--rule);border-bottom-width:3px;border-radius:6px;padding:3px 7px;color:var(--blue)}
 @media(max-width:560px){#joy{padding:14px 16px}.jb{margin-left:0;width:100%}.jb .btn:first-child{flex:1}.week{flex:1 1 100%;order:3}.jb{order:4}#days{justify-content:space-between}}
 </style>
 <section id="joy" aria-label="Tiến bộ của bạn"><div class="jr"><svg id="pot" viewBox="0 0 62 72" aria-hidden="true"></svg><div class="goal"><b id="gt"></b><i id="gb"></i><span id="gs"></span></div><div class="week"><b id="st"></b><div id="days"></div></div><div class="jb"><button class="btn" id="bmed" type="button" aria-expanded="false" aria-controls="med"></button><button class="btn" id="snd" type="button" aria-label="Âm thanh" title="Âm thanh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9Z"/><path class="on" d="M16.500 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/><path class="off" d="m17 9.500 5 5m0-5-5 5"/></svg></button></div></div>
@@ -196,6 +198,7 @@ nav button{display:grid;grid-template-columns:46px minmax(0,1fr);gap:11px;align-
 </div><div id="msg" role="status"></div></div>
 <div id="level" role="group" aria-label="Mức độ"></div>
 <div class="coach" id="gau"><svg viewBox="0 0 120 124" aria-hidden="true"><path d="M22 124c0-30 76-30 76 0Z" fill="#d9ad93"/><path d="M32 96q28 16 56 0l3 9q-31 17-62 0Z" fill="#ee9fb6"/><g class="hd"><circle cx="30" cy="30" r="15" fill="#c4937a"/><circle cx="90" cy="30" r="15" fill="#c4937a"/><circle cx="30" cy="31" r="8" fill="#f4bccb"/><circle cx="90" cy="31" r="8" fill="#f4bccb"/><ellipse cx="60" cy="59" rx="45" ry="38" fill="#d9ad93"/><path d="M17 70c8 34 78 34 86 0-14 20-72 20-86 0Z" fill="#c99a80" opacity=".55"/><ellipse cx="46" cy="36" rx="17" ry="8" fill="#e8c5b0" opacity=".7" transform="rotate(-18 46 36)"/><ellipse cx="60" cy="74" rx="18" ry="13" fill="#fdefe6"/><ellipse cx="60" cy="67" rx="5.5" ry="4" fill="#6b443d"/><path d="M60 70v4c-2 5-8 5-10 1M60 74c2 5 8 5 10 1" fill="none" stroke="#6b443d" stroke-width="2.2" stroke-linecap="round"/><path class="e1" d="M54 76c2 9 10 9 12 0Z" fill="#c9566f"/><ellipse cx="29" cy="70" rx="7.5" ry="5" fill="#f59db4" opacity=".75"/><ellipse cx="91" cy="70" rx="7.5" ry="5" fill="#f59db4" opacity=".75"/><g class="e0"><g class="bl"><circle cx="42" cy="57" r="5" fill="#4b302b"/><circle cx="78" cy="57" r="5" fill="#4b302b"/><circle cx="43.8" cy="55" r="1.7" fill="#fff"/><circle cx="79.8" cy="55" r="1.7" fill="#fff"/></g></g><path class="e1" d="M36 59q6-9 12 0M72 59q6-9 12 0" fill="none" stroke="#4b302b" stroke-width="3" stroke-linecap="round"/><use href="#fl" transform="translate(88 20) rotate(10) scale(0.5)"/></g></svg><p id="lnote" role="status"></p></div>
+<p id="keys"></p>
 <div id="text" lang="en"></div>
 </div>
 <div id="read" hidden>
@@ -1104,7 +1107,7 @@ function render(){
     let out='',at=0,i=p.from;
     for(const m of p.t.matchAll(RE())){
       if(!opts(m[1]).length)continue;const w=opts(m[1])[0],h=lv===4?'':(m[2]||'').trim();out+=esc(p.t.slice(at,m.index));
-      out+=p.on.has(i)?`<input id="o-${i}" data-i="${i}" ${w.length>18?'data-long':''} aria-label="Chỗ trống${h?': '+esc(h):''}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">`+(h?` <span class="hint" lang="vi">${esc(h)}</span>`:''):esc(w);
+      out+=p.on.has(i)?`<input id="o-${i}" data-i="${i}" ${w.length>18?'data-long':''} aria-label="Chỗ trống${h?': '+esc(h):''}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">`+(h?` <span class="hint" lang="vi">${esc(h)}</span>`:''):esc(w);
       at=m.index+m[0].length;i++;
     }
     const on=[...p.on].sort((a,b)=>a-b);if(on.length)groups.push(on);
@@ -1172,7 +1175,29 @@ $('books').onclick=e=>{const b=e.target.closest('button');if(b){book=+b.dataset.
 $('nav').onclick=e=>{const b=e.target.closest('button');if(b)open(b.dataset.id)};
 $('text').addEventListener('focusin',e=>{if(e.target.dataset.i){now=+e.target.dataset.i;aim()}});
 $('text').addEventListener('input',e=>{e.target.classList.remove('ok','bad');save(+e.target.dataset.i,e.target.value)});
-$('text').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset.i&&!e.isComposing){e.preventDefault();const b=boxes();b[b.indexOf(e.target)+1]?.focus()}});
+// Phím tắt khi làm bài.
+const goBox=b=>{if(b){b.focus();b.select()}};
+const enterCheck=el=>{
+  const bs=boxes();if(bs.length&&bs.every(b=>b.classList.contains('ok'))){$('msg').querySelector('button')?.click();return}
+  $('check').click();
+  const at=bs.indexOf(el);if(el&&el.classList.contains('bad')){goBox(el);return}
+  goBox(bs.find((b,i)=>i>at&&!b.value.trim())||bs.find(b=>!b.value.trim())||bs.find(b=>b.classList.contains('bad')));
+};
+const moveLv=d=>{const k=lv+d;if(k<0||k>=LV.length){$('lnote').textContent=d>0?'Bạn đang ở mức khó nhất rồi.':'Bạn đang ở mức dễ nhất rồi.';return}
+  lv=k;put('muc',lv);render();play('tap');(boxes().find(b=>!b.value.trim())||boxes()[0])?.focus()};
+document.addEventListener('keydown',e=>{
+  if(e.isComposing||e.keyCode===229||$('do').hidden||$('view').hidden||$('fin').open)return;
+  const t=e.target,inBox=!!t.dataset?.i&&t.tagName==='INPUT',bs=boxes(),at=inBox?bs.indexOf(t):-1;
+  if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();if(!e.repeat)moveLv(e.shiftKey?-1:1);return}
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  if(e.key==='Enter'&&(inBox||t===document.body)){e.preventDefault();if(!e.repeat)enterCheck(inBox?t:null);return}
+  if(!inBox)return;
+  const end=t.selectionStart===t.value.length&&t.selectionEnd===t.value.length,start=t.selectionEnd===0;
+  const d=e.key==='Tab'?(e.shiftKey?-1:1):e.key==='ArrowDown'||(e.key==='ArrowRight'&&end&&!e.shiftKey)?1:e.key==='ArrowUp'||(e.key==='ArrowLeft'&&start&&!e.shiftKey)?-1:0;
+  // Ở ô đầu hoặc ô cuối, Tab vẫn ra khỏi bài như bình thường.
+  if(d&&bs[at+d]){e.preventDefault();goBox(bs[at+d])}
+});
+{const c=/Mac|iPhone|iPad/.test(navigator.platform)?'Cmd':'Ctrl';$('keys').innerHTML=[['Tab','ô tiếp theo'],['Shift + Tab','ô trước'],['Enter','kiểm tra'],[c+' + Enter','lên mức khó hơn'],[c+' + Shift + Enter','về mức dễ hơn']].map(k=>`<span><kbd>${k[0]}</kbd> ${k[1]}</span>`).join('')}
 $('text').addEventListener('mousedown',e=>{if(e.target.closest('.bank'))e.preventDefault()});
 $('text').addEventListener('click',e=>{
   const c=e.target.closest('.bank button');if(!c)return;hideKey();
