@@ -5684,7 +5684,8 @@
     "study4",
     "score",
     "onthi",
-    "trang"
+    "trang",
+    "catho"
    ],
    "q": [
     "Describe a time when you changed your mind about something that mattered.\nYou should say:\n– what you used to think\n– what made you change\n– what you think now\nand explain how you feel about the change."
@@ -5736,7 +5737,8 @@
     "study4",
     "score",
     "onthi",
-    "trang"
+    "trang",
+    "catho"
    ],
    "q": [
     "Why is it hard to admit being wrong?",
@@ -6170,7 +6172,8 @@
     "onthi",
     "catho",
     "trang",
-    "vega27"
+    "vega27",
+    "vega"
    ],
    "q": [
     "Describe something you saved up to buy.\nYou should say:\n– what you wanted\n– how you saved the money\n– how long it took\nand explain how you felt when you got it."
@@ -6222,7 +6225,8 @@
     "onthi",
     "catho",
     "trang",
-    "vega27"
+    "vega27",
+    "vega"
    ],
    "q": [
     "Why do some people find it hard to save?",
@@ -7044,7 +7048,8 @@
    "first": "2026-12-27",
    "last": "2026-12-28",
    "src": [
-    "actual"
+    "actual",
+    "catho"
    ],
    "q": [
     "Describe a book that you found exciting.\nYou should say:\n– what the book is about\n– when you read it\n– how you found it\nand explain why it was exciting."
@@ -7090,7 +7095,8 @@
    "first": "2026-12-27",
    "last": "2026-12-28",
    "src": [
-    "actual"
+    "actual",
+    "catho"
    ],
    "q": [
     "Are people reading less than before?",
@@ -8992,7 +8998,8 @@
     "onthi",
     "ece",
     "trang",
-    "vega27"
+    "vega27",
+    "catho"
    ],
    "q": [
     "Describe a person who is well known in your area.\nYou should say:\n– who the person is\n– what they do\n– how people know them\nand explain what you think of them."
@@ -9044,7 +9051,8 @@
     "onthi",
     "ece",
     "trang",
-    "vega27"
+    "vega27",
+    "catho"
    ],
    "q": [
     "Why do some people want to be famous?",
@@ -9368,7 +9376,8 @@
     "ielts9",
     "score",
     "trang",
-    "vega27"
+    "vega27",
+    "catho"
    ],
    "q": [
     "Describe a gift you would like to buy for a friend.\nYou should say:\n– who the friend is\n– what you would buy\n– where you would get it\nand explain why you would choose it."
@@ -9418,7 +9427,8 @@
     "ielts9",
     "score",
     "trang",
-    "vega27"
+    "vega27",
+    "catho"
    ],
    "q": [
     "Is it difficult to choose a good gift?",
@@ -9643,7 +9653,8 @@
     "vega",
     "ece",
     "trang",
-    "vega27"
+    "vega27",
+    "catho"
    ],
    "q": [
     "Describe a person you met just once and would like to know better.\nYou should say:\n– who the person was\n– where you met\n– what you talked about\nand explain why you want to know more about them."
@@ -9697,7 +9708,8 @@
     "vega",
     "ece",
     "trang",
-    "vega27"
+    "vega27",
+    "catho"
    ],
    "q": [
     "How important are first impressions?",
@@ -9742,7 +9754,8 @@
     "ielts9",
     "score",
     "trang",
-    "vega27"
+    "vega27",
+    "catho"
    ],
    "q": [
     "Describe a course that left a strong impression on you.\nYou should say:\n– what the course was\n– where you took it\n– what you learned\nand explain why it impressed you."
@@ -9792,7 +9805,8 @@
     "ielts9",
     "score",
     "trang",
-    "vega27"
+    "vega27",
+    "catho"
    ],
    "q": [
     "Why do some people remember things better than others?",
@@ -10822,6 +10836,98 @@
     "read health article"
    ],
    "id": "aahealtharticleyoureadp3",
+   "part": 3,
+   "q": [
+    "Why do people have different opinions about things like this?",
+    "How has technology affected this?",
+    "Will this be more or less important in the future?"
+   ]
+  },
+  {
+   "topic": "A challenging technological problem you faced",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "onthi",
+    "trang"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "problem challeng technological"
+   ],
+   "id": "aachallengingtechnologicalproblemyouf",
+   "part": 2,
+   "q": [
+    "Describe a challenging technological problem you faced.\nYou should say:\n– what it is\n– how you first came across it\n– how it is part of your life\nand explain why it matters to you."
+   ]
+  },
+  {
+   "topic": "A challenging technological problem you faced",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "onthi",
+    "trang"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "problem challeng technological"
+   ],
+   "id": "aachallengingtechnologicalproblemyoufp3",
+   "part": 3,
+   "q": [
+    "Why do people have different opinions about things like this?",
+    "How has technology affected this?",
+    "Will this be more or less important in the future?"
+   ]
+  },
+  {
+   "topic": "A piece of technology you find difficult to use",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "ladder",
+    "vega27"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "piece difficult technology"
+   ],
+   "id": "aapieceoftechnologyyoufinddifficultto",
+   "part": 2,
+   "q": [
+    "Describe a piece of technology you find difficult to use.\nYou should say:\n– what it is\n– how you first came across it\n– how it is part of your life\nand explain why it matters to you."
+   ]
+  },
+  {
+   "topic": "A piece of technology you find difficult to use",
+   "vi": "Đề mới được thêm tự động",
+   "status": "reported",
+   "season": "",
+   "first": "2026-12-28",
+   "last": "2026-12-28",
+   "src": [
+    "ladder",
+    "vega27"
+   ],
+   "samples": {},
+   "auto": true,
+   "k": [
+    "piece difficult technology"
+   ],
+   "id": "aapieceoftechnologyyoufinddifficulttop3",
    "part": 3,
    "q": [
     "Why do people have different opinions about things like this?",
