@@ -39,14 +39,18 @@ def text_lines(t):
     return [x for x in (re.sub(r"\s+", " ", l).strip() for l in t.split("\n")) if 3 < len(x) < 200]
 
 
-def hit(topic, ls):
-    keys = [k.lower().split() for k in topic["k"]]
+SAME = {"movie": "film", "email": "message", "organized": "organised", "holiday": "trip", "travelled": "trip", "favorite": "favourite", "natural": "nature"}
+
+
+def hit(topic, ls, more=False):
+    # more: thêm khóa "m", chỉ dùng để nhận ra đề mới có trùng đề đã có hay không
+    keys = [k.lower().split() for k in topic["k"] + (topic.get("m", []) if more else [])]
     top = 60 if topic["part"] == 1 else 160
     return any(len(l) <= top and any(all(re.search(r"\b" + re.escape(w), l.lower()) for w in k) for k in keys) for l in ls)
 
 
 def words(s):
-    return {re.sub(r"(ing|ed|es|s)$", "", w) for w in re.findall(r"[a-z]+", s.lower()) if w not in STOP}
+    return {re.sub(r"(ing|ed|es|s)$", "", w) for w in (SAME.get(x, x) for x in re.findall(r"[a-z]+", s.lower())) if w not in STOP}
 
 
 def cues(ls):
@@ -101,7 +105,7 @@ def update(d, pages):
     for sid, ls in pages.items():
         for c in dict.fromkeys(cues(ls)):
             w = words(c)
-            if any(len(w & k) / len(w) >= 0.6 for k in known) or any(hit(t, [c.lower()]) for t in p2):
+            if any(len(w & k) / len(w) >= 0.6 for k in known) or any(hit(t, [c.lower()], True) for t in p2):
                 continue
             for g in groups:
                 if len(w & g["w"]) / len(w | g["w"]) >= 0.6:

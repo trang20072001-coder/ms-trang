@@ -737,6 +737,10 @@
    },
    "k": [
     "tidy"
+   ],
+   "m": [
+    "tidiness",
+    "neat"
    ]
   },
   {
@@ -1083,6 +1087,10 @@
    },
    "k": [
     "river lake"
+   ],
+   "m": [
+    "river",
+    "lake"
    ]
   },
   {
@@ -1176,6 +1184,9 @@
    },
    "k": [
     "food special occasion"
+   ],
+   "m": [
+    "food special"
    ]
   },
   {
@@ -1472,6 +1483,12 @@
    "k": [
     "film like",
     "movie disappointed"
+   ],
+   "m": [
+    "least favourite movie",
+    "least favourite film",
+    "movie disappoint",
+    "film disappoint"
    ]
   },
   {
@@ -1678,6 +1695,10 @@
    "k": [
     "taught you",
     "skill child"
+   ],
+   "m": [
+    "taught you",
+    "new skill child"
    ]
   },
   {
@@ -1891,6 +1912,10 @@
    },
    "k": [
     "fruit vegetable"
+   ],
+   "m": [
+    "vegetable",
+    "fruit"
    ]
   },
   {
@@ -2049,6 +2074,9 @@
    },
    "k": [
     "morning routine"
+   ],
+   "m": [
+    "morning"
    ]
   },
   {
@@ -2286,6 +2314,9 @@
    "k": [
     "letter",
     "handwrit"
+   ],
+   "m": [
+    "paper"
    ]
   },
   {
@@ -2669,14 +2700,14 @@
      ]
     },
     "2": {
-     "bai": "I have, and it was a lesson in reading the small print. They looked flawless on the screen, but they turned out to be a size too small and a completely different shade. Returning them was such a palaver that I vowed never again. I'll browse online, but I buy in person.",
+     "bai": "I have, and it was a lesson in reading the small print. They looked flawless on the screen, but they turned out to be a size too small and a completely different shade. Returning them was such a hassle that I vowed never again. I'll browse online, but I buy in person.",
      "tu": [
       {
        "en": "read the small print",
        "vi": "đọc kỹ điều khoản"
       },
       {
-       "en": "such a palaver",
+       "en": "such a hassle",
        "vi": "phiền phức quá trời"
       },
       {
@@ -3174,6 +3205,9 @@
    },
    "k": [
     "clothes"
+   ],
+   "m": [
+    "clothing"
    ]
   },
   {
@@ -3502,6 +3536,12 @@
     "live now",
     "your home",
     "accommodation"
+   ],
+   "m": [
+    "home",
+    "house",
+    "area you live",
+    "city you live"
    ]
   },
   {
@@ -3739,6 +3779,9 @@
    },
    "k": [
     "law environment"
+   ],
+   "m": [
+    "new law"
    ]
   },
   {
@@ -3933,6 +3976,9 @@
    },
    "k": [
     "fitness"
+   ],
+   "m": [
+    "fitter"
    ]
   },
   {
@@ -4817,6 +4863,9 @@
    "k": [
     "home visited",
     "would not want to live"
+   ],
+   "m": [
+    "home visit live"
    ]
   },
   {
@@ -5013,6 +5062,10 @@
    },
    "k": [
     "holiday recommend"
+   ],
+   "m": [
+    "travelled recommend",
+    "been recommend"
    ]
   },
   {
@@ -5283,6 +5336,9 @@
    },
    "k": [
     "short trip"
+   ],
+   "m": [
+    "trip often"
    ]
   },
   {
@@ -5467,6 +5523,10 @@
    },
    "k": [
     "story animal"
+   ],
+   "m": [
+    "animal story",
+    "animal character"
    ]
   },
   {
@@ -5855,6 +5915,9 @@
    },
    "k": [
     "not interested in"
+   ],
+   "m": [
+    "talk interested"
    ]
   },
   {
@@ -6337,6 +6400,9 @@
    "k": [
     "in a group",
     "part of a team"
+   ],
+   "m": [
+    "in a team"
    ]
   },
   {
@@ -6433,6 +6499,11 @@
    "k": [
     "wait reply",
     "replied message"
+   ],
+   "m": [
+    "message repl",
+    "message respon",
+    "message received"
    ]
   },
   {
@@ -6628,6 +6699,10 @@
    },
    "k": [
     "waste of time"
+   ],
+   "m": [
+    "wastes your time",
+    "waste time"
    ]
   },
   {
@@ -6813,6 +6888,10 @@
    },
    "k": [
     "ambition"
+   ],
+   "m": [
+    "goal",
+    "dream"
    ]
   },
   {
@@ -7280,6 +7359,11 @@
    },
    "k": [
     "outdoor nature"
+   ],
+   "m": [
+    "nature close",
+    "natural place",
+    "natural enjoy"
    ]
   },
   {
@@ -10155,6 +10239,9 @@
    "k": [
     "organized happy event",
     "organised happy event"
+   ],
+   "m": [
+    "happy event"
    ]
   },
   {
@@ -10378,104 +10465,6 @@
    },
    "k": [
     "traffic jam"
-   ]
-  },
-  {
-   "topic": "A natural place in your city that you enjoy visiting",
-   "vi": "Đề mới được thêm tự động",
-   "status": "reported",
-   "season": "",
-   "first": "2026-12-27",
-   "last": "2026-12-28",
-   "src": [
-    "ielts9",
-    "score",
-    "onthi",
-    "trang",
-    "catho",
-    "ece"
-   ],
-   "samples": {
-    "0": {
-     "bai": "A natural place I love in my city is a lake about ten minutes from my flat. There's a path all the way around it, shaded by enormous old trees. I usually go there early, before the traffic starts. You see people fishing, stretching and walking very small dogs. In spring, the flowers fall onto the water and turn it purple. I've been going there since I was a student, so it holds a lot of memories. I revised for exams on one bench and got some bad news on another. When I need to think, my feet take me there. The city has changed a lot, but the lake hasn't. A few years ago, there were plans to fill part of it in and put up a shopping centre. The backlash was so fierce that the developers were forced to back off. I signed the petition, along with practically everybody I knew. It was a reminder that a place like that isn't a luxury, it's what makes the rest of the city bearable. I only hope that the next generation will fight for it as hard as we did, because I doubt the threat has gone for good.",
-     "tu": [
-      {
-       "en": "the backlash",
-       "vi": "phản ứng dữ dội"
-      },
-      {
-       "en": "back off",
-       "vi": "rút lui"
-      },
-      {
-       "en": "for good",
-       "vi": "mãi mãi"
-      },
-      {
-       "en": "all the way around",
-       "vi": "vòng quanh hết"
-      },
-      {
-       "en": "hold memories",
-       "vi": "chứa nhiều kỷ niệm"
-      }
-     ]
-    }
-   },
-   "auto": true,
-   "k": [
-    "enjoy visit natural"
-   ],
-   "id": "aanaturalplaceinyourcitythatyouenjoyv",
-   "part": 2,
-   "q": [
-    "Describe a natural place in your city that you enjoy visiting.\nYou should say:\n– where it is\n– what it is like there\n– what people do there\nand explain how you feel about it."
-   ]
-  },
-  {
-   "topic": "A natural place in your city that you enjoy visiting",
-   "vi": "Đề mới được thêm tự động",
-   "status": "reported",
-   "season": "",
-   "first": "2026-12-27",
-   "last": "2026-12-28",
-   "src": [
-    "ielts9",
-    "score",
-    "onthi",
-    "trang",
-    "catho",
-    "ece"
-   ],
-   "samples": {
-    "0": {
-     "bai": "Natural beauty helps, of course, but I'd say accessibility and hype matter just as much. A stunning beach that takes three days to reach will never compete with an ordinary one near an airport. One viral photo can put a sleepy village on the map overnight. That isn't always a blessing, because the charm that drew people in is often the first casualty.",
-     "tu": [
-      {
-       "en": "hype",
-       "vi": "sự thổi phồng"
-      },
-      {
-       "en": "put on the map",
-       "vi": "làm nổi tiếng"
-      },
-      {
-       "en": "the first casualty",
-       "vi": "thứ mất đi đầu tiên"
-      }
-     ]
-    }
-   },
-   "auto": true,
-   "k": [
-    "enjoy visit natural"
-   ],
-   "id": "aanaturalplaceinyourcitythatyouenjoyvp3",
-   "part": 3,
-   "q": [
-    "Why do some places attract more visitors than others?",
-    "How have places like this changed over the years?",
-    "Who should look after places like this?"
    ]
   },
   {
@@ -10833,276 +10822,6 @@
     "read health article"
    ],
    "id": "aahealtharticleyoureadp3",
-   "part": 3,
-   "q": [
-    "Why do people have different opinions about things like this?",
-    "How has technology affected this?",
-    "Will this be more or less important in the future?"
-   ]
-  },
-  {
-   "topic": "A place you have travelled to that you would like to recommend to others",
-   "vi": "Đề mới được thêm tự động",
-   "status": "reported",
-   "season": "",
-   "first": "2026-12-28",
-   "last": "2026-12-28",
-   "src": [
-    "onthi",
-    "trang"
-   ],
-   "samples": {
-    "0": {
-     "bai": "A place I've been to and always recommend is Da Lat, a town in the highlands. I went there for a long weekend with my sister last December. It's much cooler than the rest of the country, so we finally wore our winter coats. The hills are covered in pine trees and flower farms. We drank hot soy milk at the night market and walked until our feet hurt. The highlight was a tiny coffee farm, where the owner showed us round himself. I'd recommend it because it feels like a different country. Just avoid public holidays, or you'll spend your trip in a queue. What gives it its edge, I think, is that it doesn't try too hard. There are flashier destinations, with bigger attractions and smarter hotels, but they tend to leave me cold. Here, the pleasure lies in small things, like steam rising off a cup in the morning chill. My sister and I had been drifting apart for a while, and those three days did us the world of good. I'd go back at the drop of a hat, ideally with her.",
-     "tu": [
-      {
-       "en": "give it its edge",
-       "vi": "tạo nên lợi thế riêng"
-      },
-      {
-       "en": "do us the world of good",
-       "vi": "rất tốt cho chúng tôi"
-      },
-      {
-       "en": "at the drop of a hat",
-       "vi": "ngay tức khắc"
-      },
-      {
-       "en": "a long weekend",
-       "vi": "kỳ nghỉ cuối tuần dài"
-      },
-      {
-       "en": "the highlight",
-       "vi": "điểm nhấn"
-      }
-     ]
-    }
-   },
-   "auto": true,
-   "k": [
-    "other travell recommend"
-   ],
-   "id": "aaplaceyouhavetravelledtothatyouwould",
-   "part": 2,
-   "q": [
-    "Describe a place you have travelled to that you would like to recommend to others.\nYou should say:\n– where it is\n– what it is like there\n– what people do there\nand explain how you feel about it."
-   ]
-  },
-  {
-   "topic": "A place you have travelled to that you would like to recommend to others",
-   "vi": "Đề mới được thêm tự động",
-   "status": "reported",
-   "season": "",
-   "first": "2026-12-28",
-   "last": "2026-12-28",
-   "src": [
-    "onthi",
-    "trang"
-   ],
-   "samples": {
-    "0": {
-     "bai": "Natural beauty helps, of course, but I'd say accessibility and hype matter just as much. A stunning beach that takes three days to reach will never compete with an ordinary one near an airport. One viral photo can put a sleepy village on the map overnight. That isn't always a blessing, because the charm that drew people in is often the first casualty.",
-     "tu": [
-      {
-       "en": "hype",
-       "vi": "sự thổi phồng"
-      },
-      {
-       "en": "put on the map",
-       "vi": "làm nổi tiếng"
-      },
-      {
-       "en": "the first casualty",
-       "vi": "thứ mất đi đầu tiên"
-      }
-     ]
-    }
-   },
-   "auto": true,
-   "k": [
-    "other travell recommend"
-   ],
-   "id": "aaplaceyouhavetravelledtothatyouwouldp3",
-   "part": 3,
-   "q": [
-    "Why do some places attract more visitors than others?",
-    "How have places like this changed over the years?",
-    "Who should look after places like this?"
-   ]
-  },
-  {
-   "topic": "A time when you sent a message or an email to someone but received no…",
-   "vi": "Đề mới được thêm tự động",
-   "status": "reported",
-   "season": "",
-   "first": "2026-12-28",
-   "last": "2026-12-28",
-   "src": [
-    "onthi",
-    "trang"
-   ],
-   "samples": {
-    "0": {
-     "bai": "Last year I emailed a writer whose book I'd loved. I didn't really expect an answer, but I hoped for one. I told her how the book had helped me through a difficult winter. A week went by, and then a month, and I slowly forgot about it. I felt a little embarrassed, to tell the truth. Then, seven months later, a long reply arrived. She apologised and said that she reads every message, but answers them by hand. She'd even asked me a question about my own writing. I read it three times on the bus. The wait made it feel more valuable, although I wouldn't recommend it to anxious people. It has made me rethink the way I use email altogether. We fire messages off without a second thought and expect an answer by return. Her reply had clearly been turned over in her mind, and there wasn't a single throwaway sentence in it. I've still got it, tucked inside the cover of her book. I took the best part of a week to answer her question, and I like to think that she'd have approved of the delay.",
-     "tu": [
-      {
-       "en": "fire off",
-       "vi": "bắn đi vội vàng"
-      },
-      {
-       "en": "without a second thought",
-       "vi": "không nghĩ ngợi"
-      },
-      {
-       "en": "turn over in her mind",
-       "vi": "ngẫm đi ngẫm lại"
-      },
-      {
-       "en": "go by",
-       "vi": "trôi qua"
-      },
-      {
-       "en": "to tell the truth",
-       "vi": "nói thật thì"
-      }
-     ]
-    }
-   },
-   "auto": true,
-   "k": [
-    "reply receiv message"
-   ],
-   "id": "aatimewhenyousentamessageoranemailtos",
-   "part": 2,
-   "q": [
-    "Describe a time when you sent a message or an email to someone but received no reply for a long time.\nYou should say:\n– when it happened\n– who was with you\n– what happened\nand explain how you felt about it."
-   ]
-  },
-  {
-   "topic": "A time when you sent a message or an email to someone but received no…",
-   "vi": "Đề mới được thêm tự động",
-   "status": "reported",
-   "season": "",
-   "first": "2026-12-28",
-   "last": "2026-12-28",
-   "src": [
-    "onthi",
-    "trang"
-   ],
-   "samples": {
-    "0": {
-     "bai": "It's largely down to emotion. An event that frightens or delights us gets etched into our memory, while routine days simply blur together. Novelty plays a role as well, which might explain why childhood summers seem to have lasted forever. We also keep certain memories alive by retelling them. Each time, mind you, we embellish them a little without realising it.",
-     "tu": [
-      {
-       "en": "be etched into",
-       "vi": "khắc sâu vào"
-      },
-      {
-       "en": "blur together",
-       "vi": "hòa lẫn vào nhau"
-      },
-      {
-       "en": "embellish",
-       "vi": "thêm thắt"
-      }
-     ]
-    }
-   },
-   "auto": true,
-   "k": [
-    "reply receiv message"
-   ],
-   "id": "aatimewhenyousentamessageoranemailtosp3",
-   "part": 3,
-   "q": [
-    "Why do people remember some events better than others?",
-    "Do young and older people react differently to things like this?",
-    "How might this kind of experience change in the future?"
-   ]
-  },
-  {
-   "topic": "Your least favourite movie",
-   "vi": "Đề mới được thêm tự động",
-   "status": "reported",
-   "season": "",
-   "first": "2026-12-28",
-   "last": "2026-12-28",
-   "src": [
-    "onthi",
-    "trang"
-   ],
-   "samples": {
-    "0": {
-     "bai": "My least favourite film is a romantic comedy that my sister made me watch. It's about two people who hate each other and then get married, for no clear reason. We saw it at home on a rainy Sunday. I'd been promised it would cheer me up. The jokes were painful, and the main actor had one facial expression. Everybody in it lived in a huge flat and never seemed to work. After an hour, I offered to do the washing-up just to escape. My sister cried at the end, and I still tease her about it. I disliked it because I didn't believe a single word. In fairness to my sister, she'd be the first to concede that it's hardly a masterpiece. She watches it when she's under the weather, and for her it's the cinematic equivalent of chicken soup. I suppose I was judging it by the wrong yardstick. Not everything has to be profound, and there's a place for films that ask nothing of you. That said, if she ever suggests a sequel, I'll have an urgent appointment elsewhere.",
-     "tu": [
-      {
-       "en": "be under the weather",
-       "vi": "không khỏe"
-      },
-      {
-       "en": "judge by the wrong yardstick",
-       "vi": "đánh giá sai thước đo"
-      },
-      {
-       "en": "in fairness to",
-       "vi": "công bằng với"
-      },
-      {
-       "en": "cheer me up",
-       "vi": "làm tôi vui lên"
-      },
-      {
-       "en": "for no clear reason",
-       "vi": "chẳng vì lý do gì rõ ràng"
-      }
-     ]
-    }
-   },
-   "auto": true,
-   "k": [
-    "least movie favourite"
-   ],
-   "id": "ayourleastfavouritemovie",
-   "part": 2,
-   "q": [
-    "Describe your least favourite movie.\nYou should say:\n– what it is\n– how you first came across it\n– how it is part of your life\nand explain why it matters to you."
-   ]
-  },
-  {
-   "topic": "Your least favourite movie",
-   "vi": "Đề mới được thêm tự động",
-   "status": "reported",
-   "season": "",
-   "first": "2026-12-28",
-   "last": "2026-12-28",
-   "src": [
-    "onthi",
-    "trang"
-   ],
-   "samples": {
-    "0": {
-     "bai": "I think we all look at the world through the lens of our own experience. Two people can be faced with exactly the same thing and come away with opposite conclusions, simply because of how they were brought up. Our circle of friends reinforces it, since we gravitate towards people who agree with us. I see it as healthy, provided we can disagree without falling out.",
-     "tu": [
-      {
-       "en": "through the lens of",
-       "vi": "qua lăng kính của"
-      },
-      {
-       "en": "gravitate towards",
-       "vi": "bị hút về phía"
-      },
-      {
-       "en": "fall out",
-       "vi": "cãi nhau, bất hòa"
-      }
-     ]
-    }
-   },
-   "auto": true,
-   "k": [
-    "least movie favourite"
-   ],
-   "id": "ayourleastfavouritemoviep3",
    "part": 3,
    "q": [
     "Why do people have different opinions about things like this?",
