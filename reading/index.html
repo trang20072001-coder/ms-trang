@@ -2,6 +2,7 @@
 <html lang="vi"><head><meta charset="utf-8"><title>Mầm Từ Reading Skill Ms Trang</title>
 <meta name="claude:search" content="Mầm Từ is a Vietnamese vocabulary study app where each word is a plant that grows as you learn it. Teachers make word sets by class or paste a list, and Claude fills in the Vietnamese meanings and draws a picture for each word; learners use flip cards with pictures, IPA phonetics and audio, a three-step spaced-repetition learn mode (multiple choice, repeat mistakes, spelling), tests and a timed pairs game. Pink animated garden with butterflies, drifting petals and twelve kinds of flowers to collect. Also known as: flashcards, vocabulary trainer, study sets, tu vung tieng Anh.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3QgeD0iMTciIHk9IjYiIHdpZHRoPSIzOCIgaGVpZ2h0PSI0OCIgcng9IjciIGZpbGw9IiNhOWRjYjgiIHN0cm9rZT0iIzRmOWE2YiIgc3Ryb2tlLXdpZHRoPSIzIiB0cmFuc2Zvcm09InJvdGF0ZSgxMiAzNiAzMCkiLz48cmVjdCB4PSI4IiB5PSI5IiB3aWR0aD0iNDAiIGhlaWdodD0iNDkiIHJ4PSI3IiBmaWxsPSIjZmZmIiBzdHJva2U9IiNlMDY2OGYiIHN0cm9rZS13aWR0aD0iMy41MDAiIHRyYW5zZm9ybT0icm90YXRlKC02IDI4IDMzKSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4IDMzKSByb3RhdGUoLTYpIj48ZyBmaWxsPSIjZjU4ZmIwIj48ZWxsaXBzZSBjeT0iLTkuNTAwIiByeD0iNi41MDAiIHJ5PSI4LjUwMCIvPjxlbGxpcHNlIGN5PSItOS41MDAiIHJ4PSI2LjUwMCIgcnk9IjguNTAwIiB0cmFuc2Zvcm09InJvdGF0ZSg3MikiLz48ZWxsaXBzZSBjeT0iLTkuNTAwIiByeD0iNi41MDAiIHJ5PSI4LjUwMCIgdHJhbnNmb3JtPSJyb3RhdGUoMTQ0KSIvPjxlbGxpcHNlIGN5PSItOS41MDAiIHJ4PSI2LjUwMCIgcnk9IjguNTAwIiB0cmFuc2Zvcm09InJvdGF0ZSgyMTYpIi8+PGVsbGlwc2UgY3k9Ii05LjUwMCIgcng9IjYuNTAwIiByeT0iOC41MDAiIHRyYW5zZm9ybT0icm90YXRlKDI4OCkiLz48L2c+PGNpcmNsZSByPSI1IiBmaWxsPSIjZmZkNDVlIi8+PC9nPjwvc3ZnPgo="><link rel="apple-touch-icon" href="icon-180.png">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fffcfd,#2b1a24);--ink:light-dark(#59324a,#fbeaf1);--soft:light-dark(#82607a,#d9b3c4);--sun:light-dark(#ffe3ec,#4d3041);--card:light-dark(#fff3f7,#3b2532);--line:light-dark(#f3d3de,#6b4a5b);--deep:light-dark(#b5557f,#f7c3d6);--on:light-dark(#ffffff,#43222f);--btn:light-dark(#f9c6d7,#f7c3d6);--bt:light-dark(#59324a,#43222f);--edge:light-dark(#efbdce,#8d6377);--red:light-dark(#b84a55,#ffb0a6);--ok:light-dark(#3d7d5a,#a9e2bd)}
@@ -90,7 +91,7 @@ const IC={turtle:'<path d="M4 15a7 7 0 0 1 14 0ZM18 14c3 0 4-1 4-3s-3-3-4 0M7 15
 const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
 const LV=['Chưa học','Cần lặp lại','Hoa nhỏ, chờ viết chính tả','Đã thuộc'];
 const GAP=[1,3,7,16,35];
-const VER='2026-12-28-30';
+const VER='2026-12-28-31';
 const WIMG=/^https:\/\/(upload|thumb)\.wikimedia\.org\//;
 // lib.json: ready drawings by word, used by any card with that word and no picture of its own
 let lib0={};try{lib0=JSON.parse($('#lib').textContent)}catch{}
