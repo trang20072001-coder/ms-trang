@@ -1,0 +1,71 @@
+[
+ {
+  "id": "mau01",
+  "title": "Mẫu: IELTS chủ đề Môi trường",
+  "cls": "Mẫu",
+  "due": "",
+  "at": 1798457850000,
+  "cards": [
+   {
+    "id": "c01",
+    "a": "separated",
+    "b": "được tách riêng; bị chia cách"
+   },
+   {
+    "id": "c02",
+    "a": "habitat",
+    "b": "môi trường sống"
+   },
+   {
+    "id": "c03",
+    "a": "drought",
+    "b": "hạn hán"
+   },
+   {
+    "id": "c04",
+    "a": "emission",
+    "b": "khí thải"
+   },
+   {
+    "id": "c05",
+    "a": "renewable",
+    "b": "có thể tái tạo"
+   },
+   {
+    "id": "c06",
+    "a": "scarce",
+    "b": "khan hiếm"
+   },
+   {
+    "id": "c07",
+    "a": "biodiversity",
+    "b": "đa dạng sinh học"
+   },
+   {
+    "id": "c08",
+    "a": "deforestation",
+    "b": "nạn phá rừng"
+   },
+   {
+    "id": "c09",
+    "a": "endangered",
+    "b": "có nguy cơ tuyệt chủng"
+   },
+   {
+    "id": "c10",
+    "a": "conserve",
+    "b": "bảo tồn; giữ gìn"
+   },
+   {
+    "id": "c11",
+    "a": "contaminate",
+    "b": "làm ô nhiễm"
+   },
+   {
+    "id": "c12",
+    "a": "sustainable",
+    "b": "bền vững"
+   }
+  ]
+ }
+]
