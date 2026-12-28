@@ -43,7 +43,7 @@ nav a[aria-current]{background:var(--deep);color:#fff}
 #note{background:#fff2c9;color:#4b3a08;padding:10px 16px;text-align:center;font-size:14px}
 main{padding-top:20px;padding-bottom:88px;display:grid;gap:18px}
 main{position:relative;z-index:1}
-.pt{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}.pt.fr{z-index:4}.pt i{position:absolute;top:-48px;left:var(--x);width:var(--s);height:var(--s);animation:fall var(--t) linear var(--d) infinite;will-change:transform}.pt i u{display:block;width:100%;height:100%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3ClinearGradient id='g' x2='0' y2='1'%3E%3Cstop stop-color='%23ffd9e6'/%3E%3Cstop offset='1' stop-color='%23ef6fa3'/%3E%3C/linearGradient%3E%3Cpath fill='url(%23g)' d='M20 38C6 28 4 12 14 3l6 5 6-5c10 9 8 25-6 35z'/%3E%3Cpath stroke='%23fff' stroke-opacity='.55' fill='none' d='M20 34V14'/%3E%3C/svg%3E") center/contain no-repeat;animation:sway var(--w) ease-in-out var(--d) infinite alternate}
+.pt{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}.pt i{position:absolute;top:-48px;left:var(--x);width:var(--s);height:var(--s);animation:fall var(--t) linear var(--d) infinite;will-change:transform}.pt i u{display:block;width:100%;height:100%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3ClinearGradient id='g' x2='0' y2='1'%3E%3Cstop stop-color='%23ffd9e6'/%3E%3Cstop offset='1' stop-color='%23ef6fa3'/%3E%3C/linearGradient%3E%3Cpath fill='url(%23g)' d='M20 38C6 28 4 12 14 3l6 5 6-5c10 9 8 25-6 35z'/%3E%3Cpath stroke='%23fff' stroke-opacity='.55' fill='none' d='M20 34V14'/%3E%3C/svg%3E") center/contain no-repeat;animation:sway var(--w) ease-in-out var(--d) infinite alternate}
 @keyframes fall{to{transform:translate3d(var(--dx),calc(100vh + 100px),0)}}@keyframes sway{from{transform:translateX(-22px) rotate(-50deg)}to{transform:translateX(22px) rotate(130deg)}}
 #mb{position:fixed;z-index:6;right:14px;bottom:16px;width:54px;height:54px;border-radius:50%;background:var(--pink);color:#fff;box-shadow:0 4px 14px #5a303566;display:grid;place-items:center}#mb[data-on="0"]{background:#fff;color:var(--ink)}#mb svg{width:26px;height:26px}
 #mp{position:fixed;z-index:6;right:14px;bottom:80px;width:min(290px,calc(100vw - 28px));background:var(--card);border-radius:18px;padding:16px;box-shadow:0 8px 28px #5a303559;display:grid;gap:12px}#mp .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#mp .b{padding:8px 4px}#mp label{display:grid;gap:4px;font-size:14px}#mp input[type=range]{accent-color:var(--pink);padding:0;border:0;background:none}#mp input[type=checkbox]{width:24px;min-height:24px;accent-color:var(--pink)}
@@ -112,7 +112,7 @@ dialog form{display:grid;gap:14px}dialog label{display:grid;gap:5px;font-size:14
 </style>
 <nav aria-label="Các trang"><div class="wrap" id="tabs"></div></nav>
 <div id="note" role="status">Đang mở bảng của bạn…</div>
-<div class="pt" id="pb" aria-hidden="true"></div><div class="pt fr" id="pf" aria-hidden="true"></div>
+<div class="pt" id="pb" aria-hidden="true"></div>
 <main class="wrap" id="main"></main>
 <section id="mp" aria-label="Nhạc và cánh hoa" hidden><b>Nhạc nền</b><div class="g3"><button class="b g sm" data-mu="calm">Nhẹ</button><button class="b g sm" data-mu="up">Năng lượng</button><button class="b g sm" data-mu="off">Tắt</button></div><label>Âm lượng<input id="mv" type="range" min="5" max="100"></label><label style="display:flex;align-items:center;gap:10px;min-height:44px"><input id="mpt" type="checkbox">Cánh hoa rơi</label></section>
 <button id="mb" data-on="0" aria-label="Nhạc và cánh hoa" aria-expanded="false"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 4.5 20 2v13.2a3.3 3.3 0 1 1-2-3V6.6l-7 1.6v9a3.3 3.3 0 1 1-2-3z"/></svg></button>
@@ -448,7 +448,7 @@ let P={mu:'calm',vol:45,pt:true};try{P={...P,...JSON.parse(localStorage.getItem(
 const keep=()=>{try{localStorage.setItem('vb2027ui',JSON.stringify(P))}catch{}};
 const rnd=(a,b)=>a+Math.random()*(b-a);
 const petals=()=>{const small=innerWidth<700,mk=(n,lo,hi)=>Array.from({length:n},(_,i)=>{const t=rnd(11,21);return `<i style="--x:${((i+Math.random())/n*100).toFixed(1)}%;--s:${rnd(lo,hi).toFixed(0)}px;--t:${t.toFixed(1)}s;--d:-${rnd(0,t).toFixed(1)}s;--w:${rnd(2.4,4.5).toFixed(1)}s;--dx:${rnd(-70,110).toFixed(0)}px"><u></u></i>`}).join('');
- $('#pb').innerHTML=P.pt?mk(small?14:26,16,30):'';$('#pf').innerHTML=P.pt?mk(small?9:12,13,21):''};
+ $('#pb').innerHTML=P.pt?mk(small?20:32,16,30):'';};
 
 function engine(ctx,mode,out){
  const master=ctx.createGain(),comp=ctx.createDynamicsCompressor();comp.threshold.value=-16;comp.ratio.value=4;master.connect(comp);comp.connect(out);
