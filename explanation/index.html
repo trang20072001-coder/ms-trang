@@ -134,15 +134,17 @@ const TOOLS=[
 ['mask','Che','C','<path d="M3 12s3-6 9-6 9 6 9 6-3 6-9 6-9-6-9-6zM4 20 20 4"/>'],
 ['eraser','Tẩy','E','<path d="m8 19-5-5L14 3l7 7-9 9zM9 8l7 7M8 19h13"/>'],
 ['laser','Laser','L','<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>']];
-const COLS={red:['Đỏ','#d9142f','#ff8fa0'],blue:['Xanh dương','#1257d6','#8cc4ff'],green:['Xanh lá','#0c7a43','#8ee6a8'],yellow:['Vàng','#b36b00','#ffe600'],violet:['Tím','#6a2bb8','#d3aaff'],black:['Đen','#16131d','#c9c7d1']};
+const COLS={yellow:['Vàng','#dd9a00','#ffe600'],blue:['Xanh biển','#1257d6','#8cc4ff'],red:['Đỏ','#d9142f','#ff7b70'],green:['Xanh lá','#0c7a43','#8ee6a8'],pink:['Hồng','#e23b92','#ffaedb'],
+/* hai màu cũ, chỉ giữ để ghi chú đã lưu vẫn đúng màu */violet:['Tím','#6a2bb8','#d3aaff'],black:['Đen','#16131d','#c9c7d1']};
 const SZ={pen:[1.2,2.2,4],hl:[9,14,21],ul:[1.1,1.9,3.2],note:[9.5,12,16],box:[1.2,2,3.4],arrow:[1.2,2,3.4],ok:[16,24,38],no:[16,24,38]};
 const pref={tool:'hl',col:{hl:'yellow',ok:'green',note:'blue',laser:'red'},size:{},snap:true,margin:1};
 try{Object.assign(pref,JSON.parse(localStorage.getItem('chuabai-pref')||'{}'))}catch{}
 const savePref=()=>{try{localStorage.setItem('chuabai-pref',JSON.stringify(pref))}catch{}};
-const colOf=t=>pref.col[t]||'red',sizeOf=t=>pref.size[t]??1;
+const PAL=['yellow','blue','red','green','pink'];
+const colOf=t=>PAL.includes(pref.col[t])?pref.col[t]:({hl:'yellow',ok:'green',note:'blue'})[t]||'red',sizeOf=t=>pref.size[t]??1;
 $('tools').innerHTML=TOOLS.map(([k,n,s,p])=>`<button class="t" data-t="${k}" title="${n} (${s})"><svg class="i" viewBox="0 0 24 24">${p}</svg>${n}</button>`).join('');
 $('tools').style.display='flex';
-$('cols').innerHTML=Object.entries(COLS).map(([k,c])=>`<button data-c="${k}" aria-label="Màu ${c[0]}" title="${c[0]}"><i></i></button>`).join('');
+$('cols').innerHTML=PAL.map(k=>[k,COLS[k]]).map(([k,c])=>`<button data-c="${k}" aria-label="Màu ${c[0]}" title="${c[0]}"><i></i></button>`).join('');
 $('sizes').innerHTML=['Nét nhỏ','Nét vừa','Nét to'].map((n,i)=>`<button data-s="${i}" aria-label="${n}" title="${n}"><i style="width:${7+i*6}px;height:${7+i*6}px"></i></button>`).join('');
 
 /* ---------- trạng thái ---------- */
@@ -238,7 +240,7 @@ function drawNote(p,a){
     t.onkeydown=v=>{v.stopPropagation();if(v.key==='Escape')t.blur()};
   }
   const t=e.firstChild,q=place(a),c=COLS[a.c][1];
-  e.style.cssText=`left:${q.x}px;top:${a.y}px;width:${q.w}px;color:${c};background:none`;
+  e.style.cssText=`left:${q.x}px;top:${a.y}px;width:${q.w}px;color:${c};${onPage(a)?'':`background:color-mix(in srgb,${c} 9%,#fff);box-shadow:inset 0 0 0 1px color-mix(in srgb,${c} 55%,#fff)`}`;
   const k=nst(a);t.style.fontSize=k.f+'px';t.style.lineHeight=k.lh;t.style.padding=k.py+'px '+k.px+'px';if(t.value!==a.text)t.value=a.text;
   e.classList.toggle('sel',a.id===sel);grow(t);
 }
@@ -505,6 +507,7 @@ const bytes=(c,t,q)=>new Promise((r,j)=>c.toBlob(b=>b?b.arrayBuffer().then(r):j(
 function noteToCanvas(g,a){
   const q=place(a),k=nst(a),f=k.f,lh=f*k.lh,pw=q.w-2*k.px+.5,c=COLS[a.c][1];g.font=`500 ${f}px "Be Vietnam Pro",sans-serif`;
   const L=[];for(const para of a.text.split('\n')){let l='';for(let w of para.split(' ')){let t=l?l+' '+w:w;if(g.measureText(t).width>pw&&l){L.push(l);t=w}while(g.measureText(t).width>pw&&t.length>1){let n=t.length;while(n>1&&g.measureText(t.slice(0,n)).width>pw)n--;L.push(t.slice(0,n));t=t.slice(n)}l=t}L.push(l)}
+  if(!onPage(a)){const H=L.length*lh+8;g.fillStyle='#fff';g.fillRect(q.x,a.y,q.w,H);g.globalAlpha=.09;g.fillStyle=c;g.fillRect(q.x,a.y,q.w,H);g.globalAlpha=.55;g.strokeStyle=c;g.lineWidth=1;g.strokeRect(q.x+.5,a.y+.5,q.w-1,H-1);g.globalAlpha=1}
   g.fillStyle=c;
   g.textBaseline='middle';L.forEach((l,i)=>g.fillText(l,q.x+k.px,a.y+k.py+lh*(i+.5)));
 }
@@ -563,7 +566,7 @@ function startDemo(){
     a('hl','green',{r:w(8,2,4)}),a('ul','blue',{r:w(8,7,9)}),a('ok','green',{l:[165,215]}),
     a('note','blue',{x:-208,y:180,w:200,text:'since + mốc thời gian (2019)\nfor + khoảng thời gian (5 years)'}),
     a('hl','blue',{r:w(13,7,9)}),a('box','red',{l:[174,261,266,284]}),
-    a('note','violet',{x:603,y:240,w:200,text:'last night → quá khứ đơn\nbị động: was/were + V3'}),
+    a('note','pink',{x:603,y:240,w:200,text:'last night → quá khứ đơn\nbị động: was/were + V3'}),
     a('hl','yellow',{r:w(25,1,10)}),a('note','green',{x:-208,y:402,w:200,text:'Câu chủ đề nằm sau “However”'}),
     a('mask','red',{l:[62,527,262,549],o:false})];
   start({key:'demo',name:'Bài mẫu'},[p],{anns:an});say('Mở PDF hoặc kéo thả file vào đây để bắt đầu');
